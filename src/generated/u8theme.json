@@ -1,0 +1,1140 @@
+{
+  "library": "u8theme",
+  "exports": [
+    {
+      "ordinal": 1,
+      "names": [],
+      "target": "uxtheme.#1"
+    },
+    {
+      "ordinal": 2,
+      "names": [],
+      "target": "uxtheme.#2"
+    },
+    {
+      "ordinal": 3,
+      "names": [],
+      "target": "uxtheme.#3"
+    },
+    {
+      "ordinal": 4,
+      "names": [],
+      "target": "uxtheme.#4"
+    },
+    {
+      "ordinal": 5,
+      "names": [
+        "BeginPanningFeedback"
+      ],
+      "target": "uxtheme.BeginPanningFeedback"
+    },
+    {
+      "ordinal": 6,
+      "names": [
+        "EndPanningFeedback"
+      ],
+      "target": "uxtheme.EndPanningFeedback"
+    },
+    {
+      "ordinal": 7,
+      "names": [],
+      "target": "uxtheme.#7"
+    },
+    {
+      "ordinal": 8,
+      "names": [],
+      "target": "uxtheme.#8"
+    },
+    {
+      "ordinal": 9,
+      "names": [],
+      "target": "uxtheme.#9"
+    },
+    {
+      "ordinal": 10,
+      "names": [],
+      "target": "uxtheme.#10"
+    },
+    {
+      "ordinal": 11,
+      "names": [],
+      "target": "uxtheme.#11"
+    },
+    {
+      "ordinal": 12,
+      "names": [
+        "UpdatePanningFeedback"
+      ],
+      "target": "uxtheme.UpdatePanningFeedback"
+    },
+    {
+      "ordinal": 13,
+      "names": [],
+      "target": "uxtheme.#13"
+    },
+    {
+      "ordinal": 14,
+      "names": [],
+      "target": "uxtheme.#14"
+    },
+    {
+      "ordinal": 15,
+      "names": [],
+      "target": "uxtheme.#15"
+    },
+    {
+      "ordinal": 16,
+      "names": [],
+      "target": "uxtheme.#16"
+    },
+    {
+      "ordinal": 17,
+      "names": [],
+      "target": "uxtheme.#17"
+    },
+    {
+      "ordinal": 18,
+      "names": [],
+      "target": "uxtheme.#18"
+    },
+    {
+      "ordinal": 19,
+      "names": [],
+      "target": "uxtheme.#19"
+    },
+    {
+      "ordinal": 20,
+      "names": [],
+      "target": "uxtheme.#20"
+    },
+    {
+      "ordinal": 21,
+      "names": [],
+      "target": "uxtheme.#21"
+    },
+    {
+      "ordinal": 22,
+      "names": [],
+      "target": "uxtheme.#22"
+    },
+    {
+      "ordinal": 23,
+      "names": [],
+      "target": "uxtheme.#23"
+    },
+    {
+      "ordinal": 24,
+      "names": [],
+      "target": "uxtheme.#24"
+    },
+    {
+      "ordinal": 25,
+      "names": [],
+      "target": "uxtheme.#25"
+    },
+    {
+      "ordinal": 26,
+      "names": [],
+      "target": "uxtheme.#26"
+    },
+    {
+      "ordinal": 27,
+      "names": [],
+      "target": "uxtheme.#27"
+    },
+    {
+      "ordinal": 28,
+      "names": [],
+      "target": "uxtheme.#28"
+    },
+    {
+      "ordinal": 29,
+      "names": [],
+      "target": "uxtheme.#29"
+    },
+    {
+      "ordinal": 30,
+      "names": [],
+      "target": "uxtheme.#30"
+    },
+    {
+      "ordinal": 31,
+      "names": [],
+      "target": "uxtheme.#31"
+    },
+    {
+      "ordinal": 32,
+      "names": [],
+      "target": "uxtheme.#32"
+    },
+    {
+      "ordinal": 33,
+      "names": [],
+      "target": "uxtheme.#33"
+    },
+    {
+      "ordinal": 34,
+      "names": [],
+      "target": "uxtheme.#34"
+    },
+    {
+      "ordinal": 35,
+      "names": [],
+      "target": "uxtheme.#35"
+    },
+    {
+      "ordinal": 36,
+      "names": [],
+      "target": "uxtheme.#36"
+    },
+    {
+      "ordinal": 37,
+      "names": [
+        "BeginBufferedAnimation"
+      ],
+      "target": "uxtheme.BeginBufferedAnimation"
+    },
+    {
+      "ordinal": 38,
+      "names": [
+        "BeginBufferedPaint"
+      ],
+      "target": "uxtheme.BeginBufferedPaint"
+    },
+    {
+      "ordinal": 39,
+      "names": [
+        "BufferedPaintClear"
+      ],
+      "target": "uxtheme.BufferedPaintClear"
+    },
+    {
+      "ordinal": 40,
+      "names": [
+        "BufferedPaintInit"
+      ],
+      "target": "uxtheme.BufferedPaintInit"
+    },
+    {
+      "ordinal": 41,
+      "names": [
+        "BufferedPaintRenderAnimation"
+      ],
+      "target": "uxtheme.BufferedPaintRenderAnimation"
+    },
+    {
+      "ordinal": 42,
+      "names": [
+        "BufferedPaintSetAlpha"
+      ],
+      "target": "uxtheme.BufferedPaintSetAlpha"
+    },
+    {
+      "ordinal": 43,
+      "names": [],
+      "target": "uxtheme.#43"
+    },
+    {
+      "ordinal": 44,
+      "names": [],
+      "target": "uxtheme.#44"
+    },
+    {
+      "ordinal": 45,
+      "names": [],
+      "target": "uxtheme.#45"
+    },
+    {
+      "ordinal": 46,
+      "names": [],
+      "target": "uxtheme.#46"
+    },
+    {
+      "ordinal": 47,
+      "names": [
+        "DrawThemeBackgroundEx"
+      ],
+      "target": "uxtheme.DrawThemeBackgroundEx"
+    },
+    {
+      "ordinal": 48,
+      "names": [],
+      "target": "uxtheme.#48"
+    },
+    {
+      "ordinal": 49,
+      "names": [],
+      "target": "uxtheme.#49"
+    },
+    {
+      "ordinal": 50,
+      "names": [],
+      "target": "uxtheme.#50"
+    },
+    {
+      "ordinal": 51,
+      "names": [
+        "BufferedPaintStopAllAnimations"
+      ],
+      "target": "uxtheme.BufferedPaintStopAllAnimations"
+    },
+    {
+      "ordinal": 52,
+      "names": [
+        "BufferedPaintUnInit"
+      ],
+      "target": "uxtheme.BufferedPaintUnInit"
+    },
+    {
+      "ordinal": 53,
+      "names": [
+        "CloseThemeData"
+      ],
+      "target": "uxtheme.CloseThemeData"
+    },
+    {
+      "ordinal": 54,
+      "names": [
+        "DllCanUnloadNow"
+      ],
+      "target": "uxtheme.DllCanUnloadNow"
+    },
+    {
+      "ordinal": 55,
+      "names": [
+        "DllGetActivationFactory"
+      ],
+      "target": "uxtheme.DllGetActivationFactory"
+    },
+    {
+      "ordinal": 56,
+      "names": [
+        "DllGetClassObject"
+      ],
+      "target": "uxtheme.DllGetClassObject"
+    },
+    {
+      "ordinal": 57,
+      "names": [
+        "DrawThemeBackground"
+      ],
+      "target": "uxtheme.DrawThemeBackground"
+    },
+    {
+      "ordinal": 58,
+      "names": [
+        "DrawThemeEdge"
+      ],
+      "target": "uxtheme.DrawThemeEdge"
+    },
+    {
+      "ordinal": 59,
+      "names": [
+        "DrawThemeIcon"
+      ],
+      "target": "uxtheme.DrawThemeIcon"
+    },
+    {
+      "ordinal": 60,
+      "names": [],
+      "target": "uxtheme.#60"
+    },
+    {
+      "ordinal": 61,
+      "names": [
+        "OpenThemeDataEx"
+      ],
+      "target": "uxtheme.OpenThemeDataEx"
+    },
+    {
+      "ordinal": 62,
+      "names": [],
+      "target": "uxtheme.#62"
+    },
+    {
+      "ordinal": 63,
+      "names": [],
+      "target": "uxtheme.#63"
+    },
+    {
+      "ordinal": 64,
+      "names": [],
+      "target": "uxtheme.#64"
+    },
+    {
+      "ordinal": 65,
+      "names": [],
+      "target": "uxtheme.#65"
+    },
+    {
+      "ordinal": 66,
+      "names": [],
+      "target": "uxtheme.#66"
+    },
+    {
+      "ordinal": 67,
+      "names": [],
+      "target": "uxtheme.#67"
+    },
+    {
+      "ordinal": 68,
+      "names": [],
+      "target": "uxtheme.#68"
+    },
+    {
+      "ordinal": 69,
+      "names": [],
+      "target": "uxtheme.#69"
+    },
+    {
+      "ordinal": 70,
+      "names": [
+        "DrawThemeParentBackground"
+      ],
+      "target": "uxtheme.DrawThemeParentBackground"
+    },
+    {
+      "ordinal": 71,
+      "names": [
+        "DrawThemeParentBackgroundEx"
+      ],
+      "target": "uxtheme.DrawThemeParentBackgroundEx"
+    },
+    {
+      "ordinal": 72,
+      "names": [],
+      "target": "uxtheme.#72"
+    },
+    {
+      "ordinal": 73,
+      "names": [],
+      "target": "uxtheme.#73"
+    },
+    {
+      "ordinal": 74,
+      "names": [],
+      "target": "uxtheme.#74"
+    },
+    {
+      "ordinal": 75,
+      "names": [],
+      "target": "uxtheme.#75"
+    },
+    {
+      "ordinal": 76,
+      "names": [],
+      "target": "uxtheme.#76"
+    },
+    {
+      "ordinal": 77,
+      "names": [],
+      "target": "uxtheme.#77"
+    },
+    {
+      "ordinal": 78,
+      "names": [],
+      "target": "uxtheme.#78"
+    },
+    {
+      "ordinal": 79,
+      "names": [],
+      "target": "uxtheme.#79"
+    },
+    {
+      "ordinal": 80,
+      "names": [],
+      "target": "uxtheme.#80"
+    },
+    {
+      "ordinal": 81,
+      "names": [],
+      "target": "uxtheme.#81"
+    },
+    {
+      "ordinal": 82,
+      "names": [],
+      "target": "uxtheme.#82"
+    },
+    {
+      "ordinal": 83,
+      "names": [],
+      "target": "uxtheme.#83"
+    },
+    {
+      "ordinal": 84,
+      "names": [],
+      "target": "uxtheme.#84"
+    },
+    {
+      "ordinal": 85,
+      "names": [],
+      "target": "uxtheme.#85"
+    },
+    {
+      "ordinal": 86,
+      "names": [],
+      "target": "uxtheme.#86"
+    },
+    {
+      "ordinal": 87,
+      "names": [],
+      "target": "uxtheme.#87"
+    },
+    {
+      "ordinal": 88,
+      "names": [],
+      "target": "uxtheme.#88"
+    },
+    {
+      "ordinal": 89,
+      "names": [
+        "DrawThemeText"
+      ],
+      "target": "uxtheme.DrawThemeText"
+    },
+    {
+      "ordinal": 90,
+      "names": [],
+      "target": "uxtheme.#90"
+    },
+    {
+      "ordinal": 91,
+      "names": [],
+      "target": "uxtheme.#91"
+    },
+    {
+      "ordinal": 92,
+      "names": [],
+      "target": "uxtheme.#92"
+    },
+    {
+      "ordinal": 93,
+      "names": [],
+      "target": "uxtheme.#93"
+    },
+    {
+      "ordinal": 94,
+      "names": [],
+      "target": "uxtheme.#94"
+    },
+    {
+      "ordinal": 95,
+      "names": [
+        "GetImmersiveColorFromColorSetEx"
+      ],
+      "target": "uxtheme.GetImmersiveColorFromColorSetEx"
+    },
+    {
+      "ordinal": 96,
+      "names": [],
+      "target": "uxtheme.#96"
+    },
+    {
+      "ordinal": 97,
+      "names": [],
+      "target": "uxtheme.#97"
+    },
+    {
+      "ordinal": 98,
+      "names": [
+        "GetImmersiveUserColorSetPreference"
+      ],
+      "target": "uxtheme.GetImmersiveUserColorSetPreference"
+    },
+    {
+      "ordinal": 99,
+      "names": [],
+      "target": "uxtheme.#99"
+    },
+    {
+      "ordinal": 100,
+      "names": [],
+      "target": "uxtheme.#100"
+    },
+    {
+      "ordinal": 101,
+      "names": [],
+      "target": "uxtheme.#101"
+    },
+    {
+      "ordinal": 102,
+      "names": [],
+      "target": "uxtheme.#102"
+    },
+    {
+      "ordinal": 103,
+      "names": [
+        "DrawThemeTextEx"
+      ],
+      "target": "uxtheme.DrawThemeTextEx"
+    },
+    {
+      "ordinal": 104,
+      "names": [],
+      "target": "uxtheme.#104"
+    },
+    {
+      "ordinal": 105,
+      "names": [],
+      "target": "uxtheme.#105"
+    },
+    {
+      "ordinal": 106,
+      "names": [],
+      "target": "uxtheme.#106"
+    },
+    {
+      "ordinal": 107,
+      "names": [],
+      "target": "uxtheme.#107"
+    },
+    {
+      "ordinal": 108,
+      "names": [],
+      "target": "uxtheme.#108"
+    },
+    {
+      "ordinal": 109,
+      "names": [],
+      "target": "uxtheme.#109"
+    },
+    {
+      "ordinal": 110,
+      "names": [],
+      "target": "uxtheme.#110"
+    },
+    {
+      "ordinal": 111,
+      "names": [],
+      "target": "uxtheme.#111"
+    },
+    {
+      "ordinal": 112,
+      "names": [],
+      "target": "uxtheme.#112"
+    },
+    {
+      "ordinal": 113,
+      "names": [],
+      "target": "uxtheme.#113"
+    },
+    {
+      "ordinal": 114,
+      "names": [
+        "EnableThemeDialogTexture"
+      ],
+      "target": "uxtheme.EnableThemeDialogTexture"
+    },
+    {
+      "ordinal": 115,
+      "names": [],
+      "target": "uxtheme.#115"
+    },
+    {
+      "ordinal": 116,
+      "names": [],
+      "target": "uxtheme.#116"
+    },
+    {
+      "ordinal": 117,
+      "names": [],
+      "target": "uxtheme.#117"
+    },
+    {
+      "ordinal": 118,
+      "names": [],
+      "target": "uxtheme.#118"
+    },
+    {
+      "ordinal": 119,
+      "names": [],
+      "target": "uxtheme.#119"
+    },
+    {
+      "ordinal": 120,
+      "names": [
+        "GetUserColorPreference"
+      ],
+      "target": "uxtheme.GetUserColorPreference"
+    },
+    {
+      "ordinal": 121,
+      "names": [
+        "GetColorFromPreference"
+      ],
+      "target": "uxtheme.GetColorFromPreference"
+    },
+    {
+      "ordinal": 122,
+      "names": [],
+      "target": "uxtheme.#122"
+    },
+    {
+      "ordinal": 123,
+      "names": [],
+      "target": "uxtheme.#123"
+    },
+    {
+      "ordinal": 124,
+      "names": [],
+      "target": "uxtheme.#124"
+    },
+    {
+      "ordinal": 125,
+      "names": [],
+      "target": "uxtheme.#125"
+    },
+    {
+      "ordinal": 126,
+      "names": [],
+      "target": "uxtheme.#126"
+    },
+    {
+      "ordinal": 127,
+      "names": [],
+      "target": "uxtheme.#127"
+    },
+    {
+      "ordinal": 128,
+      "names": [],
+      "target": "uxtheme.#128"
+    },
+    {
+      "ordinal": 129,
+      "names": [
+        "EnableTheming"
+      ],
+      "target": "uxtheme.EnableTheming"
+    },
+    {
+      "ordinal": 130,
+      "names": [],
+      "target": "uxtheme.#130"
+    },
+    {
+      "ordinal": 131,
+      "names": [],
+      "target": "uxtheme.#131"
+    },
+    {
+      "ordinal": 132,
+      "names": [],
+      "target": "uxtheme.#132"
+    },
+    {
+      "ordinal": 133,
+      "names": [],
+      "target": "uxtheme.#133"
+    },
+    {
+      "ordinal": 134,
+      "names": [
+        "EndBufferedAnimation"
+      ],
+      "target": "uxtheme.EndBufferedAnimation"
+    },
+    {
+      "ordinal": 135,
+      "names": [],
+      "target": "uxtheme.#135"
+    },
+    {
+      "ordinal": 136,
+      "names": [],
+      "target": "uxtheme.#136"
+    },
+    {
+      "ordinal": 137,
+      "names": [],
+      "target": "uxtheme.#137"
+    },
+    {
+      "ordinal": 138,
+      "names": [],
+      "target": "uxtheme.#138"
+    },
+    {
+      "ordinal": 139,
+      "names": [],
+      "target": "uxtheme.#139"
+    },
+    {
+      "ordinal": 140,
+      "names": [
+        "EndBufferedPaint"
+      ],
+      "target": "uxtheme.EndBufferedPaint"
+    },
+    {
+      "ordinal": 141,
+      "names": [
+        "GetBufferedPaintBits"
+      ],
+      "target": "uxtheme.GetBufferedPaintBits"
+    },
+    {
+      "ordinal": 142,
+      "names": [
+        "GetBufferedPaintDC"
+      ],
+      "target": "uxtheme.GetBufferedPaintDC"
+    },
+    {
+      "ordinal": 143,
+      "names": [
+        "GetBufferedPaintTargetDC"
+      ],
+      "target": "uxtheme.GetBufferedPaintTargetDC"
+    },
+    {
+      "ordinal": 144,
+      "names": [
+        "GetBufferedPaintTargetRect"
+      ],
+      "target": "uxtheme.GetBufferedPaintTargetRect"
+    },
+    {
+      "ordinal": 145,
+      "names": [
+        "GetCurrentThemeName"
+      ],
+      "target": "uxtheme.GetCurrentThemeName"
+    },
+    {
+      "ordinal": 146,
+      "names": [
+        "GetThemeAnimationProperty"
+      ],
+      "target": "uxtheme.GetThemeAnimationProperty"
+    },
+    {
+      "ordinal": 147,
+      "names": [
+        "GetThemeAnimationTransform"
+      ],
+      "target": "uxtheme.GetThemeAnimationTransform"
+    },
+    {
+      "ordinal": 148,
+      "names": [
+        "GetThemeAppProperties"
+      ],
+      "target": "uxtheme.GetThemeAppProperties"
+    },
+    {
+      "ordinal": 149,
+      "names": [
+        "GetThemeBackgroundContentRect"
+      ],
+      "target": "uxtheme.GetThemeBackgroundContentRect"
+    },
+    {
+      "ordinal": 150,
+      "names": [
+        "GetThemeBackgroundExtent"
+      ],
+      "target": "uxtheme.GetThemeBackgroundExtent"
+    },
+    {
+      "ordinal": 151,
+      "names": [
+        "GetThemeBackgroundRegion"
+      ],
+      "target": "uxtheme.GetThemeBackgroundRegion"
+    },
+    {
+      "ordinal": 152,
+      "names": [
+        "GetThemeBitmap"
+      ],
+      "target": "uxtheme.GetThemeBitmap"
+    },
+    {
+      "ordinal": 153,
+      "names": [
+        "GetThemeBool"
+      ],
+      "target": "uxtheme.GetThemeBool"
+    },
+    {
+      "ordinal": 154,
+      "names": [
+        "GetThemeColor"
+      ],
+      "target": "uxtheme.GetThemeColor"
+    },
+    {
+      "ordinal": 155,
+      "names": [
+        "GetThemeDocumentationProperty"
+      ],
+      "target": "uxtheme.GetThemeDocumentationProperty"
+    },
+    {
+      "ordinal": 156,
+      "names": [
+        "GetThemeEnumValue"
+      ],
+      "target": "uxtheme.GetThemeEnumValue"
+    },
+    {
+      "ordinal": 157,
+      "names": [
+        "GetThemeFilename"
+      ],
+      "target": "uxtheme.GetThemeFilename"
+    },
+    {
+      "ordinal": 158,
+      "names": [
+        "GetThemeFont"
+      ],
+      "target": "uxtheme.GetThemeFont"
+    },
+    {
+      "ordinal": 159,
+      "names": [
+        "GetThemeInt"
+      ],
+      "target": "uxtheme.GetThemeInt"
+    },
+    {
+      "ordinal": 160,
+      "names": [
+        "GetThemeIntList"
+      ],
+      "target": "uxtheme.GetThemeIntList"
+    },
+    {
+      "ordinal": 161,
+      "names": [
+        "GetThemeMargins"
+      ],
+      "target": "uxtheme.GetThemeMargins"
+    },
+    {
+      "ordinal": 162,
+      "names": [
+        "GetThemeMetric"
+      ],
+      "target": "uxtheme.GetThemeMetric"
+    },
+    {
+      "ordinal": 163,
+      "names": [
+        "GetThemePartSize"
+      ],
+      "target": "uxtheme.GetThemePartSize"
+    },
+    {
+      "ordinal": 164,
+      "names": [
+        "GetThemePosition"
+      ],
+      "target": "uxtheme.GetThemePosition"
+    },
+    {
+      "ordinal": 165,
+      "names": [
+        "GetThemePropertyOrigin"
+      ],
+      "target": "uxtheme.GetThemePropertyOrigin"
+    },
+    {
+      "ordinal": 166,
+      "names": [
+        "GetThemeRect"
+      ],
+      "target": "uxtheme.GetThemeRect"
+    },
+    {
+      "ordinal": 167,
+      "names": [
+        "GetThemeStream"
+      ],
+      "target": "uxtheme.GetThemeStream"
+    },
+    {
+      "ordinal": 168,
+      "names": [
+        "GetThemeString"
+      ],
+      "target": "uxtheme.GetThemeString"
+    },
+    {
+      "ordinal": 169,
+      "names": [
+        "GetThemeSysBool"
+      ],
+      "target": "uxtheme.GetThemeSysBool"
+    },
+    {
+      "ordinal": 170,
+      "names": [
+        "GetThemeSysColor"
+      ],
+      "target": "uxtheme.GetThemeSysColor"
+    },
+    {
+      "ordinal": 171,
+      "names": [
+        "GetThemeSysColorBrush"
+      ],
+      "target": "uxtheme.GetThemeSysColorBrush"
+    },
+    {
+      "ordinal": 172,
+      "names": [
+        "GetThemeSysFont"
+      ],
+      "target": "uxtheme.GetThemeSysFont"
+    },
+    {
+      "ordinal": 173,
+      "names": [
+        "GetThemeSysInt"
+      ],
+      "target": "uxtheme.GetThemeSysInt"
+    },
+    {
+      "ordinal": 174,
+      "names": [
+        "GetThemeSysSize"
+      ],
+      "target": "uxtheme.GetThemeSysSize"
+    },
+    {
+      "ordinal": 175,
+      "names": [
+        "GetThemeSysString"
+      ],
+      "target": "uxtheme.GetThemeSysString"
+    },
+    {
+      "ordinal": 176,
+      "names": [
+        "GetThemeTextExtent"
+      ],
+      "target": "uxtheme.GetThemeTextExtent"
+    },
+    {
+      "ordinal": 177,
+      "names": [
+        "GetThemeTextMetrics"
+      ],
+      "target": "uxtheme.GetThemeTextMetrics"
+    },
+    {
+      "ordinal": 178,
+      "names": [
+        "GetThemeTimingFunction"
+      ],
+      "target": "uxtheme.GetThemeTimingFunction"
+    },
+    {
+      "ordinal": 179,
+      "names": [
+        "GetThemeTransitionDuration"
+      ],
+      "target": "uxtheme.GetThemeTransitionDuration"
+    },
+    {
+      "ordinal": 180,
+      "names": [
+        "GetWindowTheme"
+      ],
+      "target": "uxtheme.GetWindowTheme"
+    },
+    {
+      "ordinal": 181,
+      "names": [
+        "HitTestThemeBackground"
+      ],
+      "target": "uxtheme.HitTestThemeBackground"
+    },
+    {
+      "ordinal": 182,
+      "names": [
+        "IsAppThemed"
+      ],
+      "target": "uxtheme.IsAppThemed"
+    },
+    {
+      "ordinal": 183,
+      "names": [
+        "IsCompositionActive"
+      ],
+      "target": "_CompatIsCompositionActive@0"
+    },
+    {
+      "ordinal": 184,
+      "names": [
+        "IsThemeActive"
+      ],
+      "target": "uxtheme.IsThemeActive"
+    },
+    {
+      "ordinal": 185,
+      "names": [
+        "IsThemeBackgroundPartiallyTransparent"
+      ],
+      "target": "uxtheme.IsThemeBackgroundPartiallyTransparent"
+    },
+    {
+      "ordinal": 186,
+      "names": [
+        "IsThemeDialogTextureEnabled"
+      ],
+      "target": "uxtheme.IsThemeDialogTextureEnabled"
+    },
+    {
+      "ordinal": 187,
+      "names": [
+        "IsThemePartDefined"
+      ],
+      "target": "uxtheme.IsThemePartDefined"
+    },
+    {
+      "ordinal": 188,
+      "names": [
+        "OpenThemeData"
+      ],
+      "target": "_CompatOpenThemeData@8"
+    },
+    {
+      "ordinal": 189,
+      "names": [
+        "OpenThemeDataForDpi"
+      ],
+      "target": "uxtheme.OpenThemeDataForDpi"
+    },
+    {
+      "ordinal": 190,
+      "names": [
+        "SetThemeAppProperties"
+      ],
+      "target": "uxtheme.SetThemeAppProperties"
+    },
+    {
+      "ordinal": 191,
+      "names": [
+        "SetWindowTheme"
+      ],
+      "target": "uxtheme.SetWindowTheme"
+    },
+    {
+      "ordinal": 192,
+      "names": [
+        "SetWindowThemeAttribute"
+      ],
+      "target": "uxtheme.SetWindowThemeAttribute"
+    },
+    {
+      "ordinal": 193,
+      "names": [
+        "ThemeInitApiHook"
+      ],
+      "target": "uxtheme.ThemeInitApiHook"
+    }
+  ]
+}

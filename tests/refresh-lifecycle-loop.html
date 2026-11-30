@@ -1,0 +1,4 @@
+<html><head><title>IE6 refresh lifecycle regression</title></head><body><h1>Refresh lifecycle</h1><div id="content"></div><script>
+var n=0;function update(){var el=document.getElementById('content');el.innerHTML='<table><tr><td>Cycle '+(++n)+'</td></tr></table><input value="text"><select><option>one</option></select><img src="favicon.ico">';}
+update();setInterval(update,25);window.onbeforeunload=function(){document.getElementById('content').innerHTML='Leaving';};
+</script></body></html>

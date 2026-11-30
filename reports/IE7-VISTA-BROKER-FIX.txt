@@ -1,0 +1,135 @@
+IE7 Vista broker / Vista-UI compatibility - 2026-11-29
+====================================================
+
+Result
+------
+The missing COM class and required RPC interfaces now activate using original
+Microsoft Vista components, privately staged. The separate Vista-UI option
+works on the Windows 10 development host with Protected Mode OFF. Full Vista
+protected-mode process switching remains incompatible here. This distinction
+is explicit in the package entry point and readme; no full sandbox fix is
+claimed. The normal r13 browser runtimes remain unchanged.
+
+Architecture
+------------
+IE7's original XP frame calls class
+{300165D9-44B1-4C7A-AD58-4A9E7200E2E8}, IEUserBroker interface
+{1AC7516E-E6BB-4A69-B63F-E841904DC5A6}, when Vista code paths run.
+That user-broker implementation is in Vista IEUser.exe, absent from the XP
+payload. Its document-broker service creates the original frame class
+{9C7A1728-B694-427A-94A2-A1B2C60F0360}. XP's IEProxy omits the Vista RPC
+mapping for IShdocvwBroker {BDD751BF-D048-479D-93B7-872188C58B79}.
+The Vista ActiveX proxy provides both interfaces (10 and 96 methods).
+
+src/ie7_vista_broker.h starts the original broker in a child job owned by
+the browser. A unique temporary COM class identity per browser prevents one
+window from attaching to another window's broker. The private b7ole forwarder
+substitutes only CoRegisterClassObject's identity; other broker operations
+are native. A child-only environment block carries the identity without
+changing the parent environment. A broker loading IEFRAME reuses its own
+identity, preventing recursive broker launches.
+
+The b7ps adapter delegates to the original Vista ActiveX proxy factory under
+a distinct app-local identity. Only the two required interface mappings are
+added. Existing XP proxy mappings remain intact. The original document-broker
+class is mapped to original private IEFRAME in both process manifests.
+No system COM registration, system DLL replacement, desktop ACL changes or
+global feature-policy edits occur. The Microsoft implementation handles all
+native broker methods; no fabricated S_OK or substitute browser engine is used.
+
+Sources and provenance
+----------------------
+Original IEUser.exe: 6.0.6002.18972, reconstructed as data from Microsoft
+KB2898785. Its catalog-member signature verifies successfully with SignTool.
+https://www.microsoft.com/en-us/download/details.aspx?id=41432
+MSU SHA256: 3b99ecd5968c3c3cd646c8c4668e6cd61823585cc32b0b606d424b3b72476315
+Catalog: package_2_for_kb2898785~31bf3856ad364e35~x86~~6.0.1.0.cat
+
+Original actxprxy.dll: 6.0.6001.18000, extracted as data from the Microsoft
+Vista SP1 package used as a component source, not an OS installer.
+https://www.catalog.update.microsoft.com/ScopedViewInline.aspx?updateid=482d29fe-7a9b-46cc-a77e-0af94f146ce3
+Signed package SHA256:
+dd93be99db3ce3fc9dcf24424b4736debf142e40c2f57cd5b61f6a163fb5c5ee
+Native proxy SHA256:
+15099fc7a90b2e8d718d46e02d56026d56b3f043124c3455e79b7b44a027dd11
+The signed package validates as Microsoft Corporation; the staged proxy is
+byte-identical to the extracted file. Proxy MIDL tables are read as data.
+
+tools/unpack_cix.py reconstructs RAW/PA30/basis files and checks declared
+SHA-1 and size, using the documented Windows ApplyDeltaB API and DeltaFree:
+https://learn.microsoft.com/en-us/windows/win32/devnotes/msdelta-applydeltab
+tools/stage_ie7_vista_broker.py repeats source verification, adds manifests
+and stages a new runtime without replacing any existing implementation.
+Original broker executable changes are an OLE import-name substitution and
+manifest resources; its .text instructions are preserved. The original IE7
+browser/engine instruction sections are also preserved.
+
+Remaining full-Vista incompatibility
+------------------------------------
+After the broker/proxy repair, full Vista startup launches the PRIVATE
+iexplore child rather than failing class activation. Windows 10 USER32
+initialization in that child fails with 0xc0000142. Standard loader snaps
+in ie7-vista-broker/test-30/trace.txt identify USER32 DLL_PROCESS_ATTACH as the failure.
+No claim about the underlying desktop/token cause is made without further
+evidence. Both visible and inactive-desktop attempts fail. Do not confuse
+these full-mode failures with passing Vista-UI tests.
+
+The rejected in-process document-broker attempt is archived separately;
+the real document broker requires an RPC call context. It is not compiled
+or shipped as an adapter. The final implementation uses the real proxy and
+an out-of-process original IEUser server.
+
+UI-only compatibility
+---------------------
+IE_NATIVE_IE7_VISTA=1 remains process-local and Windows 8+ / IE7-only.
+IE_NATIVE_IE7_VISTA_UI_ONLY=1 additionally overrides private IERTUTIL ordinal
+42 (IsProtectedModeEnabled) to FALSE on that path. All other IERTUTIL exports
+forward to the preserved original module (i7rtutil.dll). Its original engine
+instructions are unchanged. Without UI_ONLY, ordinal 42 forwards normally.
+This retains the existing XP path's normal process privileges; it does not
+restore Protected Mode on Windows 10. It is not a new default in IENative.
+The entry script selects unchanged normal IE7 on real Vista, preserving its
+native behavior and confirmed Vista fixes. No new Vista execution is claimed.
+
+Validation
+----------
+Native IEBrokerProbe checks actual RPC activation, IEUserBroker QI,
+Initialize (returned PID equals the original broker process), known-object
+creation and IShdocvwBroker QI. All return genuine native success.
+ie7-vista-broker/native-rpc-proof-32.txt and
+ie7-vista-broker/exact-package-r32/native-rpc.txt record this.
+
+The separate UI mode passes original IE7 document/script markers, visible
+focused/unfocused/inactive address paint at 900/1400 pixels, local navigation
+including history/redirect/form/error page, three independent tabs and tab
+closure, 100 alternating refreshes with server load-sequence changes, and
+download cancellation followed by further navigation. Exact package results:
+ie7-vista-broker/exact-package-r32/summary.json. Actual OpenGlass appearance is not confirmed
+by these paint tests. Download Save is not covered by this turn's tests.
+
+Preservation
+------------
+The r32 portable package copies normal r13 IE6 (94 files), IE7 (156), IE8
+(174), and IE9 (175) byte for byte, plus the unchanged compact launcher.
+The new runtime is separate. Exact normal-path regression results are in
+ie7-vista-ui-r32-preservation-qa/summary.json. IE9's existing private-proxy
+progress and passive crash diagnostics remain; its intermittent close is
+not claimed fixed. Confirmed Vista r4 and all earlier packages are preserved.
+
+Portable package: IENative-IE7-Vista-UI-Test-20261129-r32.zip
+SHA256: a748750d9b831a4cee78087134db5b2537c90aa93b795442de10422cd7514787
+Run Start-IE7-Vista-UI.cmd for this comparison; normal IENative.exe uses r13.
+
+Final verification: all six exact-package IE7 checks and all 15 normal-path
+checks passed. The full CMake Release build passed. Package manifest hashes
+and ZIP CRCs passed. final-preservation-r32.json separately confirms original
+IE7 executable .text, engine files and original IERTUTIL content. Native
+IEUser .text differs only in the OLE import-name data, not its instructions.
+
+Source preparation: extract_embedded_cabs.py reads complete CAB headers from
+the already signed/verified SP1 executable without running its installer.
+The main part-01.cab contains the original ActiveX proxy. Extract its exact
+x86_microsoft-windows-activexproxy_31bf3856ad364e35_6.0.6001.18000_none_120e336fea4a5696/actxprxy.dll
+entry as data. The KB2898785 MSU contains its CAB; unpack_cix.py reconstructs
+that CAB's CIX members. stage_ie7_vista_broker.py validates the source hashes
+and catalog member again before staging. No downloaded installer was run.

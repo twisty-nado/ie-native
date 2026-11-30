@@ -1,0 +1,109 @@
+IE6 REFRESH CRASH FIX — 29 November 2026
+=======================================
+
+Result
+------
+Fixed the reproduced IE6 refresh crash by adding one registration-free COM
+mapping to src/ie6-private.manifest:
+  {3050F499-98B5-11CF-BB82-00AA00BDCE0B} -> private mshtml.dll, Apartment
+This is Microsoft's original CRecalcEngine (HTML recalculation service).
+The browser retains its original UI, MSHTML 6.0.2600.0 and scripting engine.
+No original DLL code, exception behavior or refresh command was patched.
+
+Crash diagnostics
+-----------------
+The saved minidumps were opened offline using Microsoft's DbgEng, obtained from
+the Microsoft.Debugging.Platform.DbgEng NuGet package, version 20260319.1511.0.
+Its dbgeng.dll Authenticode signature validates as Microsoft Corporation.
+tools/offline_dump.cpp is a small development-host-only DbgEng command frontend;
+it is not built into the application or loaded into browsers.
+
+Commands included .exr -1, .ecxr, kv, instruction disassembly and module lists.
+Both historical dumps show:
+  exception 0xc0000005, read address 0x3
+  private MSHTML RVA 0x22a5e1: mov ebx,[eax], eax=edi=3
+  the same following stack RVAs: 0x1a6e18, 0x14139b, 0x88408, 0x87fb2
+  both private IE6 MSHTML and a second, host MSHTML module loaded
+See refresh-fix/saved-dump-1.txt, saved-dump-2.txt and saved-context.txt.
+The old matching PDB was unavailable at the checked Microsoft symbol-server
+paths. Export-relative symbol labels in those logs are NOT function names;
+stack unwind warnings are retained. Analysis uses image-relative addresses,
+actual instructions, original registration data and controlled reproduction.
+
+The call path at private MSHTML RVA 0x1a6d6b creates CLSID_CRecalcEngine, obtains
+IObjectWithSite and caches the returned object. Its subsequent path calls into
+the original recalculation implementation, where the invalid object state is
+observed. reports/mshtml.dll-registration.txt, extracted from the original
+payload, identifies this exact class and Apartment threading model. The IE6
+manifest lacked it; Windows could resolve it to the host's MSHTML instead.
+IE7 and IE8 already included their own private mapping for the class.
+
+Controlled reproduction and fix
+------------------------------
+tests/refresh-recalc.html explicitly exercises the original CSS expression
+engine and checks a computed width of 160px before emitting the existing HTML
+and JavaScript markers. With the old manifest it failed in both runs; the first
+failed by the second refresh. The new dump has the SAME 0x22a5e1 instruction,
+invalid address 0x3 and following stack RVAs as the saved dumps. See
+refresh-fix/baseline-recalc/ and refresh-fix/reproduced-dump.txt.
+
+An isolated copy of the same runtime with ONLY the recalculation class mapped
+to private MSHTML passed three independent 100-refresh expression runs, including
+both markers. Its loaded-module list contains only the private MSHTML.
+It also passed two independent 100-refresh iframe/DOM/image runs, ending in
+complete documents. No relaxed --allow-loading success was used.
+These results identify the missing COM isolation as the cause of the reproduced
+fault. They do not prove every possible IE6 lifetime/refresh problem is solved.
+
+Installation and preservation
+-----------------------------
+tools/update_ie6_manifest.py embeds the source manifest into a temporary copy,
+checks that all executable code sections remain byte-identical, retains a
+uniquely named previous private executable, and replaces only the staged private
+EXE. It updates the executable hash in private-patches.json. The applied change
+is recorded in refresh-fix/manifest-update-20261129-191255-196575.json.
+The default runtime passed 30 additional expression refreshes, strict native
+page markers, and an actual launcher startup check after installation.
+tools/stage_private.py already embeds the same source manifest for future builds.
+
+No IE6 engine DLL changed. The original extraction and the full IE7 private
+runtime match the recovery snapshot. The existing interactive IE7 process was
+left running. The old complete snapshot remains at:
+  C:\Users\twisty\Documents\ChatGPT\stuff\ie-native-recovery-20261129
+The old private EXE is also retained beside the fixed executable as
+iexplore.exe.before-recalc-20261129-191255-196575.
+
+Build and regression checks
+---------------------------
+PASS: Release/v141 Win32 build (refresh-fix/final-build.log).
+PASS: 18 EXE/DLL x86 OS/subsystem <=6.0 headers (vista-headers.json).
+PASS: 300 expression + 200 iframe + 30 installed expression refreshes.
+PASS: native IE6 page markers and actual launcher path after installation.
+PASS: IE7 strict local HTML/JavaScript test and actual launcher/UI checks at
+      widths 900/1400, focus/paint, search, original icon and taskbar properties.
+PASS: original source payloads and IE7/IE8 existing private-runtime preservation
+      (refresh-fix/preservation.json, 662 files checked against recovery hashes).
+
+No new product API dependency was introduced by the manifest or harness fix.
+Vista SP2 x86 is still the target; actual Vista SP2 runtime behavior is untested.
+Validation host: Windows 10 Pro x64 19044, with Windhawk modules present.
+Extended stability and a stock-host comparison remain outstanding.
+
+Reproduction
+------------
+After building the normal harness, use a new report name for every invocation:
+  python tools/refresh_regression.py new-recalc-run runtime/ie6-private --repeat 3 --count 100 --markers
+  python tools/refresh_regression.py new-frame-run runtime/ie6-private --repeat 2 --count 100 --page refresh-frames.html
+The tool serves tests only on 127.0.0.1, uses the existing non-debugger harness
+on a private desktop and rejects overwriting evidence. It checks that only the
+selected private MSHTML is loaded. The explicit baseline runs used the old
+manifest; do not roll the working runtime back to reproduce the crash. Build
+a separate copy from the recovery snapshot or retained executable instead.
+
+Diagnostic references
+---------------------
+Microsoft DbgEng package:
+  https://www.nuget.org/packages/Microsoft.Debugging.Platform.DbgEng/20260319.1511.0
+Microsoft exception-context command:
+  https://learn.microsoft.com/en-us/windows-hardware/drivers/debuggercmds/-ecxr--display-exception-context-record-
+

@@ -1,0 +1,74 @@
+IE7 Vista version spoof experiment - 2026-11-29
+=============================================
+
+Request: try Vista spoofing for IE7 while preserving working IE8, actual
+Vista fixes and IE9 progress. No global settings or registrations changed.
+
+Implementation
+--------------
+src/compat.cpp adds IE_NATIVE_IE7_VISTA=1, effective only with k7rnel32
+loaded, k8rnel32 absent, real host Windows 8+, and FORCE_XP absent.
+Private GetVersion/GetVersionExA/W report Vista SP2 6.0.6002, and private
+IsCompositionActive forwards the real response. On actual Vista the
+existing native-version branch still runs; XP fallback still takes priority.
+The experimental modern-glass path keeps field-only opaque child surfaces
+and lifecycle repaint handling, but leaves frame extension to original IE7.
+Native WM_PAINT/theme drawing remains active; no forced unthemed fields.
+
+Build and local results
+-----------------------
+k7rnel32 and u7theme compile with the existing v141 static-runtime build.
+Both have x86 PE OS/subsystem 6.0 headers. No Vista runtime test is claimed.
+r17: direct Vista spoof starts about:blank, but fields inherit frame colour
+and strict paint checks fail (both widths, focus/unfocus/inactive state).
+r18: adding existing field-only opacity repair passes these checks at
+900/1400 widths. This does not establish correct OpenGlass appearance.
+Original toolbar appearance still needs comparison.
+
+HTTP regression: visible and inactive-desktop native-page-ie7.html launches
+exit before displaying the page. The attempted refresh sequence cannot run.
+The native test server received no request from the Vista-spoofed runs;
+its one GET was from the successful XP-fallback comparison.
+The same candidate with IE_NATIVE_FORCE_XP=1 loads the fixture and verifies
+its IE7 document markers. Do not count the failed refresh run as coverage.
+
+Standard debugger evidence (vista-spoof-r18/vista-page-trace.txt):
+SHCoCreateInstanceAC+0x9e requests class
+{300165D9-44B1-4C7A-AD58-4A9E7200E2E8}, interface
+{1AC7516E-E6BB-4A69-B63F-E841904DC5A6}, context 0x40004.
+CoCreateInstance returns 0x80040154 (class not registered).
+IEWinMain+0x386 exits with code zero. This is a normal startup failure,
+not an observed access violation. Microsoft IE7 public symbols resolve
+the call sites. A missing Vista-path COM dependency is the leading cause;
+the trace does not identify a complete replacement implementation.
+
+Preservation and packaging
+--------------------------
+tools/package_ie7_vista_experiment.py copies r13 without replacing existing
+artifacts. Normal IE6 (94 files), IE7 (156), IE8 (174), IE9 (175) are all
+byte-identical to r13. Its launcher, tests and compact interface remain.
+Only the additional IE7 experimental runtime differs: k7rnel32/u7theme
+helpers and iexplore manifest. Original IE7 executable .text is identical;
+all its other original browser/engine files are byte-identical to r13.
+IE7 experiment manifest retains private COM mappings and adds the original
+IEFRAME common-controls v6 dependency and modern child-surface awareness.
+No IE9 diagnostic/BHO experiments are promoted into this release.
+
+Confirmed Vista r4 ZIP still has SHA256
+6dc264191c62f5eebd5ed93c4baf6b34cd98b527db7f4adae0c0bdd1479d4a2d.
+Pre-change sources/hash checkpoint:
+../ie-native-ie7-vista-spoof-checkpoint-20261129
+Exact normal-runtime QA: ie7-vista-experiment-r18-preservation-qa/summary.json.
+
+Conclusion
+----------
+Keep full Vista spoofing opt-in, for appearance investigation. Do not enable
+it as the normal Windows 10 path: about:blank rendering alone conceals a
+repeatable HTTP-startup regression. IE8 r13 stays the user-confirmed build.
+IE9's intermittent browsing/refresh close remains unresolved.
+
+Final regression: all 15 exact-package normal-path checks passed, including
+IE8 navigation/tabs/200 refreshes/download cancellation and IE9 navigation/
+tabs/100 refreshes/private engine identity. All package hashes still match.
+These passes do not cover the failing experimental IE7 HTTP path or prove
+OpenGlass appearance, and do not resolve the intermittent IE9 close.

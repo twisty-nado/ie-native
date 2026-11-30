@@ -1,0 +1,955 @@
+<?xml version='1.0' encoding='utf-8'?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  <assemblyIdentity version="7.0.5730.13" processorArchitecture="x86" name="IENative.IE7.Private" type="win32" />
+  <file name="mstime.dll">
+    <comClass clsid="{0019A09D-1A81-41C5-89EC-D9E737811303}" threadingModel="both" />
+    <comClass clsid="{16911A65-D41D-4431-87F7-E757F4D03BD8}" threadingModel="both" />
+    <comClass clsid="{17237A20-3ADB-48EC-B182-35291F115790}" threadingModel="both" />
+    <comClass clsid="{332B2A56-F86C-47E7-8602-FC42AC8B9920}" threadingModel="both" />
+    <comClass clsid="{62F75052-F3EC-4A64-84FB-AB18E0746ED8}" threadingModel="both" />
+    <comClass clsid="{A951B11A-C712-45B3-B884-2469A6243368}" threadingModel="Both" />
+    <comClass clsid="{BA91CE53-BAEB-4F05-861C-0A2A0934F82E}" threadingModel="both" />
+    <comClass clsid="{C54515D0-F2E5-4BDD-AA86-1E4F23E480E7}" threadingModel="both" />
+    <comClass clsid="{F99D135A-C07C-449E-965C-7DBB7C554A51}" threadingModel="both" />
+  </file>
+  <file name="dxtmsft.dll">
+    <comClass clsid="{00C429C0-0BA9-11D2-A484-00C04F8EFB69}" threadingModel="Both" />
+    <comClass clsid="{049F2CE6-D996-4721-897A-DB15CE9EB73D}" threadingModel="Both" />
+    <comClass clsid="{0C7EFBDE-0303-4C6F-A4F7-31FA2BE5E397}" threadingModel="Both" />
+    <comClass clsid="{164484A9-35D9-4FB7-9FAB-48273B96AA1D}" threadingModel="Both" />
+    <comClass clsid="{16B280C5-EE70-11D1-9066-00C04FD9189D}" threadingModel="Both" />
+    <comClass clsid="{16B280C8-EE70-11D1-9066-00C04FD9189D}" threadingModel="Both" />
+    <comClass clsid="{1E54333B-2A00-11D1-8198-0000F87557DB}" threadingModel="Both" />
+    <comClass clsid="{23E26328-3928-40F2-95E5-93CAD69016EB}" threadingModel="Both" />
+    <comClass clsid="{2BC0EF29-E6BA-11D1-81DD-0000F87557DB}" threadingModel="Both" />
+    <comClass clsid="{2E7700B7-27C4-437F-9FBF-1E8BE2817566}" threadingModel="Both" />
+    <comClass clsid="{3A04D93B-1EDD-4F3F-A375-A03EC19572C4}" threadingModel="Both" />
+    <comClass clsid="{3F69F351-0379-11D2-A484-00C04F8EFB69}" threadingModel="Both" />
+    <comClass clsid="{421516C1-3CF8-11D2-952A-00C04FA34F05}" threadingModel="Both" />
+    <comClass clsid="{424B71AF-0695-11D2-A484-00C04F8EFB69}" threadingModel="Both" />
+    <comClass clsid="{4A03DCB9-6E17-4A39-8845-4EE7DC5331A5}" threadingModel="Both" />
+    <comClass clsid="{4ABF5A06-5568-4834-BEE3-327A6D95A685}" threadingModel="Both" />
+    <comClass clsid="{4CCEA634-FBE0-11D1-906A-00C04FD9189D}" threadingModel="Both" />
+    <comClass clsid="{5AE1DAE0-1461-11D2-A484-00C04F8EFB69}" threadingModel="Both" />
+    <comClass clsid="{623E2882-FC0E-11D1-9A77-0000F8756A10}" threadingModel="Both" />
+    <comClass clsid="{63A4B1FC-259A-4A5B-8129-A83B8C9E6F4F}" threadingModel="Both" />
+    <comClass clsid="{7312498D-E87A-11D1-81E0-0000F87557DB}" threadingModel="Both" />
+    <comClass clsid="{7658F2A2-0A83-11D2-A484-00C04F8EFB69}" threadingModel="Both" />
+    <comClass clsid="{76F363F2-7E9F-4ED7-A6A7-EE30351B6628}" threadingModel="Both" />
+    <comClass clsid="{810E402F-056B-11D2-A484-00C04F8EFB69}" threadingModel="Both" />
+    <comClass clsid="{93073C40-0BA5-11D2-A484-00C04F8EFB69}" threadingModel="Both" />
+    <comClass clsid="{9A43A844-0831-11D1-817F-0000F87557DB}" threadingModel="Both" />
+    <comClass clsid="{9A4A4A51-FB3A-4F4B-9B57-A2912A289769}" threadingModel="Both" />
+    <comClass clsid="{9F8E6421-3D9B-11D2-952A-00C04FA34F05}" threadingModel="Both" />
+    <comClass clsid="{A1BFB370-5A9F-4429-BB72-B13E2FEAEDEF}" threadingModel="Both" />
+    <comClass clsid="{ACA97E00-0C7D-11D2-A484-00C04F8EFB69}" threadingModel="Both" />
+    <comClass clsid="{ADC6CB82-424C-11D2-952A-00C04FA34F05}" threadingModel="Both" />
+    <comClass clsid="{ADC6CB86-424C-11D2-952A-00C04FA34F05}" threadingModel="Both" />
+    <comClass clsid="{ADC6CB88-424C-11D2-952A-00C04FA34F05}" threadingModel="Both" />
+    <comClass clsid="{AF279B30-86EB-11D1-81BF-0000F87557DB}" threadingModel="Both" />
+    <comClass clsid="{B3EE7802-8224-4787-A1EA-F0DE16DEABD3}" threadingModel="Both" />
+    <comClass clsid="{B96F67A2-30C2-47E8-BD85-70A2C948B50F}" threadingModel="Both" />
+    <comClass clsid="{C3BDF740-0B58-11D2-A484-00C04F8EFB69}" threadingModel="Both" />
+    <comClass clsid="{D1C5A1E7-CC47-4E32-BDD2-4B3C5FC50AF5}" threadingModel="Both" />
+    <comClass clsid="{DD13DE77-D3BA-42D4-B5C6-7745FA4E2D4B}" threadingModel="Both" />
+    <comClass clsid="{E31E87C4-86EA-4940-9B8A-5BD5D179A737}" threadingModel="Both" />
+    <comClass clsid="{E6E73D20-0C8A-11D2-A484-00C04F8EFB69}" threadingModel="Both" />
+    <comClass clsid="{E71B4063-3E59-11D2-952A-00C04FA34F05}" threadingModel="Both" />
+    <comClass clsid="{EC9BA17D-60B5-462B-A6D8-14B89057E22A}" threadingModel="Both" />
+    <comClass clsid="{F088DE73-BDD0-4E3C-81F8-6D32F4FE9D28}" threadingModel="Both" />
+    <comClass clsid="{F515306D-0156-11D2-81EA-0000F87557DB}" threadingModel="Both" />
+    <comClass clsid="{F515306E-0156-11D2-81EA-0000F87557DB}" threadingModel="Both" />
+    <comClass clsid="{F7F4A1B6-8E87-452F-A2D7-3077F508DBC0}" threadingModel="Both" />
+    <comClass clsid="{F9EFBEC2-4302-11D2-952A-00C04FA34F05}" threadingModel="Both" />
+  </file>
+  <file name="ieframe.dll">
+    <comClass clsid="{05BDC38E-5493-487A-A7FF-8CF2246ABC13}" threadingModel="Apartment" />
+    <comClass clsid="{06EEE834-461C-42C2-8DCF-1502B527B1F9}" threadingModel="Apartment" />
+    <comClass clsid="{07C45BB1-4A8C-4642-A1F5-237E7215FF66}" threadingModel="Apartment" />
+    <comClass clsid="{1C1EDB47-CE22-4BBB-B608-77B48F83C823}" threadingModel="Apartment" />
+    <comClass clsid="{1D1F0730-0748-4B5F-81DF-865694BD07AC}" threadingModel="Apartment" />
+    <comClass clsid="{205D7A97-F16D-4691-86EF-F3075DCCA57D}" threadingModel="Apartment" />
+    <comClass clsid="{2183DACA-D0BF-4A31-97F7-B87618A81955}" threadingModel="Apartment" />
+    <comClass clsid="{2B4F54B1-3D6D-11D0-8258-00C04FD5AE38}" threadingModel="Apartment" />
+    <comClass clsid="{3028902F-6374-48B2-8DC6-9725E775B926}" threadingModel="Apartment" />
+    <comClass clsid="{30D02401-6A81-11D0-8274-00C04FD5AE38}" threadingModel="Apartment" />
+    <comClass clsid="{34A3D570-67D9-4265-A9EE-8C3FA3DFECCF}" threadingModel="Apartment" />
+    <comClass clsid="{3C374A40-BAE4-11CF-BF7D-00AA006946EE}" threadingModel="Apartment" />
+    <comClass clsid="{3DC7A020-0ACD-11CF-A9BB-00AA004AE837}" threadingModel="Apartment" />
+    <comClass clsid="{3E71F26D-136F-4545-813F-35276024B705}" threadingModel="Apartment" />
+    <comClass clsid="{43886CD5-6529-41C4-A707-7B3C92C05E68}" threadingModel="Apartment" />
+    <comClass clsid="{44C76ECD-F7FA-411C-9929-1B77BA77F524}" threadingModel="Apartment" />
+    <comClass clsid="{4B78D326-D922-44F9-AF2A-07805C2A3560}" threadingModel="Apartment" />
+    <comClass clsid="{528D46B3-3A4B-4B13-BF74-D9CBD7306E07}" threadingModel="Apartment" />
+    <comClass clsid="{53510D24-57EB-4713-9AFB-E6E60530B87E}" threadingModel="Apartment" />
+    <comClass clsid="{55136805-B2DE-11D1-B9F2-00A0C98BC547}" threadingModel="Apartment" />
+    <comClass clsid="{553858A7-4922-4E7E-B1C1-97140C1C16EF}" threadingModel="Apartment" />
+    <comClass clsid="{6038EF75-ABFC-4E59-AB6F-12D397F6568D}" threadingModel="Apartment" />
+    <comClass clsid="{64AB4BB7-111E-11D1-8F79-00C04FC2FBE1}" threadingModel="Apartment" />
+    <comClass clsid="{6B4ECC4F-16D1-4474-94AB-5A763F2A54AE}" threadingModel="Apartment" />
+    <comClass clsid="{6CF48EF8-44CD-45D2-8832-A16EA016311B}" threadingModel="Apartment" />
+    <comClass clsid="{7057E952-BD1B-11D1-8919-00C04FC2C836}" threadingModel="Apartment" />
+    <comClass clsid="{73CFD649-CD48-4FD8-A272-2070EA56526B}" threadingModel="Apartment" />
+    <comClass clsid="{75847177-F077-4171-BD2C-A6BB2164FBD0}" threadingModel="Apartment" />
+    <comClass clsid="{7BD29E00-76C1-11CF-9DD0-00A0C9034933}" threadingModel="Apartment" />
+    <comClass clsid="{7BD29E01-76C1-11CF-9DD0-00A0C9034933}" threadingModel="Apartment" />
+    <comClass clsid="{871C5380-42A0-1069-A2EA-08002B30309D}" threadingModel="Apartment" />
+    <comClass clsid="{8856F961-340A-11D0-A96B-00C04FD705A2}" threadingModel="Apartment" />
+    <comClass clsid="{8E6E6079-0CB7-11D2-8F10-0000F87ABD16}" threadingModel="Apartment" />
+    <comClass clsid="{9271516F-F860-4A02-8F0C-BDAF8A5D13A4}" threadingModel="Apartment" />
+    <comClass clsid="{98FF6D4B-6387-4B0A-8FBD-C5C4BB17B4F8}" threadingModel="Apartment" />
+    <comClass clsid="{9A096BB5-9DC3-4D1C-8526-C3CBF991EA4E}" threadingModel="Apartment" />
+    <comClass clsid="{9B0EFD60-F7B0-11D0-BAEF-00C04FC308C9}" threadingModel="Apartment" />
+    <comClass clsid="{9BA05972-F6A8-11CF-A442-00A0C90A8F39}" threadingModel="Apartment" />
+    <comClass clsid="{9D958C62-3954-4B44-8FAB-C4670C1DB4C2}" threadingModel="Apartment" />
+    <comClass clsid="{9FAE1230-74AC-4E33-B59C-4051BBEB0803}" threadingModel="Both" />
+    <comClass clsid="{A6B222AB-A5EA-4899-B230-084657EDDC7D}" threadingModel="Apartment" />
+    <comClass clsid="{AA0AF823-B0D0-40C7-AE77-F13B14D9FFAE}" threadingModel="Apartment" />
+    <comClass clsid="{AAC2B978-266D-48AE-AA28-60A3EBB872D0}" threadingModel="Apartment" />
+    <comClass clsid="{ACE52D03-E5CD-4B20-82FF-E71B11BEAE1D}" threadingModel="Apartment" />
+    <comClass clsid="{B31C5FAE-961F-415B-BAF0-E697A5178B94}" threadingModel="Apartment" />
+    <comClass clsid="{BC476F4C-D9D7-4100-8D4E-E043F6DEC409}" threadingModel="Apartment" />
+    <comClass clsid="{BFAD62EE-9D54-4B2A-BF3B-76F90697BD2A}" threadingModel="Apartment" />
+    <comClass clsid="{C21B45B8-5D76-4575-BA27-54823098C491}" threadingModel="Apartment" />
+    <comClass clsid="{CFBFAE00-17A6-11D0-99CB-00C04FD64497}" threadingModel="Apartment" />
+    <comClass clsid="{DC651A43-0720-4A2B-9971-BD2EF1329A3D}" threadingModel="Apartment" />
+    <comClass clsid="{E569BDE7-A8DC-47F3-893F-FD2B31B3EEFD}" threadingModel="Apartment" />
+    <comClass clsid="{E6EE9AAC-F76B-4947-8260-A9F136138E11}" threadingModel="Apartment" />
+    <comClass clsid="{E7E4BC40-E76A-11CE-A9BB-00AA004AE837}" threadingModel="Apartment" />
+    <comClass clsid="{EAB22AC3-30C1-11CF-A7EB-0000C05BAE0B}" threadingModel="Apartment" />
+    <comClass clsid="{F2CF5485-4E02-4F68-819C-B92DE9277049}" threadingModel="Apartment" />
+    <comClass clsid="{F83DAC1C-9BB9-4F2B-B619-09819DA81B0E}" threadingModel="Apartment" />
+    <comClass clsid="{FAC3CBF6-8697-43D0-BAB9-DCD1FCE19D75}" threadingModel="Both" />
+    <comClass clsid="{FADE020C-B6CB-400B-B794-5A51C9A5F6D0}" threadingModel="Apartment" />
+    <comClass clsid="{FBF23B40-E3F0-101B-8488-00AA003E56F8}" threadingModel="Apartment" />
+    <comClass clsid="{FDE7673D-2E19-4145-8376-BBD58C4BC7BA}" threadingModel="Apartment" />
+    <comClass clsid="{FF393560-C2A7-11CF-BFF4-444553540000}" threadingModel="Apartment" />
+    <comClass clsid="{FFD90217-F7C2-4434-9EE1-6F1B530DB20F}" threadingModel="Apartment" />
+  </file>
+  <file name="mshtml.dll">
+    <comClass clsid="{05F6FE1A-ECEF-11D0-AAE7-00C04FC9B304}" threadingModel="Apartment" />
+    <comClass clsid="{18845040-0FA5-11D1-BA19-00C04FD912D0}" threadingModel="Apartment" />
+    <comClass clsid="{25336920-03F9-11CF-8FD0-00AA00686F13}" threadingModel="Apartment" />
+    <comClass clsid="{25336921-03F9-11CF-8FD0-00AA00686F13}" threadingModel="Apartment" />
+    <comClass clsid="{3050F391-98B5-11CF-BB82-00AA00BDCE0B}" threadingModel="Apartment" />
+    <comClass clsid="{3050F3B2-98B5-11CF-BB82-00AA00BDCE0B}" threadingModel="Apartment" />
+    <comClass clsid="{3050F3B3-98B5-11CF-BB82-00AA00BDCE0B}" threadingModel="Apartment" />
+    <comClass clsid="{3050F3B4-98B5-11CF-BB82-00AA00BDCE0B}" threadingModel="Apartment" />
+    <comClass clsid="{3050F3BB-98B5-11CF-BB82-00AA00BDCE0B}" threadingModel="Apartment" />
+    <comClass clsid="{3050F3BC-98B5-11CF-BB82-00AA00BDCE0B}" threadingModel="Apartment" />
+    <comClass clsid="{3050F3C2-98B5-11CF-BB82-00AA00BDCE0B}" threadingModel="Apartment" />
+    <comClass clsid="{3050F3D6-98B5-11CF-BB82-00AA00BDCE0B}" threadingModel="Apartment" />
+    <comClass clsid="{3050F3D9-98B5-11CF-BB82-00AA00BDCE0B}" threadingModel="Apartment" />
+    <comClass clsid="{3050F3DA-98B5-11CF-BB82-00AA00BDCE0B}" threadingModel="Apartment" />
+    <comClass clsid="{3050F406-98B5-11CF-BB82-00AA00BDCE0B}" threadingModel="Apartment" />
+    <comClass clsid="{3050F499-98B5-11CF-BB82-00AA00BDCE0B}" threadingModel="Apartment" />
+    <comClass clsid="{3050F4F8-98B5-11CF-BB82-00AA00BDCE0B}" threadingModel="Apartment" />
+    <comClass clsid="{3050F5C8-98B5-11CF-BB82-00AA00BDCE0B}" threadingModel="Apartment" />
+    <comClass clsid="{3050F667-98B5-11CF-BB82-00AA00BDCE0B}" threadingModel="Apartment" />
+    <comClass clsid="{3050F67D-98B5-11CF-BB82-00AA00BDCE0B}" threadingModel="Apartment" />
+    <comClass clsid="{429AF92C-A51F-11D2-861E-00C04FA35C89}" threadingModel="Apartment" />
+    <comClass clsid="{607FD4E8-0A03-11D1-AB1D-00C04FC9B304}" threadingModel="Apartment" />
+    <comClass clsid="{AE24FDAE-03C6-11D1-8B76-0080C744F389}" threadingModel="Apartment" />
+  </file>
+  <file name="urlmon.dll">
+    <comClass clsid="{0968E258-16C7-4DBA-AA86-462DD61E31A3}" threadingModel="Apartment" />
+    <comClass clsid="{32B533BB-EDAE-11D0-BD5A-00AA00B92AF1}" threadingModel="Apartment" />
+    <comClass clsid="{3DD53D40-7B8B-11D0-B013-00AA0059CE02}" threadingModel="Apartment" />
+    <comClass clsid="{54C37CD0-D944-11D0-A9F4-006097942311}" threadingModel="Apartment" />
+    <comClass clsid="{79EAC9E0-BAF9-11CE-8C82-00AA004BA90B}" threadingModel="Apartment" />
+    <comClass clsid="{79EAC9E2-BAF9-11CE-8C82-00AA004BA90B}" threadingModel="Apartment" />
+    <comClass clsid="{79EAC9E3-BAF9-11CE-8C82-00AA004BA90B}" threadingModel="Apartment" />
+    <comClass clsid="{79EAC9E5-BAF9-11CE-8C82-00AA004BA90B}" threadingModel="Apartment" />
+    <comClass clsid="{79EAC9E6-BAF9-11CE-8C82-00AA004BA90B}" threadingModel="Apartment" />
+    <comClass clsid="{79EAC9E7-BAF9-11CE-8C82-00AA004BA90B}" threadingModel="Apartment" />
+    <comClass clsid="{79EAC9F1-BAF9-11CE-8C82-00AA004BA90B}" threadingModel="Apartment" />
+    <comClass clsid="{79EAC9F2-BAF9-11CE-8C82-00AA004BA90B}" threadingModel="Apartment" />
+    <comClass clsid="{7B8A2D94-0AC9-11D1-896C-00C04FB6BFC4}" threadingModel="Both" />
+    <comClass clsid="{7B8A2D95-0AC9-11D1-896C-00C04FB6BFC4}" threadingModel="Both" />
+    <comClass clsid="{8F6B0360-B80D-11D0-A9B3-006097942311}" threadingModel="Apartment" />
+    <comClass clsid="{B15B8DC0-C7E1-11D0-8680-00AA00BDCB71}" threadingModel="Apartment" />
+    <comClass clsid="{DF2FCE13-25EC-45BB-9D4C-CECD47C2430C}" threadingModel="Both" />
+  </file>
+  <file name="msfeeds.dll">
+    <comClass clsid="{0B6D74FE-AD29-4C92-AC06-F06BC2F238A7}" threadingModel="Apartment" />
+    <comClass clsid="{F4D36777-EAED-4CC5-9FE7-827BE5190B20}" threadingModel="Apartment" />
+    <comClass clsid="{FAEB54C4-F66F-4806-83A0-805299F5E3AD}" threadingModel="Both" />
+    <comClass clsid="{FE6B11C3-C72E-4061-86C6-9D163121F229}" threadingModel="Both" />
+  </file>
+  <file name="dxtrans.dll">
+    <comClass clsid="{0E890F83-5F79-11D1-9043-00C04FD9189D}" threadingModel="Both" />
+    <comClass clsid="{385A91BC-1E8A-4E4A-A7A6-F4FC1E6CA1BD}" threadingModel="Apartment" />
+    <comClass clsid="{3E669F1D-9C23-11D1-9053-00C04FD9189D}" threadingModel="Both" />
+    <comClass clsid="{473AA80B-4577-11D1-81A8-0000F87557DB}" threadingModel="Both" />
+    <comClass clsid="{4CB26C03-FF93-11D0-817E-0000F87557DB}" threadingModel="Both" />
+    <comClass clsid="{54702535-2606-11D1-999C-0000F8756A10}" threadingModel="Both" />
+    <comClass clsid="{555278E2-05DB-11D1-883A-3C8B00C10000}" threadingModel="Both" />
+    <comClass clsid="{649EEC1E-B579-4E8C-BB3B-4997F8426536}" threadingModel="Apartment" />
+    <comClass clsid="{81397204-F51A-4571-8D7B-DC030521AABD}" threadingModel="Apartment" />
+    <comClass clsid="{8652CE55-9E80-11D1-9053-00C04FD9189D}" threadingModel="Both" />
+    <comClass clsid="{A7EE7F34-3BD1-427F-9231-F941E9B7E1FE}" threadingModel="Apartment" />
+    <comClass clsid="{C6365470-F667-11D1-9067-00C04FD9189D}" threadingModel="Both" />
+    <comClass clsid="{D1FE6762-FC48-11D0-883A-3C8B00C10000}" threadingModel="Both" />
+  </file>
+  <file name="icardie.dll">
+    <comClass clsid="{19916E01-B44E-4E31-94A4-4696DF46157B}" threadingModel="Apartment" />
+    <comClass clsid="{C2C4F00A-720E-4389-AEB9-E9C4B0D93C6F}" threadingModel="Apartment" />
+  </file>
+  <file name="iepeers.dll">
+    <comClass clsid="{3050F4CF-98B5-11CF-BB82-00AA00BDCE0B}" threadingModel="Apartment" />
+    <comClass clsid="{3050F5BE-98B5-11CF-BB82-00AA00BDCE0B}" threadingModel="Apartment" />
+    <comClass clsid="{3050F664-98B5-11CF-BB82-00AA00BDCE0B}" threadingModel="Apartment" />
+    <comClass clsid="{3050F6B3-98B5-11CF-BB82-00AA00BDCE0B}" threadingModel="Apartment" />
+    <comClass clsid="{3050F6CD-98B5-11CF-BB82-00AA00BDCE0B}" threadingModel="Apartment" />
+    <comClass clsid="{3050F6D4-98B5-11CF-BB82-00AA00BDCE0B}" threadingModel="Apartment" />
+    <comClass clsid="{7E8BC44E-AEFF-11D1-89C2-00C04FB6BFC4}" threadingModel="Apartment" />
+  </file>
+  <file name="mshtmled.dll">
+    <comClass clsid="{3050F4E1-98B5-11CF-BB82-00AA00BDCE0B}" threadingModel="Apartment" />
+    <comClass clsid="{3050F4F5-98B5-11CF-BB82-00AA00BDCE0B}" threadingModel="Apartment" />
+    <comClass clsid="{3050F819-98B5-11CF-BB82-00AA00BDCE0B}" threadingModel="Apartment" />
+  </file>
+  <file name="imgutil.dll">
+    <comClass clsid="{30C3B080-30FB-11D0-B724-00AA006C1A01}" threadingModel="Both" />
+    <comClass clsid="{6A01FDA0-30DF-11D0-B724-00AA006C1A01}" threadingModel="Both" />
+    <comClass clsid="{A860CE50-3910-11D0-86FC-00A0C913F750}" threadingModel="Both" />
+  </file>
+  <file name="tdc.ocx">
+    <comClass clsid="{333C7BC4-460F-11D0-BC04-0080C7055A83}" threadingModel="Apartment" />
+  </file>
+  <file name="msfeedsbs.dll">
+    <comClass clsid="{4C6470A6-3F91-4F41-850B-DB9BCD074537}" threadingModel="Apartment" />
+    <comClass clsid="{55B70DEC-4B3B-4E26-AE9C-9E8D131843A1}" threadingModel="Both" />
+    <comClass clsid="{C8059EB6-D2FC-4ECF-A15F-AF427F5E4DB6}" threadingModel="Both" />
+  </file>
+  <file name="licmgr10.dll">
+    <comClass clsid="{5220CB21-C88D-11CF-B347-00AA00A28331}" threadingModel="Apartment" />
+  </file>
+  <file name="ieaksie.dll">
+    <comClass clsid="{5A7B63E0-F9BC-11D2-BBE5-00C04F86AE3B}" threadingModel="Apartment" />
+    <comClass clsid="{D524927D-6C08-46BF-86AF-391534D779D3}" threadingModel="Apartment" />
+    <comClass clsid="{FC715823-C5FB-11D1-9EEF-00A0C90347FF}" threadingModel="Apartment" />
+  </file>
+  <file name="inseng.dll">
+    <comClass clsid="{6E449686-C509-11CF-AAFA-00AA00B6015C}" threadingModel="Apartment" />
+    <comClass clsid="{BFC880F1-7484-11D0-8309-00AA00B6015C}" threadingModel="Apartment" />
+  </file>
+  <file name="occache.dll">
+    <comClass clsid="{8369AB20-56C9-11D0-94E8-00AA0059CE02}" threadingModel="Apartment" />
+    <comClass clsid="{88C6C381-2E85-11D0-94DE-444553540000}" threadingModel="Apartment" />
+  </file>
+  <file name="pngfilt.dll">
+    <comClass clsid="{A3CCEDF7-2DE2-11D0-86F4-00A0C913F750}" threadingModel="Both" />
+  </file>
+  <file name="vbscript.dll">
+    <comClass clsid="{B54F3741-5B07-11CF-A4B0-00AA004A55E8}" threadingModel="Both" />
+  </file>
+  <file name="ieproxy.dll">
+    <comClass clsid="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" threadingModel="Both" />
+  </file>
+  <file name="ieapfltr.dll">
+    <comClass clsid="{E48B2549-D510-4A76-8A5F-FC126A6215F0}" threadingModel="Both" />
+  </file>
+  <file name="jscript.dll">
+    <comClass clsid="{F414C260-6AC0-11CF-B6D1-00AA00BBBB58}" threadingModel="Both" />
+    <comClass clsid="{F414C261-6AC0-11CF-B6D1-00AA00BBBB58}" threadingModel="Both" />
+    <comClass clsid="{F414C262-6AC0-11CF-B6D1-00AA00BBBB58}" threadingModel="Both" />
+  </file>
+  <comInterfaceExternalProxyStub iid="{000214E2-0000-0000-C000-000000000046}" name="IShellBrowser" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="18" />
+  <comInterfaceExternalProxyStub iid="{000214E3-0000-0000-C000-000000000046}" name="IShellView" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="16" />
+  <comInterfaceExternalProxyStub iid="{000214E5-0000-0000-C000-000000000046}" name="IShellIcon" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{000214E6-0000-0000-C000-000000000046}" name="IShellFolder" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="13" />
+  <comInterfaceExternalProxyStub iid="{000214EA-0000-0000-C000-000000000046}" name="IPersistFolder" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{000214EE-0000-0000-C000-000000000046}" name="IShellLinkA" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="21" />
+  <comInterfaceExternalProxyStub iid="{000214F1-0000-0000-C000-000000000046}" name="ICommDlgBrowser" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{000214F2-0000-0000-C000-000000000046}" name="IEnumIDList" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{000214F9-0000-0000-C000-000000000046}" name="IShellLinkW" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="21" />
+  <comInterfaceExternalProxyStub iid="{000214FE-0000-0000-C000-000000000046}" name="IRemoteComputer" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{0002E000-0000-0000-C000-000000000046}" name="IEnumGUID" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{0002E011-0000-0000-C000-000000000046}" name="IEnumCATEGORYINFO" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{0002E012-0000-0000-C000-000000000046}" name="ICatRegister" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{0002E013-0000-0000-C000-000000000046}" name="ICatInformation" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{001A12A7-7DD2-4ED3-A842-74F2E2213C94}" name="IPhotoAcquire" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{001D2CC9-FF5E-4D2C-A046-C8804FACAB1C}" name="IPhotoAcquireSettings" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{00261155-7CC7-4012-8E6A-631811F126E0}" name="IImageImportSourceList" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{003E8758-6E67-4865-8026-AF6CB499FA19}" name="IPhotoAcquireProgressCB" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{00610046-C71A-4EB4-B585-6D20492D608E}" name="ITravelLogUI" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{00CD13B5-612C-4EA8-B881-732B28E586F2}" name="IPathnameFromTemplate" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{00E316D9-71D6-4305-99B1-93E92A20426D}" name="IPhotoAcquireFilterManager" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{00FA7D80-365D-42FD-9255-D7A1B886EAFD}" name="IImageImportSource" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{012DD920-7B26-11D0-8CA9-00A0C92DBFE8}" name="IDockingWindow" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{013633E6-09D1-46D9-B640-3F468D6CA7D8}" name="IScopeItem" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{02000584-947B-4FB3-ABB0-11F8C782D4DA}" name="ITabWindowImage" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="11" />
+  <comInterfaceExternalProxyStub iid="{02305531-F76F-4A4D-A760-B1192E72C6D5}" name="IBreadcrumbBar" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{02468693-E7E5-4C6B-9995-64CE5F51CEC4}" name="IDelegateHostItemContainer" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{0271BBEB-9AB9-460E-9559-4B9342017D71}" name="IReplicateAccounts" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{02BA3B52-0547-11D1-B833-00C04FC9B31F}" name="IBrowserService" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="33" />
+  <comInterfaceExternalProxyStub iid="{03480469-D18D-4686-9CD3-C488C5DCC9D9}" name="Interface" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{0352726D-08C6-4F5E-8B5C-0BEF751E305C}" name="IListTransferDest" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{048B229C-9DD8-4A3D-AD8A-3D189488383A}" name="IWorkgroupRemote" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{0497F6FC-B4B0-4C11-8DDD-CF93D7C35ADA}" name="IAccountVersions" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{04B0F1A7-9490-44BC-96E1-4296A31252E2}" name="IFileOperationProgressSink" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="19" />
+  <comInterfaceExternalProxyStub iid="{04BA120E-AD52-4A2D-9807-2DA178D0C3E1}" name="IFolderTypeModifier" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{04F0C07F-463C-492C-900E-0FB6910B5A65}" name="IEnumShareInfo" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{050E9E69-BAEA-4C08-AD6A-61666DD32E96}" name="IFileDialogEventsPrivate" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="11" />
+  <comInterfaceExternalProxyStub iid="{053B4A86-0DC9-40A3-B7ED-BC6A2E951F48}" name="IFolderType" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{0542B9E0-CAB6-44E1-914D-CC2F47C00CC6}" name="IFrsMonitorControl" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{05B01088-55D0-49BD-92B4-01384A7AD910}" name="IAsyncQuerySink" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{05B2F74E-2712-46BA-BCA3-F65A46BF0E00}" name="IDUIFrameworkClientInitializer" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{05EDDA5C-98A3-4717-8ADB-C5E7DA991EB1}" name="IUseToBrowseItem" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{06091FFE-0B9B-4B2A-B933-0AB0FEA8B26D}" name="IEnumSyncMgrFolderItemInfo" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{06A456A9-806B-463D-B594-D9F5782B4750}" name="IAccountVersion" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{07B3B2BA-90EE-4464-9F6F-A824B13B91C1}" name="IUserService" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{07B5F0B8-EC29-4C50-B7EB-A6A3198CF7B1}" name="IShellFolder3" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="27" />
+  <comInterfaceExternalProxyStub iid="{0811AEBE-0B87-4C54-9E72-548CF649016B}" name="IContextMenuSite" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{099AB00E-1FE6-4460-9E1B-4B2567DA41CA}" name="IItemThumbnailCallback" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{0A46D8E2-2072-4AED-8509-BADB844E51F6}" name="ITravelLog2" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{0A498932-D65C-4E0C-80DA-8A2CA8F25320}" name="IUIElement" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{0AD364CE-ADCB-11D3-8269-00805FC732C0}" name="ITravelLogClientWrapper" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{0C9FB851-E5C9-43EB-A370-F0677B13874C}" name="IOperationsProgressDialog" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="14" />
+  <comInterfaceExternalProxyStub iid="{0D80FD0A-C13D-4057-AAC4-9DEB644B9C3A}" name="IPropertyStoreFactory" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{0DF60D92-6818-46D6-B358-D66170DDE466}" name="IComputerInfoChangeNotify" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{0E6B3F66-98D1-48C0-A222-FBDE74E2FBC5}" name="IWebWizardExtension" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{0E700BE1-9DB6-11D1-A1CE-00C04FD75D13}" name="IEnumExtraSearch" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{0F0D39A5-7517-49AD-82DE-EF728490AF00}" name="IQueryResult" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="13" />
+  <comInterfaceExternalProxyStub iid="{0F504B94-6E42-42E6-99E0-E20FAFE52AB4}" name="IUserEventTimer" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{0F689028-CF2F-40DA-8220-F947967B8442}" name="IShareInfo" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="13" />
+  <comInterfaceExternalProxyStub iid="{0FE00CEF-AF4E-459F-8B9D-2EBE17937695}" name="IProgressIndicator" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{10339516-2894-11D2-9039-00C04F8EEB3E}" name="ICommDlgBrowser2" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{10482B1F-306E-4F4C-9A3A-973C8F62CA0B}" name="IQuickPickWindow" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{1079ACFC-29BD-11D3-8E0D-00C04F6837D5}" name="IPersistIDList" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{11A66240-5489-42C2-AEBF-286FC831524C}" name="ISubItemCallback" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{12440C92-4469-4ADE-BED2-0437C162D88E}" name="IKnownFolderManager" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="13" />
+  <comInterfaceExternalProxyStub iid="{12D099DB-A048-48B3-B543-29A64CCE1F1A}" name="IShellItemResources" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="13" />
+  <comInterfaceExternalProxyStub iid="{12D263B4-BCEE-4209-BF2B-BE5ECD5096F9}" name="ISearchScope" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{12D3EF71-3051-4CC8-A446-9807D6D14433}" name="IShellItemArray" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{13162E4E-D40C-4A6D-8340-CCE73E87A38A}" name="IBrowserFrame" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="16" />
+  <comInterfaceExternalProxyStub iid="{14B2C619-D07A-46EF-8B62-31B64F3B845C}" name="ISecurityEditor" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{1525E844-B912-4558-85CF-B1A3FE27D354}" name="IPhishingFilterManagerCallback" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{15D93B62-9918-4E4C-857E-D1AD2D143F4F}" name="IScopeDialogEvents" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{1630852E-1263-465B-98E5-FE60FFEC4AC2}" name="IXFeedEvents" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="11" />
+  <comInterfaceExternalProxyStub iid="{169DB284-8361-4BE4-BDB0-0B73AD8764F1}" name="IPersistXML" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{16A4841D-77E7-463D-A47F-86EBF32A787F}" name="IFeedTasks" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="21" />
+  <comInterfaceExternalProxyStub iid="{176C11B1-4302-4164-8430-D5A9F0EEACDB}" name="IFrameLayoutDefinition" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{17A64319-623C-4802-B4F3-CBDAF526B629}" name="INewItemAdvisor" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{18140CBD-AA23-4384-A38D-6A8D3E2BE505}" name="IBrowserProgressSessionProvider" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{18459F6F-10F8-4979-923C-CF86C1614A10}" name="IFrameManager" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{19108294-0441-4AFF-8013-FA0A730B0BEA}" name="IUserNotificationCallback" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{193215BF-3815-441A-98BC-589DB62452A6}" name="IBulkParser" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{196BAB51-2C67-485A-A74F-557182263013}" name="IEDataObjectInternal" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" />
+  <comInterfaceExternalProxyStub iid="{196BF9A5-B346-4EF0-AA1E-5DCDB76768B1}" name="IPreviewHandlerVisuals" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{199E06AC-5806-4540-98C0-F0B6CD0A0FE3}" name="ITabImageCache" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{19ADBAFD-1C5F-4FC7-94EE-846702DFB58B}" name="IAssociationArray" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{1A0E696D-2797-425C-83DA-11690E066F95}" name="ISyncMgrIsolationHandlerCollection" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{1AC3D9F0-175C-11D1-95BE-00609797EA4F}" name="IPersistFolder2" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{1AF32B6C-A3BA-48B9-B24E-8AA9C41F6ECD}" name="IWebBrowserPriv2" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{1AF3A467-214F-4298-908E-06B03E0B39F9}" name="IFolderView2" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="42" />
+  <comInterfaceExternalProxyStub iid="{1C20815F-DD28-4278-9492-17AF47143429}" name="ICommDlgBrowser3" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="11" />
+  <comInterfaceExternalProxyStub iid="{1C9CD5BB-98E9-4491-A60F-31AACC72B83C}" name="IObjectWithSelection" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{1CF95A1E-3FD8-47DB-BBF2-5AFAEB95ED09}" name="ISyncMgrEvents" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{1CFF0050-6FDD-11D0-9328-00A0C90DCAA9}" name="IActiveScriptParseProcedureOld32" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{1D3293BC-EC01-400F-8179-8DE5D53ABEB7}" name="IFrameNotificationClient" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{1D34CEFB-3901-46A5-94FA-1E91163D5D7E}" name="IDoNotUse" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{1DC9CA50-06EF-11D2-8415-006008C3FBFC}" name="ITridentEventSink" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{1DEECAB6-1CFF-4923-9A53-BC2C5D199544}" name="ICDBurnGlobalSettingsDialog" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{1DF0D7F1-B267-4D28-8B10-12E23202A5C4}" name="IItemNameLimits" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{1DF997E7-21C2-4258-A795-49C5D8869BD2}" name="IPrivSyncMgrHandlerDataStore" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="14" />
+  <comInterfaceExternalProxyStub iid="{1E4A9EE2-C20C-4A6B-9F85-2DFFAEDAA5BD}" name="IWorkgroupControl" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{1E61BA50-BFAE-42A1-9276-D2E877B589F7}" name="IResultsFolderEx" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="21" />
+  <comInterfaceExternalProxyStub iid="{1E9B00E4-9846-11D1-A1EE-00C04FC2FBE1}" name="ISubscriptionThrottler" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{1F6E41E5-25B1-49CE-A00A-2DA5A99EE4F5}" name="IOrderView" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{1F76A169-F994-40AC-8FC8-0959E8874710}" name="IApplicationAssociationRegistrationUI" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{1FD988A9-8A36-4F80-B028-62E424C82643}" name="IFilterCondition" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="12" />
+  <comInterfaceExternalProxyStub iid="{1FE9FF6D-3D95-4C1E-90F6-9F5C418C3791}" name="IProtectedModeAPI" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" />
+  <comInterfaceExternalProxyStub iid="{20174539-B2C7-4EC7-970B-04201F9CDBAD}" name="IBrowserProgressAggregator" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{2056A002-D8F8-4880-B2AB-3A906858C6D1}" name="IWebPageThumbnailServices" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{215913CC-57EB-4FAB-AB5A-E5FA7BEA2A6C}" name="IUserNotification2" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{21D527FF-070C-4A8F-89A5-063AB46123D8}" name="IEnumComputers" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{21F57128-08C9-4638-BA12-22D15D88DC5C}" name="IActiveScriptParseProcedureOld64" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{2271DCCA-74FC-4414-8FB7-C56B05ACE2D7}" name="ICDBurnExt" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{22B6B2D9-226A-42BA-B480-F2187542AA7B}" name="IScopeDialog" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="16" />
+  <comInterfaceExternalProxyStub iid="{22B6D492-0F88-11D1-BA19-00C04FD912D0}" name="IOptionArray" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{22C440DF-4720-4B3A-A472-0CCB6E6CDD97}" name="IAddressBand" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{22D6A450-53E2-47D6-81A1-C72463C9F1ED}" name="IFrameManager" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{22E4C895-8AB9-40BB-B81A-001DD9B1F449}" name="IAnimateWindowSize" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{23D62F16-9AFF-49D2-917E-AA8A56B2B0CD}" name="IDUIElementProviderInit" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{240A7174-D653-4A1D-A6D3-D4943CFBFE3D}" name="ICurrentItem" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{241C033E-E659-43DA-AA4D-4086DBC4758D}" name="ITravelLogClient" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{247BBBD9-9C50-4E7E-A055-68A1E15A3C32}" name="IShareEngine" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="11" />
+  <comInterfaceExternalProxyStub iid="{248EBEB9-C688-42B8-9CF9-D8ED02211DD8}" name="IExtensionsManager" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="11" />
+  <comInterfaceExternalProxyStub iid="{249BACCA-1BD1-4C9F-9778-6960216DC37D}" name="ITransferConfirmation" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{24D16EE5-10F5-4DE3-8766-D23779BA7A6D}" name="INewItemAdvisor" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{2539E31C-857F-43C4-8872-45BD6A024892}" name="IFileDialogPrivate" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="18" />
+  <comInterfaceExternalProxyStub iid="{2573EE47-390B-4FCB-8BDC-97D687E8243B}" name="ITabWindow" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="22" />
+  <comInterfaceExternalProxyStub iid="{2659B475-EEB8-48B7-8F07-B378810F48CF}" name="IShellItemFilter" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{2660212B-070F-40D3-AFC1-1EC7DF0A995D}" name="IMultiComplete" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{27B675EE-8DF7-451B-B538-49E3A78A00E4}" name="IAutoplayDeviceHandler" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="18" />
+  <comInterfaceExternalProxyStub iid="{27F1717E-EDE6-462E-B444-FE1BC5992546}" name="IListDescription" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="15" />
+  <comInterfaceExternalProxyStub iid="{2804B74C-AC16-4398-9DC0-DB83F5B7ED14}" name="IFileSaveDialogOld" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="32" />
+  <comInterfaceExternalProxyStub iid="{289E924C-9FA1-4B1F-B8AE-A8B7AD9D74A7}" name="IContactsHelper" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{295C3011-E9B9-43DE-A04C-4800DA69F4D3}" name="IKnownScopeFiller" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{2AD6C81C-42DC-46B8-931B-EE0DB2A20D1B}" name="IItemPropertyCache" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{2BE4CB19-F377-424A-8837-3E3D1C1C1B73}" name="ISTAObject" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{2C06EAB7-1814-4DEF-9625-0F3EC1EF0BC7}" name="IEnumProgressUpdates" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{2C1C7E2E-2D0E-4059-831E-1E6F82335C2E}" name="IEnumObjects" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{2C3B400D-242B-46DB-827A-AF0C65324AC1}" name="IMobilityCenterTile" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{2D43C5B0-EA54-4B64-AB09-11C1B436D7AD}" name="IScopeFactory" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{2DD81FE3-A83C-4DA9-A330-47249D345BA1}" name="IEnumResources" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{2EC06C64-1296-4F53-89E5-ECCE4EFC2189}" name="IShellFolder3" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="29" />
+  <comInterfaceExternalProxyStub iid="{2FC35761-0F20-4AB5-80C7-856E9679F228}" name="IKnownFolderManagerPriv" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{30176CFE-6F36-4EA4-BE65-A4B728FECE39}" name="IItemSetOperationCallback" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{3050F35F-98B5-11CF-BB82-00AA00BDCE0B}" name="ITimerService" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{3050F360-98B5-11CF-BB82-00AA00BDCE0B}" name="ITimer" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{3050F361-98B5-11CF-BB82-00AA00BDCE0B}" name="ITimerSink" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{3050F3EE-98B5-11CF-BB82-00AA00BDCE0B}" name="IHTMLFiltersCollection" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{3050F679-98B5-11CF-BB82-00AA00BDCE0B}" name="ITravelLogEx" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="12" />
+  <comInterfaceExternalProxyStub iid="{3050F6B1-98B5-11CF-BB82-00AA00BDCE0B}" name="ITargetNotify2" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{3050F6DC-98B5-11CF-BB82-00AA00BDCE0B}" name="IHTMLPrivateWindow" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{3050F804-98B5-11CF-BB82-00AA00BDCE0B}" name="IWebBrowserPriv" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{30510407-98B5-11CF-BB82-00AA00BDCE0B}" name="IHTMLPrivateWindow2" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{30510408-98B5-11CF-BB82-00AA00BDCE0B}" name="IHTMLPrivateWindow3" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{30510410-98B5-11CF-BB82-00AA00BDCE0B}" name="IHTMLPrivateWindow2" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{30510411-98B5-11CF-BB82-00AA00BDCE0B}" name="IHTMLPrivateWindow3" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{30510414-98B5-11CF-BB82-00AA00BDCE0B}" name="ITimerEx" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{321A6A6A-D61F-4BF3-97AE-14BE2986BB36}" name="IObjectWithBackReferences" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{32A3094F-0063-4370-9F1C-CA8CF131D631}" name="IEnumMCString" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{32A86A13-5A3D-49E6-8FAC-46512ADC339A}" name="ISyncDatabase" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{32AE3A1F-D90E-4417-9DD9-23B0DFA4621D}" name="IItemSetOperations" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="15" />
+  <comInterfaceExternalProxyStub iid="{33779124-23EA-42F6-A2E2-A0735205C22C}" name="IExplorerFactoryPolicy" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{34829EB8-1A0F-4A52-AC61-1C069F45C229}" name="IMSFeedsPriv" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{35448FA8-382C-4994-93ED-A2409A669A1C}" name="ILoriEvents" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="11" />
+  <comInterfaceExternalProxyStub iid="{3552E971-528C-4988-BE75-64952F5F85A6}" name="IWowExecuteCallback" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{35D81C54-6448-459C-86B4-A48D1F7746FF}" name="IEnumFontNames" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{36116642-D713-4B97-9B83-7484A9D00433}" name="IFileDialogControlEvents" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{3615A21D-2536-4E4E-BE72-110FE0647D5B}" name="IUICommandProvider" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{38698B65-1CA7-458C-B4D6-E0A51379C1D2}" name="IInfoPaneProvider" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{38A84EBD-67B6-4C26-B1C7-8B16A960104F}" name="Interface" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{39FC62E9-9B39-4848-9DA1-CDB3B456C567}" name="IWebPageMetaInfo" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{3A77CE00-6F74-4594-9399-C4578AA4A1B6}" name="INotifyAppStart" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{3AA7AF7E-9B36-420C-A8E3-F77D4674A488}" name="IKnownFolder" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="12" />
+  <comInterfaceExternalProxyStub iid="{3B362301-E0F3-4049-B0BD-F34F7D3BB9AA}" name="IInitializeWithFile" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{3BFBA25D-416C-4936-AB16-9199B0915E64}" name="IItemStoreOwner" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="15" />
+  <comInterfaceExternalProxyStub iid="{3C374A41-BAE4-11CF-BF7D-00AA006946EE}" name="IUrlHistoryStg" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{3C374A42-BAE4-11CF-BF7D-00AA006946EE}" name="IEnumSTATURL" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{3C44BA76-DE0E-4049-B6E4-6B31A5262707}" name="IPersistString2" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{3C708557-C99D-4FA3-9231-56518418B4E4}" name="IComputerAccounts" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="13" />
+  <comInterfaceExternalProxyStub iid="{3CA46D75-46C3-453D-953C-03A2570C1EB6}" name="IVisualProperties" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{3CD141F4-3C6A-11D2-BCAA-00C04FD929DB}" name="IAutoCompleteDropDown" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{3D73A659-E5D0-4D42-AFC0-5121BA425C8D}" name="ICDBurn" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{3D8B0590-F691-11D2-8EA9-006097DF5BD4}" name="IAsyncOperation" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{3E481212-DFE0-4756-A033-0928214904BC}" name="IFileOpenDialogPrivate" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="29" />
+  <comInterfaceExternalProxyStub iid="{3EC36F3E-5BA3-4C3D-BF39-10F76C3F7CC6}" name="IDriveFolderExt" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{3FC98E7E-3873-445A-836D-689366FEBBD6}" name="IMsoPreviewHost" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{3FDA3953-2341-4CD0-B3A5-EAFFF77EDBC9}" name="IAsyncQueryResult" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{4026DFB9-7691-4142-B71C-DCF08EA4DD9C}" name="IUICommand" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{4037D137-0045-44F8-9FF9-3D1B931D70D0}" name="ITravelLog2" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{406A66E8-0DC2-49E4-81E2-1F7A7DA666DB}" name="ICategoryDescriptionArray" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{406C95A7-E7C0-45B5-AD5C-1D77F4F093F8}" name="INavigationTarget" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="17" />
+  <comInterfaceExternalProxyStub iid="{4168DCEB-3134-4202-9231-34621EEA3E49}" name="IPropertyStoreCache" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{41B68150-904C-4E17-A0BA-A438182E359D}" name="IZoomEvents" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{41BEA50F-441A-49BC-B74A-D9E3EAE9BD4A}" name="IFrameShellViewClient" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{42DBA3A9-173E-4456-9AD1-63C81E66B959}" name="IVisibleInDescription" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="13" />
+  <comInterfaceExternalProxyStub iid="{42F85136-DB7E-439C-85F1-E4075D135FC8}" name="IFileDialog" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="27" />
+  <comInterfaceExternalProxyStub iid="{43826D1E-E718-42EE-BC55-A1E261C37BFE}" name="IShellItem" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{44C09D56-8D3B-419D-A462-7B956B105B47}" name="IOwnerDataCallback" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{4623BD61-5603-444F-824A-AAEBCEED93FA}" name="IComputerInfoAdvise" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{4650C6A8-C409-4428-BD7A-B894DAA4936F}" name="IExecuteQuery" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{47B80647-9E77-48DC-8B18-5CE632E4153D}" name="IScopeDialog" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="17" />
+  <comInterfaceExternalProxyStub iid="{47C01F95-E185-412C-B5C5-4F27DF965AEA}" name="IFolderBandPriv" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{48F8A5B1-82B4-47A3-8A7A-A097BC5E349D}" name="IUICommand2" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="11" />
+  <comInterfaceExternalProxyStub iid="{4954E0D0-FBC7-11D1-8410-006008C3FBFC}" name="IActiveScriptProperty" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{49C929EE-A1B7-4C58-B539-E63BE392B6F3}" name="INetCrawler" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{49FF1172-EADC-446D-9285-156453A6431C}" name="IActionProgressDialog" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{49FF1173-EADC-446D-9285-156453A6431C}" name="IActionProgress" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{4A452107-DFA2-46EC-8AF9-87A2963EAAD7}" name="IWorkgroupInformationAdvise" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{4ACDA08F-21CF-45AE-A5D5-75CB63D3C4EE}" name="IAddressEditBox" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{4B7272AE-1955-4BFE-98B0-780621888569}" name="IActiveScriptSiteTraceInfo" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{4BC7FFF2-E2EF-4B24-AA21-B15B104AA3AC}" name="IDBFolderPriv" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{4C62A9FA-2437-49CA-8EB4-5238205AFEAA}" name="ISharePermissionList" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{4C963678-3A51-4B88-8531-98B90B6508F2}" name="IXFeedFolder" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="21" />
+  <comInterfaceExternalProxyStub iid="{4CD19ADA-25A5-4A32-B3B7-347BEE5BE36B}" name="IStartMenuPinnedList" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{4CF504B0-DE96-11D0-8B3F-00A0C911E8E5}" name="IBandSite" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="11" />
+  <comInterfaceExternalProxyStub iid="{4E276BCC-DA39-4D55-88E5-E3E5F770E234}" name="ITabWindowManager" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="13" />
+  <comInterfaceExternalProxyStub iid="{4E530B0A-E611-4C77-A3AC-9031D022281B}" name="IApplicationAssociationRegistration" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{4F04B50D-EBCE-483A-80D2-E53A6EBD3FF3}" name="IWorkgroupNetInformationAdvise" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{4F2DEC15-7A70-45DD-8913-2A230CDB195B}" name="IBrowserFrameCallbackManager" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{4F8E0AA9-DCF5-4100-BB2A-6CEAAC60392E}" name="IQueryBuilderGenerator" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="12" />
+  <comInterfaceExternalProxyStub iid="{4F9B5291-E6E0-419E-A28D-09EB23E91CB3}" name="ITIMEImportMedia" proxyStubClsid32="{A951B11A-C712-45B3-B884-2469A6243368}" numMethods="11" />
+  <comInterfaceExternalProxyStub iid="{4F9F9FCB-E0F4-48EB-B7AB-FA2EA9365CB4}" name="IHttpNegotiate2" proxyStubClsid32="{79EAC9F1-BAF9-11CE-8C82-00AA004BA90B}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{4FD42B76-50E1-4CFB-BC5D-E342E67BB427}" name="IAutoListDescription" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="25" />
+  <comInterfaceExternalProxyStub iid="{502B2DDB-A0D2-4285-8BA0-08906AA0B4FF}" name="IShareProgressSink" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{504B27AA-001F-4179-9AD0-663A37C317A9}" name="ICheckDiskDialog" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{504C9F82-0F68-47F4-8F63-083E58C88412}" name="IDropTargetFactory" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{505F1513-6B3E-4892-A272-59F8889A4D3E}" name="IImageRecompress" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{50C852B0-C95F-4FEE-BE00-87DC18B2661B}" name="IEnumAccounts" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{520CCA62-51A5-11D3-9144-00104BA11C5E}" name="IDiscMaster" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="15" />
+  <comInterfaceExternalProxyStub iid="{527832F6-5FB1-414D-86CC-5BC1DA0F4ED9}" name="IObjectWithGITCookie" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{52B14A6A-58F1-45BD-B00A-DCE7403D951E}" name="IRootAndRelativeParsingFolder" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{52BBC746-9F9C-44B4-8D7C-0AAAB79BC7DC}" name="IDynamicStorage" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{52DBDA7C-405D-46AE-B857-03225D6D70A3}" name="IOwnerDataCallback" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{53326B4A-E949-41FA-AE2C-9293FF144A50}" name="ISyncMgrEventCollection" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{5357E238-FB12-4ACA-A930-CAB7832B84BF}" name="IXFeedsManager" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="19" />
+  <comInterfaceExternalProxyStub iid="{539698A0-CDCA-11CF-A5EB-00AA0047A063}" name="IActiveScriptSiteInterruptPoll" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{543C4FA4-52DD-421A-947A-4D7F92B8860A}" name="IHomeNetworkWizard" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{548793C0-9E74-11CF-9655-00A0C9034923}" name="ITargetEmbedding" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{54942A58-558C-47A9-94A0-F770CFBC0B51}" name="IAutoListDescription" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="34" />
+  <comInterfaceExternalProxyStub iid="{54A8F188-9EBD-4795-AD16-9B4945119636}" name="IWebBrowserEventsService" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{5530E7F2-03C7-4D64-8F3D-3F830B906261}" name="IHomeNetworkWizard2" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{553A4A55-681C-440E-B109-597B9219CFB2}" name="IHardwareDevicesEnum" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{554732F9-706F-4562-9B32-C891BB464E10}" name="INavigationBand" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{557730F6-41FA-4D11-B9FD-F88AB155347F}" name="IAutoplayHandlerProperties" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{55CCB004-59B1-4B9F-A174-2CB9392EBC24}" name="IObjectWithQuery" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{56887418-C996-4EE6-95E2-FA03776E10B3}" name="IAutoRetry" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{56FDF342-FD6D-11D0-958A-006097C9A090}" name="ITaskbarList" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{578FE323-C03A-4E71-807F-F648924801D1}" name="IWorkgroupComputerInformation" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{57CED8A7-3F4A-432C-9350-30F24483F74F}" name="INamespaceWalk" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{59007C49-CB25-4BD5-AAD9-6943F08F4F9E}" name="IMediaTranscoder" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{5BA5CEFA-B7EC-4976-AA89-3B8AD46FA5D9}" name="IPropertyChangeArray" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{5BFF4E01-D379-4050-A382-C6504A980D46}" name="IPowrProfApi" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="27" />
+  <comInterfaceExternalProxyStub iid="{5C718A08-6CA1-4AE9-A9CC-7CAF009F41B1}" name="IUpdatableItemSet" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{5CD52983-9449-11D2-963A-00C04F79ADF0}" name="IResolveShellLink" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{5CEA2CC7-C557-480C-B44D-04172E801C7F}" name="IFontManagerEvents" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{5DD6B79A-3AB7-49C0-AB82-6B2DA7D78D75}" name="IDeskBandEx" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{5EA5DE37-3D26-4BC0-A90C-F24EDC74FB7E}" name="IUpdatableItemSetCallback" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{5EBC8D33-D04E-4576-AE40-0A8631F319E6}" name="IDataProvider" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{5FC5DF2F-22FC-4CAD-B93E-DC2E859CACDF}" name="IExtensionsManager" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="11" />
+  <comInterfaceExternalProxyStub iid="{5FF4DE38-0DE2-45F5-B6EE-8223CAF82347}" name="ISyncDatabaseGenerateActionsCB" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{602ABA62-6EAF-47D2-82B5-5A3FB3F0B80E}" name="IAssociationArray" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{602D4995-B13A-429B-A66E-1935E44F4317}" name="ITaskbarList2" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{60CE96BB-B6F9-42DC-B84E-5E5D9C370A6F}" name="IFrameModule" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{61543DE8-8D55-421E-8BED-99751E938BCC}" name="IGITCookieProvider" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{61610B5A-8CB1-45E4-95E8-C65DA6B1D420}" name="ISharingConfigurationUI" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{617D2621-623D-4028-AC22-291B21826B86}" name="IShellSearchScope" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{61C3C8BE-E648-4BBE-997C-7D08A1C1BCB8}" name="IKnownFolder" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="12" />
+  <comInterfaceExternalProxyStub iid="{6295DF2A-35EE-11D1-8707-00C04FD93327}" name="ISyncMgrEnumItems" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{6295DF2C-35EE-11D1-8707-00C04FD93327}" name="ISyncMgrSynchronizeInvoke" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{6295DF40-35EE-11D1-8707-00C04FD93327}" name="ISyncMgrSynchronize" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="13" />
+  <comInterfaceExternalProxyStub iid="{6295DF41-35EE-11D1-8707-00C04FD93327}" name="ISyncMgrSynchronizeCallback" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="12" />
+  <comInterfaceExternalProxyStub iid="{6295DF42-35EE-11D1-8707-00C04FD93327}" name="ISyncMgrRegister" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{62D3DCC9-3A91-4501-89A7-3B007AC81011}" name="Interface" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{62F191AB-FEE5-4966-83C1-426D9754DFF1}" name="IShareInfo" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="14" />
+  <comInterfaceExternalProxyStub iid="{632C35B9-AC2F-4488-BBEE-A657BB297C26}" name="ISortPropertyArray" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{63724961-8034-46B5-B21B-83F574313308}" name="INavigationTarget" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="15" />
+  <comInterfaceExternalProxyStub iid="{638021A7-6D5A-4873-A932-31285A41BCDC}" name="IItemStoreOwner" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="21" />
+  <comInterfaceExternalProxyStub iid="{63BC1B61-D0F3-4DD1-9427-D2BC780AF9AC}" name="ISearchTarget" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="11" />
+  <comInterfaceExternalProxyStub iid="{63CDBCB0-C1B1-11D0-9336-00A0C90DCAA9}" name="IBindEventHandler" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{641BF850-14FB-4C5B-8350-B9786B2661A9}" name="IFileDialog" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="25" />
+  <comInterfaceExternalProxyStub iid="{64961751-0835-43C0-8FFE-D57686530E64}" name="IExplorerCommandProvider" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{64A1CBF0-3A1A-4461-9158-376969693950}" name="IFileIsInUse" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{64EEB363-190E-428F-A801-F63615E988B1}" name="IEDataObjectWrapper" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="13" />
+  <comInterfaceExternalProxyStub iid="{650BE65D-DF09-4028-97A0-40B74C150A50}" name="ISyncRelationship" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{65AFE70B-8D5B-4C25-9EEC-7438E208E07B}" name="IEnumShareInfo" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{663FEA43-FBEF-4859-94F5-D3FAA238D3BD}" name="INavigationBand" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{66989FC7-2CDA-419F-B175-7A31DC105611}" name="IFilterView" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{66994203-1CA4-464F-A70B-C0A17584E7FD}" name="IHWXProcTest" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="14" />
+  <comInterfaceExternalProxyStub iid="{66A9CB08-4802-11D2-A561-00A0C92DBFE8}" name="ITravelLog" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="14" />
+  <comInterfaceExternalProxyStub iid="{679D9E36-F8F9-11D2-8DEB-00C04F6837D5}" name="ILocalCopy" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{68284FAA-6A48-11D0-8C78-00C04FD918B4}" name="IInputObject" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{69537F58-D5B9-4F49-BFE6-63E88D9978DA}" name="IFilePropSheetPageHelper" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{69D14C80-C18E-11D0-A9CE-006097942311}" name="IDataFilter" proxyStubClsid32="{79EAC9F1-BAF9-11CE-8C82-00AA004BA90B}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{6A178914-205B-4907-A051-5AA870A6DEE6}" name="IQueryUnitFactory" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{6A65E65C-DE59-4B21-996A-D6F161642B09}" name="INewObjectHandler" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{6AA2C4A0-2B53-11D4-A2A0-00104BD35090}" name="IActiveScriptGarbageCollector" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{6B31A34F-5121-4503-8EA5-31000AB6F1D8}" name="IShellItem2" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="12" />
+  <comInterfaceExternalProxyStub iid="{6B353825-C58B-4F03-AEC4-8DE179122661}" name="IFrameShellViewClient" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{6B74E5FA-B9E7-4878-95AF-DB53612ABFFC}" name="IPropertyDescription" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="23" />
+  <comInterfaceExternalProxyStub iid="{6C54074A-5C2F-462F-82D6-0A5CAC7B2B43}" name="IShellTabWindowEvents" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{6CB95A6A-88B6-4DC4-B3EA-3A776D1E8EFF}" name="IFileSaveDialogPrivate" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="32" />
+  <comInterfaceExternalProxyStub iid="{6D398B47-FD13-4456-A40B-7716220671C4}" name="IPrivSyncMgrHandlerDataStore" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="11" />
+  <comInterfaceExternalProxyStub iid="{6D4D6A67-7A7E-4D57-A614-2EE62B495340}" name="IQueryManagerSink" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{6D5140C1-7436-11CE-8034-00AA006009FA}" name="IServiceProvider" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{6D67E846-5B9C-4DB8-9CBC-DDE12F4254F1}" name="ITrayDeskBand" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{6DAC21B6-E2CE-45B1-AEB7-AFEA6ADA2977}" name="IConvertToSidString" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{6DF38BC5-ABAC-4C06-BED6-5328D08B656D}" name="IFileOperation" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="23" />
+  <comInterfaceExternalProxyStub iid="{6E0F9881-42A8-4F2A-97F8-8AF4E026D92D}" name="IInitializeNetworkFolder" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{6F439BA7-0B57-41BA-8147-311D90A39C33}" name="IViewPropertyInfo" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{70629033-E363-4A28-A567-0DB78006E6D7}" name="IEnumShellItems" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{706FB085-DC32-46D5-A234-95A8CB5AB78E}" name="ISubscribeDialog" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{709D476B-6346-4085-AECA-21229553D396}" name="IRoamWizard" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{71233FA0-8B30-45BB-8275-D4106DF98734}" name="IViewStateInfo" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{71C0D2BC-726D-45CC-A6C0-2E31C1DB2159}" name="IInitializeWithBindCtx" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{71EE5B20-FB04-11D1-B3A8-00A0C911E8B2}" name="IActiveScriptParseProcedure2_32" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{729E4CDD-C9E4-4BED-B818-D880817C3C2A}" name="IFileDialogEvents" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="11" />
+  <comInterfaceExternalProxyStub iid="{7307055C-B24A-486B-9F25-163E597A28A9}" name="IQueryContinue" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{736D8A2B-6895-4944-9567-DA67D00B0DCA}" name="ISyncIdentity" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{73C105EE-9DFF-4A07-B83C-7EFF290C266E}" name="IProtectedModeMenuServices" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{742015D8-4F5F-4B6F-BB0A-CE3B26EE82D0}" name="IDBQueryFactory" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{74C26041-70D1-11D1-B75A-00A0C90564FE}" name="ISynchronizedCallBack" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{7565D7AE-8CF5-4E7D-8BD0-3E43232292C3}" name="IViewSaveRestriction" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{757A7D9F-919A-4118-99D7-DBB208C8CC66}" name="IPropertyUI" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="11" />
+  <comInterfaceExternalProxyStub iid="{75EEA680-DF51-4984-883F-5A5CED99330D}" name="ITabWindowEvents" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{762993A1-71B6-452C-B03B-93AD523BE49B}" name="IStaticListDescription" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="23" />
+  <comInterfaceExternalProxyStub iid="{764651D0-38DE-11D4-A2A3-00104BD35090}" name="IActiveScriptSIPInfo" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{76FFF6DA-91C3-453F-B579-0D6EC50BB878}" name="IIndexerTasks" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{7776A893-B812-42AE-8386-1717D91FF7D9}" name="IConfigurePropertyDescriptionList" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{77C20E84-F557-4704-9E28-047611212CDA}" name="IPrivSyncMgrHandlerCollection" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{77D5D69C-D6CE-4026-B625-26964EEC733F}" name="IHWDeviceCustomProperties" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{77E425FC-CBF9-4307-BA6A-BB5727745661}" name="IDeskBandInfo" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{77F295D5-2D6F-4E19-B8AE-322F3E721AB5}" name="ITransferMediumItem" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{781A697E-CE5E-489E-AE84-D7F697ED0563}" name="IPropertyArray" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{7847EC01-2BEC-11D0-82B4-00A0C90C29C5}" name="ITargetContainer" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{78E7BD77-7D4F-4E72-8352-DD57C8C49C40}" name="IQueryBuilderEvents" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{792C7DAB-C434-4945-BF8D-042C439C460C}" name="ISyncMgrEvents" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{7964B769-234A-4BB1-A5F4-90454C8AD07E}" name="IXFeedFolderEvents" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="19" />
+  <comInterfaceExternalProxyStub iid="{79D16DE4-ABEE-4021-8D9D-9169B261D657}" name="IDeskBand2" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="12" />
+  <comInterfaceExternalProxyStub iid="{79EAC9C0-BAF9-11CE-8C82-00AA004BA90B}" name="IBinding" proxyStubClsid32="{79EAC9F1-BAF9-11CE-8C82-00AA004BA90B}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{79EAC9C1-BAF9-11CE-8C82-00AA004BA90B}" name="IBindStatusCallback" proxyStubClsid32="{79EAC9F1-BAF9-11CE-8C82-00AA004BA90B}" numMethods="11" />
+  <comInterfaceExternalProxyStub iid="{79EAC9C2-BAF9-11CE-8C82-00AA004BA90B}" name="IHlinkSite" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{79EAC9C3-BAF9-11CE-8C82-00AA004BA90B}" name="IHlink" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="17" />
+  <comInterfaceExternalProxyStub iid="{79EAC9C4-BAF9-11CE-8C82-00AA004BA90B}" name="IHlinkTarget" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{79EAC9C5-BAF9-11CE-8C82-00AA004BA90B}" name="IHlinkFrame" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{79EAC9C9-BAF9-11CE-8C82-00AA004BA90B}" name="IPersistMoniker" proxyStubClsid32="{79EAC9F1-BAF9-11CE-8C82-00AA004BA90B}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{79EAC9CE-BAF9-11CE-8C82-00AA004BA90B}" name="IMediaHolder" proxyStubClsid32="{79EAC9F1-BAF9-11CE-8C82-00AA004BA90B}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{79EAC9CF-BAF9-11CE-8C82-00AA004BA90B}" name="ITransactionData" proxyStubClsid32="{79EAC9F1-BAF9-11CE-8C82-00AA004BA90B}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{79EAC9D0-BAF9-11CE-8C82-00AA004BA90B}" name="IAuthenticate" proxyStubClsid32="{79EAC9F1-BAF9-11CE-8C82-00AA004BA90B}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{79EAC9D2-BAF9-11CE-8C82-00AA004BA90B}" name="IHttpNegotiate" proxyStubClsid32="{79EAC9F1-BAF9-11CE-8C82-00AA004BA90B}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{79EAC9D5-BAF9-11CE-8C82-00AA004BA90B}" name="IBindStatusCallbackMsg" proxyStubClsid32="{79EAC9F1-BAF9-11CE-8C82-00AA004BA90B}" numMethods="12" />
+  <comInterfaceExternalProxyStub iid="{79EAC9D6-BAFA-11CE-8C82-00AA004BA90B}" name="IWinInetInfo" proxyStubClsid32="{79EAC9F1-BAF9-11CE-8C82-00AA004BA90B}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{79EAC9D8-BAFA-11CE-8C82-00AA004BA90B}" name="IWinInetHttpInfo" proxyStubClsid32="{79EAC9F1-BAF9-11CE-8C82-00AA004BA90B}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{79EAC9EE-BAF9-11CE-8C82-00AA004BA90B}" name="IInternetSecurityManager" proxyStubClsid32="{79EAC9F1-BAF9-11CE-8C82-00AA004BA90B}" numMethods="11" />
+  <comInterfaceExternalProxyStub iid="{7A77FFE8-53BA-4A10-BE4F-255489A49451}" name="IPreviewHostCallback" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{7AC7492B-C38E-438A-87DB-68737844FF70}" name="INamespaceWalkCB2" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{7AF4B09B-7312-4A4E-ADED-342D15E8EF1D}" name="IShellExtPrerequisite" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{7AF4B09C-7312-4A4E-ADED-342D15E8EF1D}" name="IShellExtPrerequisiteDelegate" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{7BC28AC2-0D9C-4941-BB9A-72BECB184FAC}" name="IQuerySource" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="11" />
+  <comInterfaceExternalProxyStub iid="{7C32FA17-30A4-42D5-B7DA-FFE8FCFCCE45}" name="IFrameWorkItem" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{7C9E512F-41D7-11D1-8E2E-00C04FB9386D}" name="ISLTracker" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{7D1498AE-38E5-49C0-9638-41EAFAD38080}" name="IEnumWorkgroups" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{7D903FCA-D6F9-4810-8332-946C0177E247}" name="IIdentityName" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{7E1AF054-83A6-47FC-AB27-A58AE8D9C705}" name="IItemFilterOwner" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="13" />
+  <comInterfaceExternalProxyStub iid="{7E23D323-36D6-4EB2-A654-387832868EA3}" name="ICustomIconManager" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{7E56DEBF-4E4A-4CE3-9D33-D62909685063}" name="IItemKeyArray" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{7E9FB0D3-919F-4307-AB2E-9B1860310C93}" name="IShellItem2" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="21" />
+  <comInterfaceExternalProxyStub iid="{7EBFDD80-AD18-11D3-A4C5-00C04F72D6B8}" name="ITravelLogStg" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{7EBFDD85-AD18-11D3-A4C5-00C04F72D6B8}" name="IEnumTravelLogEntry" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{7EBFDD87-AD18-11D3-A4C5-00C04F72D6B8}" name="ITravelLogEntry" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{7F73BE3F-FB79-493C-A6C7-7EE14E245841}" name="IInitializeWithItem" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{7F9185B0-CB92-43C5-80A9-92277A4F7B54}" name="IExecuteCommand" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{7FCBEB25-ED60-45C9-9F5E-57B48493C4DD}" name="IItemFilter" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{8016B7B3-3D49-4504-A0AA-2A37494E606F}" name="IFileDialogCustomize" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="29" />
+  <comInterfaceExternalProxyStub iid="{81075FEB-0A85-439B-B25B-E9534ADF9811}" name="IRegItemFolder" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{8156E35C-E47D-4AD0-B7F5-FF58036BCF11}" name="IDBFolderPriv" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="12" />
+  <comInterfaceExternalProxyStub iid="{81AF8873-6012-4999-AC64-153EA4F6451F}" name="ILaunchMsConfigElevated" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{81CC6389-10E8-4949-B533-4A814174F99C}" name="IRoamingControlProgress" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{81F36328-CAF0-4BE8-9E98-3FE08E778C0C}" name="ISetCancelObject" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{81FB354A-6CCC-410D-B2B0-BC63544C725E}" name="IUpdatableItemSet" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{83E7A2AB-486C-466D-AF9C-652713DBBFB2}" name="ITabBrowserService" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{84BCCD23-5FDE-4CDB-AEA4-AF64B83D78AB}" name="IFileSaveDialog" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="32" />
+  <comInterfaceExternalProxyStub iid="{8550419B-AC9D-4DC8-8019-534FDC3E86CE}" name="IItemChangeArray" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{85AC9776-CA88-4CF2-894E-09598C078A41}" name="IDiscRecorder" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="18" />
+  <comInterfaceExternalProxyStub iid="{85DB95DF-8879-4EF3-B9BD-86CE79737D5A}" name="IPrivEnumSyncMgrEvents" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{863A99A0-21BC-11D0-82B4-00A0C90C29C5}" name="ITargetNotify" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{869447DA-9F84-4E2A-B92D-00642DC8A911}" name="IEnumUICommand" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{86D52E11-94A8-11D0-82AF-00C04FD5AE38}" name="ITargetFrame2" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="15" />
+  <comInterfaceExternalProxyStub iid="{87CC5D04-EAFA-4833-9820-8F986530CC00}" name="IWebBrowserEventsUrlService" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{87EE6B71-4D7E-4DA3-A3C5-7A1CD966CFEE}" name="IFileDialogPrivate" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="12" />
+  <comInterfaceExternalProxyStub iid="{8895B1C6-B41F-4C1C-A562-0D564250836F}" name="IPreviewHandler" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{88C82D8F-5705-4DB1-AB41-55CEBE9AC320}" name="IPersistSerializedPropStorage" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{88E39E80-3578-11CF-AE69-08002B2E1262}" name="IShellView2" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="20" />
+  <comInterfaceExternalProxyStub iid="{88EB9442-913B-4AB4-A741-DD99DCB7558B}" name="IListViewFooterCallback" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{8A87781B-39A7-4A1F-AAB3-A39B9C34A7D9}" name="IDestinationStreamFactory" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{8ACA8016-B08C-4C5A-99CA-C24488385828}" name="IAESCheck" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{8AD2BB74-1382-4C5E-99BA-6485A56D9D54}" name="ICommandBarStateSnapshot" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{8BE2D872-86AA-4D47-B776-32CCA40C7018}" name="IKnownFolderManager" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="13" />
+  <comInterfaceExternalProxyStub iid="{8BF4F9E3-9DF2-4D2A-A702-E842F8554B39}" name="IShellBrowserFrame" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="13" />
+  <comInterfaceExternalProxyStub iid="{8C163D3C-95FB-4B8D-B9A3-878C8085EFC5}" name="IPerfCenterEnabler" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{8C85B440-D8F7-48C3-98E0-A91513F7D829}" name="IEnumPropertyUpdates" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{8CBB81C0-6D24-4E53-93CB-1D228F12F62C}" name="IMsoPreviewer" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{8CFFB3D1-4F64-4CE4-9E0B-AD8F90F7AC55}" name="IItemKeyArray" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{8D637206-9AB9-4333-86E4-B6C73CB4960D}" name="IScopeDialogEvents" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{8D79A7D3-6397-48EE-BC1F-1F021F8FFF1C}" name="ICatBandManager" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{90B4135A-95BA-46EA-8CAA-E05B45CD801E}" name="ILayoutModifier" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{90CBA1AA-A637-4E01-9B1D-E86B5AC6E1CD}" name="IAssociationArrayInitialize" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{912E56FA-0E44-45A3-B433-5EB1098A1147}" name="IIEBrowserService" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{914AA662-1B3B-47FC-B9D3-634DD16AC179}" name="ISMBShare" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{916DECFD-30DE-4841-A367-5594C089B614}" name="IBatchedPropertyReader" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{91A565C1-E38F-11D0-94BF-00A0C9055CBF}" name="IPersistHistory" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{91D5D989-D75B-4EF8-B429-4DC1A3D72E06}" name="IQueryBuilder" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{9206E9DC-8C77-4D4B-ADF0-4E5FE5F204AB}" name="IProduceAggregateMultipleValues" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{9216E421-2BF5-11D0-82B4-00A0C90C29C5}" name="ITargetFramePriv" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{92549FB6-2504-4018-83C5-0A950DF000F2}" name="ITravelLogUI" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{927FCF24-A0A8-4294-A40D-4AA3240D8784}" name="ISyncMgrPrivateLegacyItemProperties" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{92F8D886-AB61-4113-BD4F-2E894397386F}" name="IMountPointRename" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{935AD8EB-CBF8-4FD3-8F4F-385F55258F2E}" name="IFontManager" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{93B10309-6121-4D25-8217-FB7A9DD2FA0A}" name="IWorkgroupNetInformation" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{93F2F68C-1D1B-11D3-A30E-00C04F79ABD1}" name="IShellFolder2" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="20" />
+  <comInterfaceExternalProxyStub iid="{947AAB5F-0A5C-4C13-B4D6-4BF7836FC9F8}" name="IFileOperation" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="23" />
+  <comInterfaceExternalProxyStub iid="{94D4C4EA-5AC2-4226-8078-B4A67A0BF9D7}" name="ICommonLayoutModifier" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{953BB1EE-93B4-11D1-98A3-00C04FB687DA}" name="IExtractImage2" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{954F77EF-EE7C-458C-943B-78A85ECF7760}" name="IWorkgroupInformation" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{95A391C5-9ED4-4C28-8401-AB9E06719E11}" name="IAccessibleObject" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{95CE8410-7027-11D1-B879-006008059382}" name="IShellTreeWalker" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{95CE8411-7027-11D1-B879-006008059382}" name="IShellTreeWalkerCallBack" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{964D6B67-8259-40DB-9F5E-F4F768A9CCA3}" name="IFeedRequest" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="12" />
+  <comInterfaceExternalProxyStub iid="{96E5AE6D-6AE1-4B1C-900C-C6480EAA8828}" name="IResultsFolder" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{973510DB-7D7F-452B-8975-74A85828D354}" name="IFileDialogEvents" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{9737CC15-CADC-4694-B628-0D52D930F610}" name="ISMBShare" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{98CD9153-D326-41A1-9D0C-C3DCB8A6E6B8}" name="IMetadataForm" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{99B02DAF-A542-4502-BA8E-D687140A9610}" name="IQueryFactory" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="16" />
+  <comInterfaceExternalProxyStub iid="{99BC7510-0A96-43FA-8BB1-C928A0302EFB}" name="IHWDevice" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{9A0BD2BC-1BC9-4803-BE51-6E347481B62B}" name="IQuickFilterPriv" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{9A50588E-FA80-4509-B345-664110225322}" name="IQuotaUIHelper" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{9A6EBE1E-74B5-4F1B-945D-F0A0B63FF4F6}" name="ISortColumnArray" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{9A93B3FB-4E75-4C74-871A-2CDA667F39A5}" name="IDefViewSafety" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{9AF64809-5864-4C26-A720-C1F78C086EE3}" name="ICategoryProvider" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{9B1921E1-54AC-11D3-9144-00104BA11C5E}" name="IEnumDiscRecorders" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{9BA2855C-BEE1-4F80-9FD5-6CCDD20C3E06}" name="IAddressEditBox" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{9BAB3405-EE3F-4040-8836-25AA9C2D408E}" name="ITabWindow" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="28" />
+  <comInterfaceExternalProxyStub iid="{9C83C76F-3C64-4EC4-92B3-3693311C2489}" name="ICategoryDescription" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{9CC22886-DC8E-11D2-B1D0-00C04F8EEB3E}" name="IFolderFilter" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{9CFD6C07-1992-47BD-9B83-830B358B2DF4}" name="ICDBurnPriv" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{9E8E77F2-E1B5-496C-BDCA-3D07CD3CA206}" name="IShellTabBrowserService" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{A08CE4D0-FA25-44AB-B57C-C7B1C323E0B9}" name="IExplorerCommand" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="11" />
+  <comInterfaceExternalProxyStub iid="{A09DB586-9180-41AC-9114-460A7F362B76}" name="IPassportWizard" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{A0FFBC28-5482-4366-BE27-3E81E78E06C2}" name="ISearchFolderItemFactory" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="15" />
+  <comInterfaceExternalProxyStub iid="{A15B50B6-A17C-4A96-88A1-79C36F9B025F}" name="IVisibleInList" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{A39EE748-6A27-4817-A6F2-13914BEF5890}" name="IUri" proxyStubClsid32="{79EAC9F1-BAF9-11CE-8C82-00AA004BA90B}" numMethods="29" />
+  <comInterfaceExternalProxyStub iid="{A3B14589-9174-49A8-89A3-06A1AE2B9BA7}" name="ICategorizer" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{A3CCEDF3-2DE2-11D0-86F4-00A0C913F750}" name="IImageDecodeFilter" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{A44179A4-E0F6-403B-AF8D-D080F425A451}" name="IXFeed" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="47" />
+  <comInterfaceExternalProxyStub iid="{A468BC1E-36B9-4709-BC02-B565EFDCD503}" name="IShellItemImageFactoryPriv" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{A561E69A-B4B8-4113-91A5-64C6BCCA3430}" name="IUserAccountChangeCallback" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{A5CA5F7F-1847-4D87-9C5B-918509F7511D}" name="IMonikerProp" proxyStubClsid32="{79EAC9F1-BAF9-11CE-8C82-00AA004BA90B}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{A5FA5F64-B5E6-484C-AE2A-1BCEFCB73F75}" name="ISearchScope" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{A6087428-3BE3-4D73-B308-7C04A540BF1A}" name="IObjectProvider" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{A6564D5E-75B8-40AC-A23C-AB9BA01B9CDD}" name="ICategoryInfoArray" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{A6A38EB1-88EE-4C7D-A741-709E50CED40A}" name="IInplaceShareEngine" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{A6B0FB57-7523-4439-9425-EBE99823B828}" name="IEnumAssociationElements" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{A71A0808-0F88-11D1-BA19-00C04FD912D0}" name="IHtmlLoadOptions" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{A7254510-9427-4D22-9EBE-0E88C2CBC800}" name="IEnumSyncRelationship" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{A73CE67A-8AB1-44F1-8D43-D2FCBF6B1CD0}" name="IRelatedItem" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{A7ADC9FB-E427-4337-91D9-40B6C3D71C57}" name="IList" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="11" />
+  <comInterfaceExternalProxyStub iid="{A7EB8F00-AE98-4BE6-B50F-49B933C7455D}" name="IDeviceNotificationCallback" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{A7F337A3-D20B-45CB-9ED7-87D094CA5045}" name="ISyncMgrHandlerCollection" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{A86304A7-17CA-4595-99AB-523043A9C4AC}" name="IExplorerFactory" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{A88826F8-186F-4987-AADE-EA0CEF8FBFE8}" name="IEnumExplorerCommand" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{A8A71374-80C2-49E0-8805-8524EBC45B07}" name="ISystemCPLUpdate" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{A8F67EA0-3FFD-4890-8C99-563E1683222C}" name="ISafeCommit" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{A951B11A-C712-45B3-B884-2469A6243368}" name="ITIMEMediaDownloader" proxyStubClsid32="{A951B11A-C712-45B3-B884-2469A6243368}" numMethods="14" />
+  <comInterfaceExternalProxyStub iid="{A97559F8-6C4A-11D1-A1E8-00C04FC2FBE1}" name="ISubscriptionItem" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{A9C3A6F2-A5A9-4A38-BD07-48E8D7CA2761}" name="IMultiCompleteCallback" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{AA5A8978-F4B7-4660-B67A-6566F0D543BC}" name="IBrowserHistory" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="11" />
+  <comInterfaceExternalProxyStub iid="{AA5B6A80-B834-11D0-932F-00A0C90DCAA9}" name="IActiveScriptParseProcedure32" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{AA9198BB-CCEC-472D-BEED-19A4F6733F7A}" name="IPublishingWizard" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{AC00A945-8447-4DE7-ABBE-A39C83D1CA24}" name="IWorkgroupNetControl" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{ADD8BA80-002B-11D0-8F0F-00C04FD7D062}" name="IDelegateFolder" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{AE6C0C49-C1CD-411E-A177-A78BCE40A5D0}" name="IShellTabWindow" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="21" />
+  <comInterfaceExternalProxyStub iid="{AE8C987D-8797-4ED3-BE72-2A47DD938DB0}" name="IFolderViewSettings" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{AEDAE97E-D7EE-4796-B960-7F092AE844AB}" name="IActiveScriptSiteUIControl" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{AFA0DC11-C313-11D0-831A-00C04FD5AE38}" name="IUrlHistoryStg2" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{B0D050A4-981B-4022-92C2-B7CC3BEACEDE}" name="ISyncMgrHandlerInit" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{B20CECC1-655E-4397-8C6E-E5BB61D77434}" name="IPropertiesControlHost" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{B21FB2A1-5B8F-4963-8C21-21450F84ED7F}" name="IActiveScriptError64" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{B2C867E6-69D6-46F2-A611-DED9A4BD7FEF}" name="ITargetFramePriv2" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{B36A41A2-6E5C-47E4-813D-0BFCE8BAD090}" name="IShareProgress" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{B380D858-64EC-46B4-AB82-C0A0560EF589}" name="ITabImageCacheEvents" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{B3A4B685-B685-4805-99D9-5DEAD2873236}" name="IParentAndItem" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{B3DCB623-4280-4EB1-84B3-8D07E84F299A}" name="IObjectWithQuerySource" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{B4CD448A-9C86-4466-9201-2E62105B87AE}" name="ISharingConfigurationManager" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{B4DB1657-70D7-485E-8E3E-6FCB5A5C1802}" name="IModalWindow" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{B5256C5C-F918-49E6-BBB7-A3C254C09FDF}" name="IOperationsUpdateProgress" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{B5A5B994-BAC8-401F-924A-E08E810A89CA}" name="IProgress" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{B5AB9C96-C11D-43E7-B44C-79B13EE7AC6F}" name="ICreateNewLink" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{B5ECDF5D-F3F9-4392-BAC5-248961093FA2}" name="INewWindowManagerCallback" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{B63EA76D-1F85-456F-A19C-48159EFA858B}" name="IShellItemArray" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{B6E1B90C-BB4A-4849-8238-C1B7CD1620C6}" name="IProgressOption" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{B722BCC5-4E68-101B-A2BC-00AA00404770}" name="IOleDocument" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{B722BCC6-4E68-101B-A2BC-00AA00404770}" name="IOleDocumentView" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="16" />
+  <comInterfaceExternalProxyStub iid="{B722BCC7-4E68-101B-A2BC-00AA00404770}" name="IOleDocumentSite" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{B722BCC8-4E68-101B-A2BC-00AA00404770}" name="IEnumOleDocumentViews" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{B722BCC9-4E68-101B-A2BC-00AA00404770}" name="IPrint" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{B722BCCA-4E68-101B-A2BC-00AA00404770}" name="IContinueCallback" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{B722BCCB-4E68-101B-A2BC-00AA00404770}" name="IOleCommandTarget" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{B7CA0571-ED6B-4340-92BF-CEEE49BA6CE2}" name="IAddressBandEx" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{B8DA6310-E19B-11D0-933C-00A0C90DCAA9}" name="IActiveScriptStats" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{B904A215-107F-4371-A951-34069B435877}" name="ICondition" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="16" />
+  <comInterfaceExternalProxyStub iid="{B9075C7C-D48E-403F-AB99-D6C77A1084AC}" name="IBandHost" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{B979FE94-9F8B-4734-A509-7A33F75D6737}" name="IEnumSyncMgrEventInfo" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{B99D542E-CABE-4AD8-ADE5-AEBCCDDB1509}" name="IStartMenuQueryCache" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{BA9711BA-5893-4787-A7E1-41277151550B}" name="IUserNotification" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{BAA342A0-2DED-11D0-86F4-00A0C913F750}" name="IImageDecodeEventSink" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{BB1A2AE1-A4F9-11CF-8F20-00805F2CD064}" name="IActiveScript" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="16" />
+  <comInterfaceExternalProxyStub iid="{BB1A2AE2-A4F9-11CF-8F20-00805F2CD064}" name="IActiveScriptParse32" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{BB1A2AE3-A4F9-11CF-8F20-00805F2CD064}" name="IActiveScriptEncode" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{BB1C1D45-A09F-424A-BE9D-029E7F4636CF}" name="ISyncMgrStateChangeNotificationCallback" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{BB2E617C-0920-11D1-9A0B-00C04FC2D6C1}" name="IExtractImage" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{BC245C43-4BB9-47AA-AF6F-AE7B0F33295F}" name="ICategoryInfoArray" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{BC40BEC1-C493-11D0-831B-00C04FD5AE38}" name="IUrlHistoryNotify" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{BC92C931-1EC1-4BFB-8129-42E1DE82C279}" name="IFolderType" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{BCC18B79-BA16-442F-80C4-8A59C30C463B}" name="IShellItemImageFactory" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{BDE5B552-97E9-4E81-92E5-38379BBDC1C9}" name="IQueryFactoryWithOptions" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="12" />
+  <comInterfaceExternalProxyStub iid="{BEE9B76E-CFE3-11D1-B747-00C04FC2B085}" name="IActiveScriptHostEncode" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{BF0D821F-486C-49C4-8A3D-86E990047D65}" name="ISetShellForeground" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{BF78CC76-73E3-4C61-8822-F5F651A9C6D4}" name="IFilterView" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{BFBFB953-644F-4792-B69C-DFACA4CBF89A}" name="IXFeedEnclosure" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="16" />
+  <comInterfaceExternalProxyStub iid="{C0355171-4866-4054-8B38-EC1E7EF0445F}" name="ISyncMgrLegacyCookie" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{C0A651F5-B48B-11D2-B5ED-006097C686F6}" name="IFolderFilterSite" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{C1224794-98B0-4489-81D2-56E4E7C00919}" name="IQueryBuilderPriv" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{C1884F8B-2DB6-40B6-9E90-B9876B75FFE0}" name="IItemTaskScheduler" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{C1FB73D0-EC3A-4BA2-B512-8CDB9187B6D1}" name="IHWEventHandler" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{C2D18ED4-96BD-45D1-898A-E3353D0FEE9F}" name="IObjectWithKeyAlias" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{C339211E-E4B5-4A2C-AD84-4042F8956AE9}" name="INavBar" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{C35456E7-BEBF-4A1B-86A9-24D56BE8B369}" name="IActiveScriptTraceInfo" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{C3D92D66-68AD-4B2A-86F5-4DFE97FBD2C7}" name="ICDBurnPriv" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{C451CD47-1D7C-48ED-B0D9-FF0A3B95FC3E}" name="IItemCategorizer" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{C5C48050-0141-4805-B365-9AD2B06F475E}" name="IFRSReplicaSet" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{C64713B6-E029-4CC5-9200-438B72890B6A}" name="IActiveScriptParseProcedure64" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{C6FD5997-9F6B-4888-8703-94E80E8CDE3F}" name="IDisplayItem" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{C74AFF92-5B45-477B-8630-61D5CBED416A}" name="IEDropSourceWrapper" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{C7D7C9C9-50F0-449A-9AFF-76C0C6A3BD35}" name="IQueryManager" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{C7EF7658-E1EE-480E-97EA-D52CB4D76D17}" name="IActiveScriptParse64" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{C85BAC64-6E9B-469F-B13A-DA8EBC3CB30D}" name="IVisibleInList" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{C8AD25A1-3294-41EE-8165-71174BD01C57}" name="ICommDlgBrowser3" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="12" />
+  <comInterfaceExternalProxyStub iid="{C8F026DA-8F7D-40AA-A780-41525EBDCC1F}" name="IEnumPreviousVersionsCallback" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{C8F945CB-327A-4330-BB2F-C04122959488}" name="IStringMru" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{C92F9791-754F-4205-9D3D-3EC1E04B03F9}" name="IColumnList" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{C938B119-D3AD-4D02-B5EE-164C2EC8160E}" name="IBackReferencedObject" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{C9B7F729-33B5-4AB8-ACDD-FD0A999D790E}" name="IObjectWithListDescription" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{C9F57931-7BF4-42D8-9000-1DB083BC6146}" name="IQueryUnit" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{CA0F4C5B-AA55-45A0-B38D-7400FE1D1104}" name="IScope" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{CA59707B-4C62-4D1E-ADB0-2367D96EE4E9}" name="IManageProgressData" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{CAB55631-A36C-4E5C-971B-B5C1980C6593}" name="IPrivSyncMgrSynchronizeInvoke" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{CAE57FE7-5E06-4804-A285-A985E76708CD}" name="ITabWindowManager" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="17" />
+  <comInterfaceExternalProxyStub iid="{CB34F7B3-741E-4A1F-8D14-6DA2183927C7}" name="IListDescription" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="22" />
+  <comInterfaceExternalProxyStub iid="{CB4399D0-19EC-4A1C-B595-DDECFC348530}" name="ITabWindowEvents" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{CB5BDC81-93C1-11CF-8F20-00805F2CD064}" name="IObjectSafety" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{CB674319-04CA-4A33-A9CF-770E6F15D338}" name="IIEExtensionsDlg" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{CB728B20-F786-11CE-92AD-00AA00A74CD0}" name="IProfferService" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{CBCB980A-DD42-493A-BC8A-809E02C16C6D}" name="IShareManager" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="12" />
+  <comInterfaceExternalProxyStub iid="{CC271F08-E1DD-49BF-87CC-CD6DCF3F3D9F}" name="IHardwareDevices" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{CD17328B-E4EF-4215-A92D-62A914658F82}" name="IObjectWithCachedState" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{CDC7CF06-DA8E-4940-AD39-01EB263B1BE5}" name="IACListISF" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{CDE725B0-CCC9-4519-917E-325D72FAB4CE}" name="IFolderView" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="17" />
+  <comInterfaceExternalProxyStub iid="{CE247F0D-2579-4BA8-B393-29A43D88EB31}" name="IControlPanelEnumerator" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{CEDAC0B3-E828-40CC-9E5C-E2F4E9B447C4}" name="ISyncMgrEventFolder" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{CEF04FDF-FE72-11D2-87A5-00C04F6837CF}" name="IPersistFolder3" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{CEF20056-DE33-4AEA-838E-777C9A80AA9B}" name="IAutoplayContentHandler" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="17" />
+  <comInterfaceExternalProxyStub iid="{CF43FB4B-8994-4AD9-AE92-19FFB5743B4F}" name="ITransferConfirmation" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{CFCC809F-295D-42E8-9FFC-424B33C487E6}" name="IHWEventHandler2" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{D0191542-7954-4908-BC06-B2360BBE45BA}" name="IEnumFullIDList" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{D10F6761-83E9-11CF-8F20-00805F2CD064}" name="IActiveScriptSiteWindow" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{D11AD862-66DE-4DF4-BF6C-1F5621996AF1}" name="IOpenControlPanel" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{D1A4D8E7-774A-4C34-803C-48C945980DDE}" name="IItemFilter" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="12" />
+  <comInterfaceExternalProxyStub iid="{D2BC4C84-3F72-4A52-A604-7BCBF3982CBB}" name="INewWindowManager" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{D3ABE3D2-0A85-4D0E-B525-7801465FC5C7}" name="IPropertyKeyStore" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{D550D193-668C-47E2-A512-FBED58FD82BC}" name="IResolveSidToUserName" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{D57C7288-D4AD-4768-BE02-9D969532D960}" name="IFileOpenDialog" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="29" />
+  <comInterfaceExternalProxyStub iid="{D5F78C80-5252-11CF-90FA-00AA0042106E}" name="ITargetFrame" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="17" />
+  <comInterfaceExternalProxyStub iid="{D72FF553-AE8F-4DAE-9EE8-833A9E025CB0}" name="ICommonLayoutDefinition" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{D76072E6-2472-45D2-904C-C3F8DA6E3014}" name="IShellNavigationTarget" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="17" />
+  <comInterfaceExternalProxyStub iid="{D782A778-026D-42A4-A804-964ECB5E5DAB}" name="IPC2PCSyncEnabler" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{D782CCBA-AFB0-43F1-94DB-FDA3779EACCB}" name="INotificationCB" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{D783F427-3C66-4CFF-87B6-B0DB2305736C}" name="ICommonLayoutModifier" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{D7E42D36-4594-4FF2-8F4F-A48B82A701EC}" name="IFolderTypeDescription" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="17" />
+  <comInterfaceExternalProxyStub iid="{D81F90A3-8156-44F7-AD28-5ABB87003274}" name="IProtectFocus" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{D827D305-B55B-44AC-9685-B3F164010C7B}" name="IShellTabWindowManager" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{D8943E0F-1319-4498-B175-7AF930AD30A8}" name="IIEExtensionsDlg" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{D8EC27BB-3F3B-4042-B10A-4ACFD924D453}" name="IColumnManager" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{D8F6AD5B-B44F-4BCC-88FD-EB3473DB7502}" name="IAssociationElement" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{D926E764-B7F6-4992-BEAE-4B587CF46223}" name="IShellView3" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="21" />
+  <comInterfaceExternalProxyStub iid="{D92995F8-CF5E-4A76-BF59-EAD39EA2B97E}" name="INamespaceWalkCB" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{D92E45A1-C7C0-4380-BEA1-10BEB57D9610}" name="ILimitedItemsView" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{D9A4D23D-DFA4-404F-A628-BEE61AC0659F}" name="IBrowserFrameCallback" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{D9BC0C86-6141-4F32-8CD4-79FA9E9BA88E}" name="IProduceAggregateMultipleValues" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{D9E89500-30FA-11D0-B724-00AA006C1A01}" name="IMapMIMEToCLSID" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{DA22171F-70B4-43DB-B38F-296741D1494C}" name="ICustomizeInfoTip" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{DAE1DB66-4EE3-4FE6-9C09-E55AAB6DF808}" name="IElevatedOperationEngineInfo" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{DAF15986-0BE5-44AB-9618-29817D8D48DE}" name="ITabBrowserService" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{DB01A1E3-A42B-11CF-8F20-00805F2CD064}" name="IActiveScriptSite" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="11" />
+  <comInterfaceExternalProxyStub iid="{DB126A9B-7868-43A3-82E7-5364A3A1A541}" name="IShellTravelLogUI" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{DB5CEF35-BEC6-4762-A1BD-253F5BF67C72}" name="ISearchCompanionInfo" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{DBC3CBF5-4131-4730-A738-0684EBFEAE43}" name="IConditionAttributeContainer" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{DC2601D7-059E-42FC-A09D-2AFD21B6D5F7}" name="IDynamicHWHandler" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{DC43A9D5-5015-4301-8C96-A47434B4D658}" name="IXFeedsEnum" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{DCB07FDC-3BB5-451C-90BE-966644FED7B0}" name="INewMenuClient" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{DCD9D1A3-C04E-4E8A-B63F-EAD06C2A24BD}" name="ITryHarderInfo" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{DD62F5AC-737D-4506-8015-A871779E8624}" name="IPropertiesControl" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{DDEFE873-6997-4E68-BE26-39B633ADBE12}" name="IQueryCancelAutoPlay" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{DDEFF51C-B112-44D0-A5EB-676073FFCE9E}" name="ICommandBarState" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{DDF445E1-54BA-11D3-9144-00104BA11C5E}" name="IEnumDiscMasterFormats" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{DE96689E-4499-4B78-AEB8-6D3717564BC3}" name="IExecuteQuery" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{DF14A364-AFC9-45DB-B702-020CEF09473C}" name="IObjectArray" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{DF44CD5D-9AE9-4935-980A-E8ADD2246D41}" name="IItemStore" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="17" />
+  <comInterfaceExternalProxyStub iid="{DFD3B6B5-C10C-4BE9-85F6-A66969F402F6}" name="IExplorerBrowser" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="18" />
+  <comInterfaceExternalProxyStub iid="{E03333E1-C840-46C2-B032-D3466DFBEBE4}" name="IFRSReplicaSet" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{E06E3E10-99A4-4FE2-B01F-153D664E6F6F}" name="IOperationsProgressDialog" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="15" />
+  <comInterfaceExternalProxyStub iid="{E157C3A1-A532-4DE2-9480-1452B7426EEE}" name="IObjectWithAssociationElement" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{E1F5EC9F-F933-492B-A242-C3CDAC6ECFBD}" name="IDUIElementProviderInit" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{E3373025-4D9A-4676-B37F-C2C531F7FD87}" name="IShareManager" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="13" />
+  <comInterfaceExternalProxyStub iid="{E35B4B2E-00DA-4BC1-9F13-38BC11F5D417}" name="IThumbnailHandlerFactory" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{E3BC42CD-4E5C-11D3-9144-00104BA11C5E}" name="IRedbookDiscMaster" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="11" />
+  <comInterfaceExternalProxyStub iid="{E3BC42CE-4E5C-11D3-9144-00104BA11C5E}" name="IJolietDiscMaster" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{E40E71EE-6AC2-482E-9183-09F474F444C2}" name="IFileSaveDialog" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="31" />
+  <comInterfaceExternalProxyStub iid="{E47C387F-113E-4820-A900-4C1EC5D85BC6}" name="IShellSearchTarget" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="12" />
+  <comInterfaceExternalProxyStub iid="{E4EAF409-07D0-420F-BB07-057871EBD00D}" name="IEnumResources" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{E571E20C-0490-4284-A6F9-64DB48921FF5}" name="IFrameModuleFocusHost" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{E5A09DD9-FD24-4686-B610-DC9961F8C4F1}" name="IRealizedItemArray" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{E693CF68-D967-4112-8763-99172AEE5E5A}" name="IVisualProperties" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="11" />
+  <comInterfaceExternalProxyStub iid="{E6FDD21A-163F-4975-9C8C-A69F1BA37034}" name="IFileDialogCustomize" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="30" />
+  <comInterfaceExternalProxyStub iid="{E6FFBB28-BB79-43B9-A7BC-6B57410C8108}" name="IObjectWithAssociationList" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{E757B2F5-E73E-434E-A1BF-2BD7C3E60FCB}" name="IXFeedItem" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="20" />
+  <comInterfaceExternalProxyStub iid="{E76B8E13-485F-4ED3-8D27-2FA4930CF236}" name="ISyncReconciliationList" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{E820910B-1910-404D-AFAF-5D7298B9B28D}" name="IFileSystemStorage" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{E93D4057-B9A2-42A5-8AF8-E5BBF177D365}" name="IShellNavigationBand" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{E9B44DE2-62D5-4E7F-BC11-3B4B654C9175}" name="IACListISF" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{E9EAD8E6-2A25-410E-9B58-A9FBEF1DD1A2}" name="IUserEventTimerCallback" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{EAE1BA61-A4ED-11CF-8F20-00805F2CD064}" name="IActiveScriptError" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{EB0FE172-1A3A-11D0-89B3-00A0C90A90AC}" name="IDeskBand" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{EB6339BF-EB6A-437A-82DA-A56E7E4F9CDC}" name="IThreadUndoManager" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="19" />
+  <comInterfaceExternalProxyStub iid="{EC39FA88-F8AF-41C5-8421-38BED28F4673}" name="IShellView3" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="21" />
+  <comInterfaceExternalProxyStub iid="{EC5AB8B2-4EBA-4354-97A5-C996DB5D9C29}" name="IAutoplayHandler" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="19" />
+  <comInterfaceExternalProxyStub iid="{EC9E51C1-4E5D-11D3-9144-00104BA11C5E}" name="IDiscMasterProgressEvents" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="12" />
+  <comInterfaceExternalProxyStub iid="{ECF43B3A-724A-46BB-BAD3-6AFE0BEF0728}" name="IEnumEnhancements" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{ED4F9ADD-3CC4-46B7-A416-2FF54D7156BB}" name="ITravelEntry2" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{ED77BAE4-6B78-4626-B2D0-E376B219012E}" name="IBasketManager" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{EDB9EF13-045C-4C0A-808E-3294C59703B4}" name="IArbiterBroker" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{EE0A88AE-7C7A-4032-88E6-7C49456E79D4}" name="IBeacon" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{EE93D145-9B4E-480C-8385-1E8119A6F7B2}" name="IHardwareDevicesMountPointsEnum" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{EE9A9C45-E63D-4994-BF07-42A72AB294BC}" name="IItemStore" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{EEEE1DFC-8E6F-4E81-B03E-2873867BEB11}" name="IAuthUIBumpDialog" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{EF234F83-1429-4D00-98B2-6A66D466DA44}" name="IItemPropertyCache" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{F0009734-E8DE-48E5-B603-BFA5966A8F7C}" name="IComputerAccountNotify" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{F0034DA8-8A22-4151-8F16-2EBA76565BCC}" name="IListViewFooter" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="11" />
+  <comInterfaceExternalProxyStub iid="{F03ACD30-8BCE-458D-A157-EFDAD1933416}" name="IRoamingControl" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{F0DD2C1A-9AB3-4B9B-A0CD-CF195089E7D2}" name="IBrowserAddressList" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{F134C4B7-B1F8-4E75-B886-74B90943BECB}" name="IWinInetFileStream" proxyStubClsid32="{79EAC9F1-BAF9-11CE-8C82-00AA004BA90B}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{F164EDF1-CC7C-4F0D-9A94-34222625C393}" name="IInternetSecurityManagerEx" proxyStubClsid32="{79EAC9F1-BAF9-11CE-8C82-00AA004BA90B}" numMethods="12" />
+  <comInterfaceExternalProxyStub iid="{F1DB8392-7331-11D0-8C99-00A0C92DBFE8}" name="IInputObjectSite" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{F1E50292-A795-4117-8E09-2B560A72AC60}" name="IInternetSecurityManagerEx2" proxyStubClsid32="{79EAC9F1-BAF9-11CE-8C82-00AA004BA90B}" numMethods="16" />
+  <comInterfaceExternalProxyStub iid="{F20AD6EA-AEFC-44AF-94A0-3BE9DE67EA49}" name="IQueryManager" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="9" />
+  <comInterfaceExternalProxyStub iid="{F46EDB3B-BC2F-11D0-9412-00AA00A3EBD3}" name="ITravelEntry" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{F4E26C7B-0D88-4F41-87E2-B01BD0AA96D6}" name="IEnhancement" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{F566E43E-7497-4102-94EF-5F16500B2EF5}" name="ISyncMgrAggregateStatus" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="10" />
+  <comInterfaceExternalProxyStub iid="{F5A24314-5B8B-44FA-BC2E-31285544B520}" name="IShellBrowserService" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="34" />
+  <comInterfaceExternalProxyStub iid="{F68DDE6D-AE8C-4047-BFAE-65BB5173D4D9}" name="IAutoplayHandlerList" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{F6F95A83-0AF5-464D-A105-7296D61C9E68}" name="IBrowserFrame" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="14" />
+  <comInterfaceExternalProxyStub iid="{F7041E23-1A6C-41BB-89B2-B3425C51CCD5}" name="IExplorerWindowManager" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{F72C8D96-6DBD-11D1-A1E8-00C04FC2FBE1}" name="IEnumItemProperties" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{F72C8D97-6DBD-11D1-A1E8-00C04FC2FBE1}" name="IEnumSubscription" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+  <comInterfaceExternalProxyStub iid="{F7C40885-2506-4EB9-B4AB-0E1E3D3FD5F9}" name="INewStartButton" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{F7DA33A5-FD27-4FF1-B8E9-05C7535BE52B}" name="ISyncReconciliationAction" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{F81B80BC-29D1-4734-B515-7724BFF16001}" name="IBrowserSettings" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{F847E090-32DF-464A-8C03-DECBA6AD67AF}" name="IFeedRequestCallback" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{F8C3E22D-DB97-4090-9729-76D84E10F7E8}" name="ICategoryInfo" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{F8C87A7A-AB21-464A-89CE-D152348105C1}" name="ISyncMgrStatusAdviseCallback" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{FB4900E5-6CD4-4A43-AD86-946C5BF29617}" name="ISUDAdvancedViewNavigate" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{FB852B2C-6BAD-4605-9551-F15F87830935}" name="ITrayNotify" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{FB8B6061-3BE8-4A79-A9AF-BB38093AE92D}" name="IFolderView2" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="35" />
+  <comInterfaceExternalProxyStub iid="{FC2FDB45-BB57-44B2-A88A-4BF09B597E12}" name="IPrivSyncMgrSynchronizeInvoke" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="11" />
+  <comInterfaceExternalProxyStub iid="{FC4801A1-2BA9-11CF-A229-00AA003D7352}" name="IBindHost" proxyStubClsid32="{79EAC9F1-BAF9-11CE-8C82-00AA004BA90B}" numMethods="6" />
+  <comInterfaceExternalProxyStub iid="{FE40A429-A149-4E2F-8B29-5601BF648A0A}" name="ISearchTarget" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="11" />
+  <comInterfaceExternalProxyStub iid="{FE70304F-2B7E-4EE7-BD89-1CA62E049282}" name="IFormatEngine" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="7" />
+  <comInterfaceExternalProxyStub iid="{FE7C4271-210C-448D-9F54-76DAB7047B28}" name="IActiveScriptParseProcedure2_64" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{FEC87AAF-35F9-447A-ADB7-20234491401A}" name="IPreviewHandlerFrame" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{FECE3DD3-B657-4FC1-B2DF-532A1BDF43AC}" name="IQueryEnhancements" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{FF385EDF-781F-43CB-8894-A30AEDAFABE6}" name="ISharingConfigurationManagerPriv" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{FF5693BE-2CE0-4D48-B5C5-40817D1ACDB9}" name="IShellItemResources" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="13" />
+  <comInterfaceExternalProxyStub iid="{FF8C9B9C-C90F-4F30-B5B2-77C3D56BD125}" name="IPreviousVersionsUpdate" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{FFF994DA-E785-11D6-8F9F-00065BBD32BD}" name="IDynamicHWHandler" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{FFF994DD-E785-11D6-8F9F-00065BBD32BD}" name="IEnumAutoplayHandler" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{FFF994DF-E785-11D6-8F9F-00065BBD32BD}" name="IHardwareDevicesVolumesEnum" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{FFF994E6-E785-11D6-8F9F-00065BBD32BD}" name="IHWNotificationHandler" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="5" />
+  <comInterfaceExternalProxyStub iid="{FFF994E7-E785-11D6-8F9F-00065BBD32BD}" name="IEnumNotifHandler" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="4" />
+  <comInterfaceExternalProxyStub iid="{FFF994E9-E785-11D6-8F9F-00065BBD32BD}" name="IHWHandlerSettings" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="11" />
+  <comInterfaceExternalProxyStub iid="{FFF99648-E785-11D6-8F9F-00065BBD32BD}" name="ITestCOMSupport" proxyStubClsid32="{C90250F3-4D7D-4991-9B69-A5C5BC1C2AE6}" numMethods="8" />
+</assembly>

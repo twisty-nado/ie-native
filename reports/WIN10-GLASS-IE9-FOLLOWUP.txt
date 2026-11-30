@@ -1,0 +1,125 @@
+WINDOWS 10 GLASS, COMPACT LAUNCHER AND IE9 - 29 November 2026
+==========================================================
+
+Preserved baseline
+------------------
+The user confirmed Vista r4 Back/address layout in both IE7 and IE8. That ZIP,
+the live runtimes and the original recovery checkpoints remain intact.
+ie-native-ie9-initial-checkpoint-20261129 preserves the initial IE9 source,
+tools, diagnostics and exact-package QA before this follow-up. There is no Git
+repository. New builds and experimental runtimes use separate directories.
+
+Windows 10 glass
+----------------
+Initial r5 requests passed offscreen tests but the user's screenshots exposed
+client-alpha problems. A broad DwmEnableBlurBehindWindow request affected old
+GDI menu/tab painting. r6 removed that call and restricted frame extension to
+the navigation row; it still had black fields. WM_PRINT-based repainting and
+post-paint readback experiments were not equivalent to native on-screen paint
+and were rejected by the user's r7 test. Research headers are retained under
+win10-glass/, outside the build.
+
+The current approach keeps native painting and puts text fields on Windows
+8+ constant-alpha child surfaces. It includes the awareness manifest entries
+required by Windows for layered children, while retaining Vista support.
+The user found black backgrounds around transparent buttons in r10: opaque
+surfaces must cover text fields, not the whole address/search group. The latest
+change narrows those surfaces, clears click-through on the opaque fields and
+avoids repeatedly recreating a correctly configured surface. Original button
+toolbars keep their transparent painting. There is no replacement browser UI.
+
+Visible checks are now available through IENormalTest --visible --ui-checks.
+The test owns and bounds its child job; snapshots enumerate only that PID.
+It checks restored-window layout at 900/1400 pixels, native focus/search input,
+address border/background pixels, original icons and alpha-255 field surfaces.
+The previous tests could resize a maximized frame without restoring it; that
+gap is corrected. The visible r11 checks passed for both IE7/8, including white
+unfocused fields. Screenshots also show button backgrounds matching the frame.
+Evidence: win10-glass/visible-native-surfaces-r11/.
+Actual user confirmation of the latest build remains pending. A successful
+DWM HRESULT or an offscreen paint check alone does not prove correct glass.
+
+New glass behavior is gated to real hosts >= Windows 8. Vista retains its
+existing native version response, travel inset/sizing corrections and original
+glass path. Only the copied package EXE manifests gain awareness entries;
+the packager checks that private COM records are unchanged. Native browser
+instruction code and engine resources are retained. No OpenGlass/DWMBlurGlass
+installation or global setting is changed. Start-without-modern-glass.cmd is
+a process-local comparison option.
+
+References for the implementation:
+https://learn.microsoft.com/en-us/windows/win32/winmsg/window-features
+https://learn.microsoft.com/en-us/windows/win32/winmsg/using-windows
+https://github.com/ALTaleX531/OpenGlass/wiki/How-OpenGlass-renders-glass
+
+Compact launcher
+----------------
+Client size is reduced from 740x514 to 580x440 logical pixels. Header height
+is reduced from 57 to 32; footer height from 62 to 42. Content margins and
+command-link spacing are tighter, the redundant breadcrumb/footer text is
+removed, and only the native Close caption button remains. The alpha-preserving
+Vista header and opaque fallback are retained. Native command links, stock
+icon and Navigation theme back button remain. WM_PRINTCLIENT supports native
+diagnostic captures. The actual launcher paths for IE6/7/8/9 passed in the r5
+package; the compact capture is win10-glass/compact-launcher.txt.launcher-home.bmp.
+
+IE9 unexpected closes
+---------------------
+Two Windows Error Reporting events at 21:07/21:08 identify the user's initial
+IE9 package: original MSHTML 9.0.8112.16421, exception c0000005, RVA 003fcc92.
+Matching Microsoft public symbols resolve that RVA to CDocument::Doc.
+This is distinct from the earlier startup URLMON mixed-version crash.
+Evidence: ie9-stability/application-events.json and matching IE9 public PDBs.
+
+The first private manifest had 202 interface records. Native IEProxy MIDL tables
+contain 248 interfaces, including 46 absent private mappings. The generator now
+reads those tables as data, never calling registration code. The actual Windows
+activation API confirms 0/46 missing records in the initial executable and
+46/46 present in the corrected executable. This removes a concrete isolation
+gap, including ITargetFramePriv2; it does not prove the reported close is fixed.
+Evidence: ie9-stability/proxy-audit.json and activation-proxy-02.json.
+
+The released IE9 runtime is runtime/ie9-private-proxy-02. Its original browser
+engine, native document-view adapter and single-process tab read override remain.
+The app-local ADVAPI shim now passively records the first MSHTML/IEFRAME access
+violation as a standard minidump in runtime/ie9-private/diagnostics. It returns
+EXCEPTION_CONTINUE_SEARCH and does not suppress the original exception.
+
+The user identified twn.moe -> IENative. A saved HTTP copy and its static assets
+are local fixtures under ie9-stability/twn-local; PHP was fetched as HTML, never
+executed. The original iframe navigation/resize function was retained and driven
+repeatedly by the local test. No download links were followed. It passed 200
+iframe navigations on the corrected proxy runtime. Additional earlier tests
+passed 500 normal/complete refreshes and 250 frame/retained-DOM teardown cycles.
+The specific MSHTML close was not reproduced. Use a new dump if it recurs.
+
+A broad OLE/add-on-isolation experiment caused repeatable local page binding
+failures in a Python-server tab test, despite some native-server checks passing.
+It is NOT in the release. A frame-only variant did not exclude helpers created
+by URLMON. These experimental directories/reports are preserved for research.
+No system registrations or monitoring settings were changed.
+
+IE9 is still experimental. Vista IE9, downloads, arbitrary sites/TLS and long
+sessions remain unverified. Vista may need its original Platform Update. Own
+helpers use v141 Win32/static CRT/API target 0x0600 and subsystem 6.0. Original
+Microsoft Vista IE9 files retain vendor 6.1 PE fields where shipped that way;
+they are explicitly recorded, not lowered to manufacture a header-only pass.
+
+Package regression evidence
+---------------------------
+All 15 r5 exact-package checks passed without a debugger: four native pages,
+four actual-launcher paths, IE8 navigation/tabs/200 refreshes/cancellation,
+IE9 navigation/tabs/100 refreshes and private-core identity. ZIP CRCs and final
+file hashes passed. This predates the latest glass corrections; see the latest
+package-specific QA report for those. It must not be treated as confirmation
+that the user-rejected r5/r6/r7 on-screen glass was correct.
+
+Latest user feedback and IE7 experiment
+--------------------------------------
+The user confirmed r13 IE8 works; IE7's forced unthemed/classic appearance
+was rejected. Subsequent themed-field candidates remain experimental.
+The r18 Vista-spoof experiment starts about:blank and passes repaired-field
+paint checks but fails local HTTP startup after COM 0x80040154. It remains
+opt-in in a separate runtime, with all normal r13 browsers unchanged.
+See IE7-VISTA-SPOOF-EXPERIMENT.txt and exact-package preservation QA.
+IE9's reported browsing/refresh close is still unresolved.

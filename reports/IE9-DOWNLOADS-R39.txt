@@ -1,0 +1,114 @@
+IE9 native downloads and diagnostic callback follow-up - 2026-11-30
+================================================================
+
+Outcome
+-------
+Original IE9 download saving works through its native notification bar and
+Save split button. No replacement interface, download implementation, engine
+patch or activation-guard bypass was needed. The earlier functional harness
+searched only dialog windows, missing IE9's original notification bar. It now
+uses process-scoped MSAA actions, waits for the original activation delay,
+selects Save as from the native menu and completes the original Save As picker.
+Native main Save and Cancel are also tested. Downloaded data is never executed.
+
+r37 remains the stable checkpoint, without modification. r38 is a preserved
+test-only package. r39 adds the test tools and a narrowly scoped repair to our
+IE9 diagnostic helper, discovered during the visible download follow-up.
+
+Diagnostic defect found during testing
+-------------------------------------
+A visible IE9 launch exited C0000005 before its page became ready; no Cancel
+action or download request had occurred. Windows Application Error/WER names
+a9vapi32.dll+0x1519. Disassembly maps that offset to the stack probe called by
+the diagnostic exception callback's 0x20030-byte automatic frame. Two 32768-wide
+character arrays reserved 128 KiB before the exception-type check could run.
+
+A controlled test installs r37's unchanged helper, creates a thread with a
+64 KiB reserved stack, then raises an owned non-AV exception handled by SEH.
+It reproducibly exits C0000005. With the repaired helper, the same test passes
+and the exception reaches SEH. This corroborates the stack-frame defect; it
+does not prove the cause of every earlier IE9 browsing close.
+
+Repair: use static scratch arrays only after the existing captureBusy lock is
+acquired, keeping the callback frame small without heap allocation. Keep the
+helper pinned, eight unique-fault bound, deduplication, dump fallback and normal
+exception propagation. The synthetic diagnostic test still receives all 20
+faults and records eight distinct minidumps, including unknown instruction PCs.
+
+Evidence:
+  ie9-downloads/visible-startup-r37-helper.wer
+  ie9-downloads/a9vapi32-r37-disassembly.txt
+  ie9-downloads/r37-small-stack/ (exit C0000005)
+  ie9-downloads/r39-small-stack/console.txt (exit 0)
+  ie9-stability/download-followup-r39-diagnostics/summary.json and minidumps
+
+Functional verification
+-----------------------
+Windows 10 x64 build 19044, original x86 IE9, no attached debugger:
+
+  - Native Save As: 65536 bytes, exact fixture match.
+  - Native Save As: 4194304 bytes, exact fixture match.
+  - Two successive Save As operations across navigation: exact bytes for both.
+  - Main Save button: exact bytes in the existing configured Downloads folder.
+    A unique fixture filename avoids existing files; only that new file is
+    collected into reports after verification. Preferences are never changed.
+  - Cancel a slow 2 MiB response; return to navigation and refresh afterward.
+  - Navigation/history/redirect/form/error page handling.
+  - Three independent tabs and closing one without losing the others.
+  - 30 alternating ordinary/complete refreshes.
+
+Every save/cancel scenario also navigates and refreshes afterward. The final
+portable server and helper execute the seven packaged checks successfully,
+using the exact r39 package's runtime. A separate visible test verifies native
+Save As, main Save and Cancel against that package, including saved byte hashes.
+Loaded ieframe/mshtml/jscript9/i9rtutil/u9lmon/w9ninet are exclusively private IE9.
+
+Evidence:
+  ie9-functional/downloads-exact-package-r39/summary.json (7/7)
+  ie9-functional/downloads-visible-r39/summary.json (3/3)
+  ie9-functional/downloads-all-r38/summary.json (8/8 baseline)
+
+65536-byte SHA256:
+  f8a38b49873588eea0fa55c178b2ad20a05eb7f3eccf55623323405fdec79fe9
+4194304-byte SHA256:
+  575f42009c28a230e4326c31b94954d2ec21c1a860cc14f40f045301c06eca45
+
+The first default-Save test saved successfully but its evidence collection
+used rename across H: and C:, which Windows rejects. The runner now copies,
+compares and removes only that run's uniquely named fixture. That original
+file was collected safely; no unrelated Downloads files were touched.
+The failed visible startup and all earlier failed harness runs remain recorded.
+
+Preservation and build
+----------------------
+Compared byte-for-byte to r37: the only changed runtime file in r39 is our
+runtime/ie9-private/a9vapi32.dll. Original Microsoft browser/engine binaries,
+IE6, both IE7 options, IE8, launcher and all Vista/glass fixes are unchanged.
+No global COM, download, glass-tool, security or desktop settings were changed.
+Live runtime/ie9-private remains untouched; the repair is in the new package.
+
+Additional exact-package checks: IE6 recalculation/refresh, normal IE7 and
+Vista-UI IE7 local markers/refresh pass. Updated test harness also passes IE8
+cancel, navigation and tabs with the original private engine.
+Evidence: refresh-fix/r39-*-preservation/summary.json;
+  ie8-functional/download-harness-regression-r39/summary.json;
+  dist package reports/r39-preservation.json.
+
+Build succeeds with v141, static runtime, x86 and 6.0 OS/subsystem headers.
+The callback repair adds no API imports. New test tools use Vista-era APIs.
+Actual Vista SP2 execution is outstanding; IE9 prerequisites/Platform Update
+may be needed. IE7 Vista-UI retains its documented Windows 10 Protected Mode
+limitation. Broad IE9 site/download/stability coverage remains experimental.
+
+Run
+---
+Extract r39 into a fresh writable folder. Run IENative.exe normally, or run
+Run-IE9-download-checks.cmd for local tests without Python or an installer.
+The script starts a loopback-only server console on port 18099; close that
+console afterward. Results are written into a fresh reports subdirectory.
+
+Final package: IENative-Wizard-IE9-Test-20261130-r39.zip
+Bytes: 98797888
+SHA256: 34d69b41c6c60d8a360c54b6659d7e1b8469f41e880bb6538720f14a6088171c
+Stable r37 SHA256 remains:
+  b592ddf5586a74c55cf49369a4177f32ba6b9a1c24ef4c9798eb67f29ab1f3e2

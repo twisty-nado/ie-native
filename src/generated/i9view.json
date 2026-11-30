@@ -1,0 +1,12 @@
+{
+  "library": "i9view",
+  "exports": [
+    {
+      "ordinal": 1,
+      "names": [
+        "DllGetClassObject"
+      ],
+      "target": "_CompatDocViewGetClassObject@12"
+    }
+  ]
+}

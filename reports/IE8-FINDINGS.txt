@@ -1,0 +1,69 @@
+IE8 SUPPORT INVESTIGATION — 29 November 2026
+===========================================
+
+Follow-up: IE8-FUNCTIONAL.txt records navigation, tabs, refresh and cancellation.
+VISTA-SAVE-FIX.txt records successful user-assisted foreground saving with an
+exact byte comparison, Vista glass/address fixes and the r3 Back-edge update.
+The earlier startup result is not full support.
+
+Result
+------
+The existing IE8 implementation works for the tested native startup, local HTML,
+JavaScript and original UI paths on this Windows 10 x64 19044 host. No IE8 engine
+or UI implementation change was needed. Support remains experimental; this is
+not a broad website, TLS, download, ActiveX or all-OS compatibility claim.
+
+Original engine identity
+------------------------
+Two existing-runtime local-page tests passed without a debugger. A newly staged
+runtime, runtime/ie8-private-repro, also passed strict HTML/JavaScript assertions
+and loaded only its private MSHTML. Actual module paths, versions and hashes
+are recorded in refresh-fix/ie8-runtime-identity.json:
+  IEFRAME/MSHTML/URLMON/WININET/IERTUTIL/IEPROXY: 8.0.6001.18702
+  JScript: 5.8.6001.18702
+The original tabbed IEFrame, original browser controls and native MSHTML rendering
+are retained. The existing k8rnel32, a8vapi32 and i8view compatibility adapters
+were preserved. Existing runtime/ie8 and runtime/ie8-private files match the
+recovery checkpoint hashes; staging reproduction used a separate target.
+
+UI verification failure
+-----------------------
+The old ie8-launcher-verification report had every logged layout/paint/icon check
+passing but UI_CHECKS_PASSED=0. Instrumentation in src/ui_checks.h established
+that its unlogged addressFocus test was false because addressEdit was NULL.
+IE8 creates the address Edit lazily, unlike IE7's combobox edit. The harness now
+focuses the original AddressDisplay Control when its edit does not yet exist,
+and still requires the actual focus to be that window or one of its children.
+This corrects test discovery; it does not substitute controls or weaken paint,
+layout, search or original-icon assertions. IE7 retains its existing edit path.
+Focus results and target/actual HWNDs are now written into the report.
+
+The corrected harness passes the direct IE8 native UI test and the actual
+launcher's IE8 selection/Run path at 900 and 1400 pixels, including original
+address/search band layout, focus, native address border/background, search
+text input, original icon pixels and taskbar properties. This validates native
+address-container focus; it is not a comprehensive address editing test.
+See refresh-fix/ie8-ui-native-focus.txt and ie8-launcher-fixed-harness.txt.
+The rebuilt normal harness is installed at build/Release/IENormalTest.exe;
+its previous version is retained in refresh-fix/IENormalTest.before-ie8-focus.exe.
+
+Build/staging gap
+-----------------
+tools/build.ps1 previously built IE8 shims but staged only IE6 and IE7. It now
+conditionally generates/stages IE8 when the verified extracted payload exists:
+  python tools/ie7_manifest.py 8
+  python tools/stage_ie7.py --version=8
+The exact generation/staging path was exercised with the separate target:
+  python tools/stage_ie7.py --version=8 --target=ie8-private-repro
+It generated 230 classes and 401 private proxy mappings and passed the local
+page test. The full in-place build.ps1 was not run because an interactive IE7
+browser was open; its runtime was preserved. The CMake Release build passed.
+
+Remaining validation
+--------------------
+Vista SP2 x86 remains the intended minimum OS. All 18 rebuilt native outputs
+pass the x86/OS/subsystem header checks, with no new product API added here.
+Actual Vista, Windows 7/8.1/11, stock-host behavior, comprehensive navigation,
+multiple tabs, downloads, TLS and extended IE8 stability need separate tests.
+The historical IE8 shim/proxy design, including the private document-view
+adapter, remains experimental even though these local checks pass.

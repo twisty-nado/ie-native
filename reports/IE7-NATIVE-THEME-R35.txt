@@ -1,0 +1,72 @@
+IE7 native-theme correction - 2026-11-29
+=======================================
+
+User feedback: r32 appears classic, though it feels more stable. Read-only
+process inspection found the open r32 IE7 (PID 27732 at inspection) running
+runtime/ie7-private/iexplore.exe: the preserved normal fallback, not the
+separate Vista-UI test. Do not count that feedback as confirmation of the
+Vista-UI broker path. The normal launcher intentionally remains unchanged.
+Use Start-IE7-Vista-UI.cmd for the new comparison.
+
+There was also a real theme mismatch in the Vista-UI candidate: private
+OpenThemeData still rejected AddressBand and SearchBox on the modern host.
+That caused the XP fallback's custom field treatment and wrong fallback
+toolbar graphics even while the private version APIs reported Vista.
+
+Changes
+-------
+src/compat.cpp now allows original IE7's Vista-UI path to open the native
+AddressBand/SearchBox themes. The normal XP fallback and IE8 behavior stay
+on their existing branches. No field theme is forcibly disabled.
+src/modern_glass.h no longer skips explicit frame extension for Vista-spoofed
+IE7. Its original navigation row receives the existing bounded DWM extension
+and background handling, while native text fields remain opaque. Whole-client
+blur-behind remains unused. Real Vista does not enter this modern-host code.
+
+The native address theme's successful OpenThemeData response is recorded on
+the frame for diagnostic verification. The UI test keeps white-field checks
+across focus, unfocus and inactive states, at widths 900/1400. Its old XP
+COLOR_3DSHADOW border contract is retained on the fallback path. On the native
+path, border colours remain diagnostic rather than being forced to classic
+colours. Actual native-theme activation and white field paint are required;
+this is a readability check, not proof of correct on-screen Aero appearance.
+
+Results
+-------
+The new capture shows themed refresh/stop/search graphics instead of the
+fallback strip. DWM frame extension reports success across the 35-pixel
+navigation row, with three opaque native child surfaces and NC rendering
+enabled. All address states keep white backgrounds. PrintWindow does not
+establish actual OpenGlass/DWMBlurGlass compositor appearance: user visual
+confirmation is still needed, especially repainting during normal use.
+
+Exact r35 package: six checks pass (no debugger): local history/navigation/
+redirect/form/error-page handling; three tabs with independent navigation and
+closure; 100 refreshes with changing server sequence; download cancellation
+and further navigation; visible original IE7 document/script markers and UI
+paint/readability; original broker activation/initialization/known-object/
+IShdocvwBroker RPC verification. Logs:
+ie7-vista-broker/exact-package-r35/summary.json
+Package file hashes and ZIP CRCs verify successfully.
+
+Preservation
+------------
+The r35 package is copied from stable r32. The ONLY changed existing binary
+is experimental runtime/ie7-private-vista-ui/u7theme.dll. The original engine
+and all broker components are byte-identical to r32. All normal IE6/7/8/9
+runtimes, launcher and normal test tools are also byte-identical. Their r32
+15-check regression results remain applicable to these identical files.
+The new IE7UIReadability.exe is separate from the normal IENormalTest.exe.
+No existing package, live browser or original Vista implementation was replaced.
+
+Windows 10 Vista-UI still uses Protected Mode off, as documented for r32.
+Full Vista protected-mode child startup still fails USER32 initialization;
+this UI correction does not change that limitation. IE9's intermittent close
+remains unresolved. The entry script selects unchanged normal IE7 on real
+Vista, retaining the confirmed Back/address/glass fixes.
+
+Package: IENative-IE7-Native-Theme-Test-20261129-r35.zip
+SHA256: 04120f47862b66aabb2f914499888e34a94645e71fa1c909fa4b679b93087d63
+Entry point: Start-IE7-Vista-UI.cmd
+The current r32 ZIP is preserved at SHA256
+a748750d9b831a4cee78087134db5b2537c90aa93b795442de10422cd7514787.

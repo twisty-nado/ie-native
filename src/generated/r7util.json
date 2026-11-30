@@ -1,0 +1,432 @@
+{
+  "library": "r7util",
+  "exports": [
+    {
+      "ordinal": 9,
+      "names": [
+        "IERT_DelayLoadFailureHook"
+      ],
+      "target": "i7rtutil.#9"
+    },
+    {
+      "ordinal": 10,
+      "names": [],
+      "target": "i7rtutil.#10"
+    },
+    {
+      "ordinal": 11,
+      "names": [],
+      "target": "i7rtutil.#11"
+    },
+    {
+      "ordinal": 12,
+      "names": [],
+      "target": "i7rtutil.#12"
+    },
+    {
+      "ordinal": 13,
+      "names": [],
+      "target": "i7rtutil.#13"
+    },
+    {
+      "ordinal": 14,
+      "names": [],
+      "target": "i7rtutil.#14"
+    },
+    {
+      "ordinal": 16,
+      "names": [],
+      "target": "i7rtutil.#16"
+    },
+    {
+      "ordinal": 17,
+      "names": [],
+      "target": "i7rtutil.#17"
+    },
+    {
+      "ordinal": 18,
+      "names": [],
+      "target": "i7rtutil.#18"
+    },
+    {
+      "ordinal": 19,
+      "names": [],
+      "target": "i7rtutil.#19"
+    },
+    {
+      "ordinal": 20,
+      "names": [],
+      "target": "i7rtutil.#20"
+    },
+    {
+      "ordinal": 21,
+      "names": [],
+      "target": "i7rtutil.#21"
+    },
+    {
+      "ordinal": 24,
+      "names": [],
+      "target": "i7rtutil.#24"
+    },
+    {
+      "ordinal": 25,
+      "names": [],
+      "target": "i7rtutil.#25"
+    },
+    {
+      "ordinal": 26,
+      "names": [],
+      "target": "i7rtutil.#26"
+    },
+    {
+      "ordinal": 27,
+      "names": [],
+      "target": "i7rtutil.#27"
+    },
+    {
+      "ordinal": 28,
+      "names": [],
+      "target": "i7rtutil.#28"
+    },
+    {
+      "ordinal": 29,
+      "names": [],
+      "target": "i7rtutil.#29"
+    },
+    {
+      "ordinal": 30,
+      "names": [],
+      "target": "i7rtutil.#30"
+    },
+    {
+      "ordinal": 31,
+      "names": [],
+      "target": "i7rtutil.#31"
+    },
+    {
+      "ordinal": 32,
+      "names": [],
+      "target": "i7rtutil.#32"
+    },
+    {
+      "ordinal": 33,
+      "names": [],
+      "target": "i7rtutil.#33"
+    },
+    {
+      "ordinal": 34,
+      "names": [],
+      "target": "i7rtutil.#34"
+    },
+    {
+      "ordinal": 35,
+      "names": [],
+      "target": "i7rtutil.#35"
+    },
+    {
+      "ordinal": 37,
+      "names": [],
+      "target": "i7rtutil.#37"
+    },
+    {
+      "ordinal": 38,
+      "names": [],
+      "target": "i7rtutil.#38"
+    },
+    {
+      "ordinal": 39,
+      "names": [],
+      "target": "i7rtutil.#39"
+    },
+    {
+      "ordinal": 40,
+      "names": [],
+      "target": "i7rtutil.#40"
+    },
+    {
+      "ordinal": 41,
+      "names": [],
+      "target": "i7rtutil.#41"
+    },
+    {
+      "ordinal": 42,
+      "names": [],
+      "target": "_CompatIE7ProtectedModeEnabled@0"
+    },
+    {
+      "ordinal": 43,
+      "names": [],
+      "target": "i7rtutil.#43"
+    },
+    {
+      "ordinal": 44,
+      "names": [],
+      "target": "i7rtutil.#44"
+    },
+    {
+      "ordinal": 45,
+      "names": [],
+      "target": "i7rtutil.#45"
+    },
+    {
+      "ordinal": 46,
+      "names": [],
+      "target": "i7rtutil.#46"
+    },
+    {
+      "ordinal": 47,
+      "names": [],
+      "target": "i7rtutil.#47"
+    },
+    {
+      "ordinal": 48,
+      "names": [],
+      "target": "i7rtutil.#48"
+    },
+    {
+      "ordinal": 49,
+      "names": [],
+      "target": "i7rtutil.#49"
+    },
+    {
+      "ordinal": 50,
+      "names": [],
+      "target": "i7rtutil.#50"
+    },
+    {
+      "ordinal": 51,
+      "names": [],
+      "target": "i7rtutil.#51"
+    },
+    {
+      "ordinal": 52,
+      "names": [],
+      "target": "i7rtutil.#52"
+    },
+    {
+      "ordinal": 53,
+      "names": [],
+      "target": "i7rtutil.#53"
+    },
+    {
+      "ordinal": 54,
+      "names": [],
+      "target": "i7rtutil.#54"
+    },
+    {
+      "ordinal": 55,
+      "names": [],
+      "target": "i7rtutil.#55"
+    },
+    {
+      "ordinal": 56,
+      "names": [],
+      "target": "i7rtutil.#56"
+    },
+    {
+      "ordinal": 60,
+      "names": [],
+      "target": "i7rtutil.#60"
+    },
+    {
+      "ordinal": 61,
+      "names": [],
+      "target": "i7rtutil.#61"
+    },
+    {
+      "ordinal": 62,
+      "names": [],
+      "target": "i7rtutil.#62"
+    },
+    {
+      "ordinal": 63,
+      "names": [],
+      "target": "i7rtutil.#63"
+    },
+    {
+      "ordinal": 64,
+      "names": [],
+      "target": "i7rtutil.#64"
+    },
+    {
+      "ordinal": 65,
+      "names": [],
+      "target": "i7rtutil.#65"
+    },
+    {
+      "ordinal": 66,
+      "names": [],
+      "target": "i7rtutil.#66"
+    },
+    {
+      "ordinal": 67,
+      "names": [],
+      "target": "i7rtutil.#67"
+    },
+    {
+      "ordinal": 68,
+      "names": [],
+      "target": "i7rtutil.#68"
+    },
+    {
+      "ordinal": 69,
+      "names": [],
+      "target": "i7rtutil.#69"
+    },
+    {
+      "ordinal": 70,
+      "names": [],
+      "target": "i7rtutil.#70"
+    },
+    {
+      "ordinal": 71,
+      "names": [],
+      "target": "i7rtutil.#71"
+    },
+    {
+      "ordinal": 72,
+      "names": [],
+      "target": "i7rtutil.#72"
+    },
+    {
+      "ordinal": 73,
+      "names": [],
+      "target": "i7rtutil.#73"
+    },
+    {
+      "ordinal": 74,
+      "names": [],
+      "target": "i7rtutil.#74"
+    },
+    {
+      "ordinal": 75,
+      "names": [],
+      "target": "i7rtutil.#75"
+    },
+    {
+      "ordinal": 76,
+      "names": [],
+      "target": "i7rtutil.#76"
+    },
+    {
+      "ordinal": 77,
+      "names": [],
+      "target": "i7rtutil.#77"
+    },
+    {
+      "ordinal": 78,
+      "names": [],
+      "target": "i7rtutil.#78"
+    },
+    {
+      "ordinal": 79,
+      "names": [],
+      "target": "i7rtutil.#79"
+    },
+    {
+      "ordinal": 80,
+      "names": [],
+      "target": "i7rtutil.#80"
+    },
+    {
+      "ordinal": 81,
+      "names": [],
+      "target": "i7rtutil.#81"
+    },
+    {
+      "ordinal": 82,
+      "names": [],
+      "target": "i7rtutil.#82"
+    },
+    {
+      "ordinal": 83,
+      "names": [],
+      "target": "i7rtutil.#83"
+    },
+    {
+      "ordinal": 84,
+      "names": [],
+      "target": "i7rtutil.#84"
+    },
+    {
+      "ordinal": 85,
+      "names": [],
+      "target": "i7rtutil.#85"
+    },
+    {
+      "ordinal": 86,
+      "names": [],
+      "target": "i7rtutil.#86"
+    },
+    {
+      "ordinal": 87,
+      "names": [],
+      "target": "i7rtutil.#87"
+    },
+    {
+      "ordinal": 88,
+      "names": [],
+      "target": "i7rtutil.#88"
+    },
+    {
+      "ordinal": 89,
+      "names": [],
+      "target": "i7rtutil.#89"
+    },
+    {
+      "ordinal": 90,
+      "names": [],
+      "target": "i7rtutil.#90"
+    },
+    {
+      "ordinal": 91,
+      "names": [],
+      "target": "i7rtutil.#91"
+    },
+    {
+      "ordinal": 92,
+      "names": [],
+      "target": "i7rtutil.#92"
+    },
+    {
+      "ordinal": 93,
+      "names": [],
+      "target": "i7rtutil.#93"
+    },
+    {
+      "ordinal": 94,
+      "names": [],
+      "target": "i7rtutil.#94"
+    },
+    {
+      "ordinal": 95,
+      "names": [],
+      "target": "i7rtutil.#95"
+    },
+    {
+      "ordinal": 100,
+      "names": [],
+      "target": "i7rtutil.#100"
+    },
+    {
+      "ordinal": 110,
+      "names": [],
+      "target": "i7rtutil.#110"
+    },
+    {
+      "ordinal": 111,
+      "names": [],
+      "target": "i7rtutil.#111"
+    },
+    {
+      "ordinal": 112,
+      "names": [],
+      "target": "i7rtutil.#112"
+    },
+    {
+      "ordinal": 120,
+      "names": [],
+      "target": "i7rtutil.#120"
+    }
+  ]
+}

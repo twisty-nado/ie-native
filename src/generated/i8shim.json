@@ -1,0 +1,4923 @@
+{
+  "library": "i8shim",
+  "exports": [
+    {
+      "ordinal": 1,
+      "names": [],
+      "target": "i8lwapi.#1"
+    },
+    {
+      "ordinal": 2,
+      "names": [],
+      "target": "i8lwapi.#2"
+    },
+    {
+      "ordinal": 3,
+      "names": [],
+      "target": "i8lwapi.#3"
+    },
+    {
+      "ordinal": 4,
+      "names": [],
+      "target": "i8lwapi.#4"
+    },
+    {
+      "ordinal": 5,
+      "names": [],
+      "target": "i8lwapi.#5"
+    },
+    {
+      "ordinal": 6,
+      "names": [],
+      "target": "i8lwapi.#6"
+    },
+    {
+      "ordinal": 7,
+      "names": [
+        "SHAllocShared"
+      ],
+      "target": "i8lwapi.SHAllocShared"
+    },
+    {
+      "ordinal": 8,
+      "names": [
+        "SHLockShared"
+      ],
+      "target": "i8lwapi.SHLockShared"
+    },
+    {
+      "ordinal": 9,
+      "names": [
+        "SHUnlockShared"
+      ],
+      "target": "i8lwapi.SHUnlockShared"
+    },
+    {
+      "ordinal": 10,
+      "names": [
+        "SHFreeShared"
+      ],
+      "target": "i8lwapi.SHFreeShared"
+    },
+    {
+      "ordinal": 11,
+      "names": [],
+      "target": "i8lwapi.#11"
+    },
+    {
+      "ordinal": 12,
+      "names": [],
+      "target": "i8lwapi.#12"
+    },
+    {
+      "ordinal": 13,
+      "names": [],
+      "target": "i8lwapi.#13"
+    },
+    {
+      "ordinal": 14,
+      "names": [
+        "GetAcceptLanguagesA"
+      ],
+      "target": "i8lwapi.GetAcceptLanguagesA"
+    },
+    {
+      "ordinal": 15,
+      "names": [
+        "GetAcceptLanguagesW"
+      ],
+      "target": "i8lwapi.GetAcceptLanguagesW"
+    },
+    {
+      "ordinal": 16,
+      "names": [
+        "SHCreateThread"
+      ],
+      "target": "i8lwapi.SHCreateThread"
+    },
+    {
+      "ordinal": 17,
+      "names": [],
+      "target": "i8lwapi.#17"
+    },
+    {
+      "ordinal": 18,
+      "names": [],
+      "target": "i8lwapi.#18"
+    },
+    {
+      "ordinal": 19,
+      "names": [],
+      "target": "i8lwapi.#19"
+    },
+    {
+      "ordinal": 20,
+      "names": [],
+      "target": "i8lwapi.#20"
+    },
+    {
+      "ordinal": 21,
+      "names": [],
+      "target": "i8lwapi.#21"
+    },
+    {
+      "ordinal": 22,
+      "names": [],
+      "target": "i8lwapi.#22"
+    },
+    {
+      "ordinal": 23,
+      "names": [],
+      "target": "i8lwapi.#23"
+    },
+    {
+      "ordinal": 24,
+      "names": [],
+      "target": "i8lwapi.#24"
+    },
+    {
+      "ordinal": 25,
+      "names": [],
+      "target": "i8lwapi.#25"
+    },
+    {
+      "ordinal": 26,
+      "names": [],
+      "target": "i8lwapi.#26"
+    },
+    {
+      "ordinal": 27,
+      "names": [],
+      "target": "i8lwapi.#27"
+    },
+    {
+      "ordinal": 28,
+      "names": [],
+      "target": "i8lwapi.#28"
+    },
+    {
+      "ordinal": 29,
+      "names": [
+        "IsCharSpaceW"
+      ],
+      "target": "i8lwapi.IsCharSpaceW"
+    },
+    {
+      "ordinal": 30,
+      "names": [],
+      "target": "i8lwapi.#30"
+    },
+    {
+      "ordinal": 31,
+      "names": [],
+      "target": "i8lwapi.#31"
+    },
+    {
+      "ordinal": 32,
+      "names": [],
+      "target": "i8lwapi.#32"
+    },
+    {
+      "ordinal": 33,
+      "names": [],
+      "target": "i8lwapi.#33"
+    },
+    {
+      "ordinal": 34,
+      "names": [],
+      "target": "i8lwapi.#34"
+    },
+    {
+      "ordinal": 35,
+      "names": [],
+      "target": "i8lwapi.#35"
+    },
+    {
+      "ordinal": 36,
+      "names": [],
+      "target": "i8lwapi.#36"
+    },
+    {
+      "ordinal": 37,
+      "names": [],
+      "target": "i8lwapi.#37"
+    },
+    {
+      "ordinal": 38,
+      "names": [],
+      "target": "i8lwapi.#38"
+    },
+    {
+      "ordinal": 39,
+      "names": [],
+      "target": "i8lwapi.#39"
+    },
+    {
+      "ordinal": 40,
+      "names": [],
+      "target": "i8lwapi.#40"
+    },
+    {
+      "ordinal": 41,
+      "names": [],
+      "target": "i8lwapi.#41"
+    },
+    {
+      "ordinal": 42,
+      "names": [],
+      "target": "i8lwapi.#42"
+    },
+    {
+      "ordinal": 43,
+      "names": [],
+      "target": "i8lwapi.#43"
+    },
+    {
+      "ordinal": 44,
+      "names": [],
+      "target": "i8lwapi.#44"
+    },
+    {
+      "ordinal": 45,
+      "names": [],
+      "target": "i8lwapi.#45"
+    },
+    {
+      "ordinal": 46,
+      "names": [],
+      "target": "i8lwapi.#46"
+    },
+    {
+      "ordinal": 47,
+      "names": [],
+      "target": "i8lwapi.#47"
+    },
+    {
+      "ordinal": 48,
+      "names": [],
+      "target": "i8lwapi.#48"
+    },
+    {
+      "ordinal": 49,
+      "names": [],
+      "target": "i8lwapi.#49"
+    },
+    {
+      "ordinal": 50,
+      "names": [],
+      "target": "i8lwapi.#50"
+    },
+    {
+      "ordinal": 51,
+      "names": [],
+      "target": "i8lwapi.#51"
+    },
+    {
+      "ordinal": 52,
+      "names": [],
+      "target": "i8lwapi.#52"
+    },
+    {
+      "ordinal": 53,
+      "names": [],
+      "target": "i8lwapi.#53"
+    },
+    {
+      "ordinal": 54,
+      "names": [],
+      "target": "i8lwapi.#54"
+    },
+    {
+      "ordinal": 55,
+      "names": [],
+      "target": "i8lwapi.#55"
+    },
+    {
+      "ordinal": 56,
+      "names": [],
+      "target": "i8lwapi.#56"
+    },
+    {
+      "ordinal": 57,
+      "names": [],
+      "target": "i8lwapi.#57"
+    },
+    {
+      "ordinal": 58,
+      "names": [],
+      "target": "i8lwapi.#58"
+    },
+    {
+      "ordinal": 59,
+      "names": [],
+      "target": "i8lwapi.#59"
+    },
+    {
+      "ordinal": 60,
+      "names": [],
+      "target": "i8lwapi.#60"
+    },
+    {
+      "ordinal": 61,
+      "names": [],
+      "target": "i8lwapi.#61"
+    },
+    {
+      "ordinal": 62,
+      "names": [],
+      "target": "i8lwapi.#62"
+    },
+    {
+      "ordinal": 63,
+      "names": [],
+      "target": "i8lwapi.#63"
+    },
+    {
+      "ordinal": 64,
+      "names": [],
+      "target": "i8lwapi.#64"
+    },
+    {
+      "ordinal": 65,
+      "names": [],
+      "target": "i8lwapi.#65"
+    },
+    {
+      "ordinal": 66,
+      "names": [],
+      "target": "i8lwapi.#66"
+    },
+    {
+      "ordinal": 67,
+      "names": [],
+      "target": "i8lwapi.#67"
+    },
+    {
+      "ordinal": 68,
+      "names": [],
+      "target": "i8lwapi.#68"
+    },
+    {
+      "ordinal": 69,
+      "names": [],
+      "target": "i8lwapi.#69"
+    },
+    {
+      "ordinal": 70,
+      "names": [],
+      "target": "i8lwapi.#70"
+    },
+    {
+      "ordinal": 71,
+      "names": [],
+      "target": "i8lwapi.#71"
+    },
+    {
+      "ordinal": 72,
+      "names": [],
+      "target": "i8lwapi.#72"
+    },
+    {
+      "ordinal": 73,
+      "names": [],
+      "target": "i8lwapi.#73"
+    },
+    {
+      "ordinal": 74,
+      "names": [],
+      "target": "i8lwapi.#74"
+    },
+    {
+      "ordinal": 75,
+      "names": [],
+      "target": "i8lwapi.#75"
+    },
+    {
+      "ordinal": 76,
+      "names": [],
+      "target": "i8lwapi.#76"
+    },
+    {
+      "ordinal": 77,
+      "names": [],
+      "target": "i8lwapi.#77"
+    },
+    {
+      "ordinal": 78,
+      "names": [],
+      "target": "i8lwapi.#78"
+    },
+    {
+      "ordinal": 79,
+      "names": [],
+      "target": "i8lwapi.#79"
+    },
+    {
+      "ordinal": 80,
+      "names": [],
+      "target": "i8lwapi.#80"
+    },
+    {
+      "ordinal": 81,
+      "names": [],
+      "target": "i8lwapi.#81"
+    },
+    {
+      "ordinal": 82,
+      "names": [],
+      "target": "i8lwapi.#82"
+    },
+    {
+      "ordinal": 83,
+      "names": [],
+      "target": "i8lwapi.#83"
+    },
+    {
+      "ordinal": 84,
+      "names": [],
+      "target": "i8lwapi.#84"
+    },
+    {
+      "ordinal": 85,
+      "names": [],
+      "target": "i8lwapi.#85"
+    },
+    {
+      "ordinal": 86,
+      "names": [],
+      "target": "i8lwapi.#86"
+    },
+    {
+      "ordinal": 87,
+      "names": [],
+      "target": "i8lwapi.#87"
+    },
+    {
+      "ordinal": 88,
+      "names": [],
+      "target": "i8lwapi.#88"
+    },
+    {
+      "ordinal": 89,
+      "names": [],
+      "target": "i8lwapi.#89"
+    },
+    {
+      "ordinal": 90,
+      "names": [],
+      "target": "i8lwapi.#90"
+    },
+    {
+      "ordinal": 91,
+      "names": [],
+      "target": "i8lwapi.#91"
+    },
+    {
+      "ordinal": 92,
+      "names": [],
+      "target": "i8lwapi.#92"
+    },
+    {
+      "ordinal": 93,
+      "names": [],
+      "target": "i8lwapi.#93"
+    },
+    {
+      "ordinal": 94,
+      "names": [],
+      "target": "i8lwapi.#94"
+    },
+    {
+      "ordinal": 95,
+      "names": [],
+      "target": "i8lwapi.#95"
+    },
+    {
+      "ordinal": 96,
+      "names": [],
+      "target": "i8lwapi.#96"
+    },
+    {
+      "ordinal": 97,
+      "names": [],
+      "target": "i8lwapi.#97"
+    },
+    {
+      "ordinal": 98,
+      "names": [],
+      "target": "i8lwapi.#98"
+    },
+    {
+      "ordinal": 99,
+      "names": [],
+      "target": "i8lwapi.#99"
+    },
+    {
+      "ordinal": 100,
+      "names": [],
+      "target": "i8lwapi.#100"
+    },
+    {
+      "ordinal": 101,
+      "names": [],
+      "target": "i8lwapi.#101"
+    },
+    {
+      "ordinal": 102,
+      "names": [],
+      "target": "i8lwapi.#102"
+    },
+    {
+      "ordinal": 103,
+      "names": [],
+      "target": "i8lwapi.#103"
+    },
+    {
+      "ordinal": 104,
+      "names": [],
+      "target": "i8lwapi.#104"
+    },
+    {
+      "ordinal": 105,
+      "names": [],
+      "target": "i8lwapi.#105"
+    },
+    {
+      "ordinal": 106,
+      "names": [],
+      "target": "i8lwapi.#106"
+    },
+    {
+      "ordinal": 107,
+      "names": [],
+      "target": "i8lwapi.#107"
+    },
+    {
+      "ordinal": 108,
+      "names": [],
+      "target": "i8lwapi.#108"
+    },
+    {
+      "ordinal": 109,
+      "names": [],
+      "target": "i8lwapi.#109"
+    },
+    {
+      "ordinal": 110,
+      "names": [],
+      "target": "i8lwapi.#110"
+    },
+    {
+      "ordinal": 111,
+      "names": [],
+      "target": "i8lwapi.#111"
+    },
+    {
+      "ordinal": 112,
+      "names": [],
+      "target": "i8lwapi.#112"
+    },
+    {
+      "ordinal": 113,
+      "names": [],
+      "target": "i8lwapi.#113"
+    },
+    {
+      "ordinal": 114,
+      "names": [],
+      "target": "i8lwapi.#114"
+    },
+    {
+      "ordinal": 115,
+      "names": [],
+      "target": "i8lwapi.#115"
+    },
+    {
+      "ordinal": 116,
+      "names": [],
+      "target": "i8lwapi.#116"
+    },
+    {
+      "ordinal": 117,
+      "names": [],
+      "target": "i8lwapi.#117"
+    },
+    {
+      "ordinal": 118,
+      "names": [],
+      "target": "i8lwapi.#118"
+    },
+    {
+      "ordinal": 119,
+      "names": [],
+      "target": "i8lwapi.#119"
+    },
+    {
+      "ordinal": 120,
+      "names": [],
+      "target": "i8lwapi.#120"
+    },
+    {
+      "ordinal": 121,
+      "names": [],
+      "target": "i8lwapi.#121"
+    },
+    {
+      "ordinal": 122,
+      "names": [],
+      "target": "i8lwapi.#122"
+    },
+    {
+      "ordinal": 123,
+      "names": [],
+      "target": "i8lwapi.#123"
+    },
+    {
+      "ordinal": 124,
+      "names": [],
+      "target": "i8lwapi.#124"
+    },
+    {
+      "ordinal": 125,
+      "names": [],
+      "target": "i8lwapi.#125"
+    },
+    {
+      "ordinal": 126,
+      "names": [],
+      "target": "i8lwapi.#126"
+    },
+    {
+      "ordinal": 127,
+      "names": [],
+      "target": "i8lwapi.#127"
+    },
+    {
+      "ordinal": 128,
+      "names": [],
+      "target": "i8lwapi.#128"
+    },
+    {
+      "ordinal": 129,
+      "names": [],
+      "target": "i8lwapi.#129"
+    },
+    {
+      "ordinal": 130,
+      "names": [],
+      "target": "i8lwapi.#130"
+    },
+    {
+      "ordinal": 131,
+      "names": [],
+      "target": "i8lwapi.#131"
+    },
+    {
+      "ordinal": 132,
+      "names": [],
+      "target": "i8lwapi.#132"
+    },
+    {
+      "ordinal": 133,
+      "names": [],
+      "target": "i8lwapi.#133"
+    },
+    {
+      "ordinal": 134,
+      "names": [],
+      "target": "i8lwapi.#134"
+    },
+    {
+      "ordinal": 135,
+      "names": [],
+      "target": "i8lwapi.#135"
+    },
+    {
+      "ordinal": 136,
+      "names": [],
+      "target": "i8lwapi.#136"
+    },
+    {
+      "ordinal": 137,
+      "names": [],
+      "target": "i8lwapi.#137"
+    },
+    {
+      "ordinal": 138,
+      "names": [],
+      "target": "i8lwapi.#138"
+    },
+    {
+      "ordinal": 139,
+      "names": [],
+      "target": "i8lwapi.#139"
+    },
+    {
+      "ordinal": 140,
+      "names": [],
+      "target": "i8lwapi.#140"
+    },
+    {
+      "ordinal": 141,
+      "names": [],
+      "target": "i8lwapi.#141"
+    },
+    {
+      "ordinal": 142,
+      "names": [],
+      "target": "i8lwapi.#142"
+    },
+    {
+      "ordinal": 143,
+      "names": [],
+      "target": "i8lwapi.#143"
+    },
+    {
+      "ordinal": 144,
+      "names": [],
+      "target": "i8lwapi.#144"
+    },
+    {
+      "ordinal": 145,
+      "names": [],
+      "target": "i8lwapi.#145"
+    },
+    {
+      "ordinal": 146,
+      "names": [],
+      "target": "i8lwapi.#146"
+    },
+    {
+      "ordinal": 147,
+      "names": [],
+      "target": "i8lwapi.#147"
+    },
+    {
+      "ordinal": 148,
+      "names": [],
+      "target": "i8lwapi.#148"
+    },
+    {
+      "ordinal": 149,
+      "names": [],
+      "target": "i8lwapi.#149"
+    },
+    {
+      "ordinal": 150,
+      "names": [],
+      "target": "i8lwapi.#150"
+    },
+    {
+      "ordinal": 151,
+      "names": [],
+      "target": "i8lwapi.#151"
+    },
+    {
+      "ordinal": 152,
+      "names": [],
+      "target": "i8lwapi.#152"
+    },
+    {
+      "ordinal": 153,
+      "names": [],
+      "target": "i8lwapi.#153"
+    },
+    {
+      "ordinal": 154,
+      "names": [],
+      "target": "i8lwapi.#154"
+    },
+    {
+      "ordinal": 155,
+      "names": [
+        "StrCmpCA"
+      ],
+      "target": "i8lwapi.StrCmpCA"
+    },
+    {
+      "ordinal": 156,
+      "names": [
+        "StrCmpCW"
+      ],
+      "target": "i8lwapi.StrCmpCW"
+    },
+    {
+      "ordinal": 157,
+      "names": [
+        "StrCmpICA"
+      ],
+      "target": "i8lwapi.StrCmpICA"
+    },
+    {
+      "ordinal": 158,
+      "names": [
+        "StrCmpICW"
+      ],
+      "target": "i8lwapi.StrCmpICW"
+    },
+    {
+      "ordinal": 159,
+      "names": [],
+      "target": "i8lwapi.#159"
+    },
+    {
+      "ordinal": 160,
+      "names": [],
+      "target": "i8lwapi.#160"
+    },
+    {
+      "ordinal": 161,
+      "names": [],
+      "target": "i8lwapi.#161"
+    },
+    {
+      "ordinal": 162,
+      "names": [],
+      "target": "i8lwapi.#162"
+    },
+    {
+      "ordinal": 163,
+      "names": [],
+      "target": "i8lwapi.#163"
+    },
+    {
+      "ordinal": 164,
+      "names": [],
+      "target": "i8lwapi.#164"
+    },
+    {
+      "ordinal": 165,
+      "names": [],
+      "target": "i8lwapi.#165"
+    },
+    {
+      "ordinal": 166,
+      "names": [],
+      "target": "i8lwapi.#166"
+    },
+    {
+      "ordinal": 167,
+      "names": [],
+      "target": "i8lwapi.#167"
+    },
+    {
+      "ordinal": 168,
+      "names": [],
+      "target": "i8lwapi.#168"
+    },
+    {
+      "ordinal": 169,
+      "names": [],
+      "target": "i8lwapi.#169"
+    },
+    {
+      "ordinal": 170,
+      "names": [],
+      "target": "i8lwapi.#170"
+    },
+    {
+      "ordinal": 171,
+      "names": [],
+      "target": "i8lwapi.#171"
+    },
+    {
+      "ordinal": 172,
+      "names": [],
+      "target": "i8lwapi.#172"
+    },
+    {
+      "ordinal": 173,
+      "names": [],
+      "target": "i8lwapi.#173"
+    },
+    {
+      "ordinal": 174,
+      "names": [],
+      "target": "i8lwapi.#174"
+    },
+    {
+      "ordinal": 175,
+      "names": [],
+      "target": "i8lwapi.#175"
+    },
+    {
+      "ordinal": 176,
+      "names": [],
+      "target": "i8lwapi.#176"
+    },
+    {
+      "ordinal": 177,
+      "names": [],
+      "target": "i8lwapi.#177"
+    },
+    {
+      "ordinal": 178,
+      "names": [],
+      "target": "i8lwapi.#178"
+    },
+    {
+      "ordinal": 179,
+      "names": [],
+      "target": "i8lwapi.#179"
+    },
+    {
+      "ordinal": 180,
+      "names": [],
+      "target": "i8lwapi.#180"
+    },
+    {
+      "ordinal": 181,
+      "names": [],
+      "target": "i8lwapi.#181"
+    },
+    {
+      "ordinal": 182,
+      "names": [],
+      "target": "i8lwapi.#182"
+    },
+    {
+      "ordinal": 183,
+      "names": [],
+      "target": "i8lwapi.#183"
+    },
+    {
+      "ordinal": 184,
+      "names": [],
+      "target": "i8lwapi.#184"
+    },
+    {
+      "ordinal": 185,
+      "names": [],
+      "target": "i8lwapi.#185"
+    },
+    {
+      "ordinal": 186,
+      "names": [],
+      "target": "i8lwapi.#186"
+    },
+    {
+      "ordinal": 187,
+      "names": [],
+      "target": "i8lwapi.#187"
+    },
+    {
+      "ordinal": 188,
+      "names": [],
+      "target": "i8lwapi.#188"
+    },
+    {
+      "ordinal": 189,
+      "names": [],
+      "target": "i8lwapi.#189"
+    },
+    {
+      "ordinal": 190,
+      "names": [],
+      "target": "i8lwapi.#190"
+    },
+    {
+      "ordinal": 191,
+      "names": [],
+      "target": "i8lwapi.#191"
+    },
+    {
+      "ordinal": 192,
+      "names": [],
+      "target": "i8lwapi.#192"
+    },
+    {
+      "ordinal": 193,
+      "names": [],
+      "target": "i8lwapi.#193"
+    },
+    {
+      "ordinal": 194,
+      "names": [],
+      "target": "i8lwapi.#194"
+    },
+    {
+      "ordinal": 195,
+      "names": [],
+      "target": "i8lwapi.#195"
+    },
+    {
+      "ordinal": 196,
+      "names": [],
+      "target": "i8lwapi.#196"
+    },
+    {
+      "ordinal": 197,
+      "names": [],
+      "target": "i8lwapi.#197"
+    },
+    {
+      "ordinal": 198,
+      "names": [],
+      "target": "i8lwapi.#198"
+    },
+    {
+      "ordinal": 199,
+      "names": [],
+      "target": "i8lwapi.#199"
+    },
+    {
+      "ordinal": 200,
+      "names": [],
+      "target": "i8lwapi.#200"
+    },
+    {
+      "ordinal": 201,
+      "names": [],
+      "target": "i8lwapi.#201"
+    },
+    {
+      "ordinal": 202,
+      "names": [],
+      "target": "i8lwapi.#202"
+    },
+    {
+      "ordinal": 203,
+      "names": [],
+      "target": "i8lwapi.#203"
+    },
+    {
+      "ordinal": 204,
+      "names": [],
+      "target": "i8lwapi.#204"
+    },
+    {
+      "ordinal": 205,
+      "names": [],
+      "target": "i8lwapi.#205"
+    },
+    {
+      "ordinal": 206,
+      "names": [],
+      "target": "i8lwapi.#206"
+    },
+    {
+      "ordinal": 207,
+      "names": [],
+      "target": "i8lwapi.#207"
+    },
+    {
+      "ordinal": 208,
+      "names": [],
+      "target": "i8lwapi.#208"
+    },
+    {
+      "ordinal": 209,
+      "names": [],
+      "target": "i8lwapi.#209"
+    },
+    {
+      "ordinal": 210,
+      "names": [],
+      "target": "i8lwapi.#210"
+    },
+    {
+      "ordinal": 211,
+      "names": [],
+      "target": "i8lwapi.#211"
+    },
+    {
+      "ordinal": 212,
+      "names": [],
+      "target": "i8lwapi.#212"
+    },
+    {
+      "ordinal": 213,
+      "names": [],
+      "target": "i8lwapi.#213"
+    },
+    {
+      "ordinal": 214,
+      "names": [],
+      "target": "i8lwapi.#214"
+    },
+    {
+      "ordinal": 215,
+      "names": [],
+      "target": "i8lwapi.#215"
+    },
+    {
+      "ordinal": 216,
+      "names": [],
+      "target": "i8lwapi.#216"
+    },
+    {
+      "ordinal": 217,
+      "names": [],
+      "target": "i8lwapi.#217"
+    },
+    {
+      "ordinal": 218,
+      "names": [],
+      "target": "i8lwapi.#218"
+    },
+    {
+      "ordinal": 219,
+      "names": [],
+      "target": "i8lwapi.#219"
+    },
+    {
+      "ordinal": 220,
+      "names": [],
+      "target": "i8lwapi.#220"
+    },
+    {
+      "ordinal": 221,
+      "names": [],
+      "target": "i8lwapi.#221"
+    },
+    {
+      "ordinal": 222,
+      "names": [],
+      "target": "i8lwapi.#222"
+    },
+    {
+      "ordinal": 223,
+      "names": [],
+      "target": "i8lwapi.#223"
+    },
+    {
+      "ordinal": 224,
+      "names": [],
+      "target": "i8lwapi.#224"
+    },
+    {
+      "ordinal": 225,
+      "names": [],
+      "target": "i8lwapi.#225"
+    },
+    {
+      "ordinal": 226,
+      "names": [],
+      "target": "i8lwapi.#226"
+    },
+    {
+      "ordinal": 227,
+      "names": [],
+      "target": "i8lwapi.#227"
+    },
+    {
+      "ordinal": 228,
+      "names": [],
+      "target": "i8lwapi.#228"
+    },
+    {
+      "ordinal": 229,
+      "names": [],
+      "target": "i8lwapi.#229"
+    },
+    {
+      "ordinal": 230,
+      "names": [],
+      "target": "i8lwapi.#230"
+    },
+    {
+      "ordinal": 231,
+      "names": [],
+      "target": "i8lwapi.#231"
+    },
+    {
+      "ordinal": 232,
+      "names": [],
+      "target": "i8lwapi.#232"
+    },
+    {
+      "ordinal": 233,
+      "names": [],
+      "target": "i8lwapi.#233"
+    },
+    {
+      "ordinal": 234,
+      "names": [],
+      "target": "i8lwapi.#234"
+    },
+    {
+      "ordinal": 235,
+      "names": [],
+      "target": "i8lwapi.#235"
+    },
+    {
+      "ordinal": 236,
+      "names": [],
+      "target": "i8lwapi.#236"
+    },
+    {
+      "ordinal": 237,
+      "names": [],
+      "target": "i8lwapi.#237"
+    },
+    {
+      "ordinal": 238,
+      "names": [],
+      "target": "i8lwapi.#238"
+    },
+    {
+      "ordinal": 239,
+      "names": [],
+      "target": "i8lwapi.#239"
+    },
+    {
+      "ordinal": 240,
+      "names": [],
+      "target": "i8lwapi.#240"
+    },
+    {
+      "ordinal": 241,
+      "names": [],
+      "target": "i8lwapi.#241"
+    },
+    {
+      "ordinal": 242,
+      "names": [],
+      "target": "i8lwapi.#242"
+    },
+    {
+      "ordinal": 243,
+      "names": [],
+      "target": "i8lwapi.#243"
+    },
+    {
+      "ordinal": 244,
+      "names": [],
+      "target": "i8lwapi.#244"
+    },
+    {
+      "ordinal": 245,
+      "names": [],
+      "target": "i8lwapi.#245"
+    },
+    {
+      "ordinal": 246,
+      "names": [],
+      "target": "i8lwapi.#246"
+    },
+    {
+      "ordinal": 247,
+      "names": [],
+      "target": "i8lwapi.#247"
+    },
+    {
+      "ordinal": 248,
+      "names": [],
+      "target": "i8lwapi.#248"
+    },
+    {
+      "ordinal": 249,
+      "names": [],
+      "target": "i8lwapi.#249"
+    },
+    {
+      "ordinal": 250,
+      "names": [],
+      "target": "i8lwapi.#250"
+    },
+    {
+      "ordinal": 251,
+      "names": [],
+      "target": "i8lwapi.#251"
+    },
+    {
+      "ordinal": 252,
+      "names": [],
+      "target": "i8lwapi.#252"
+    },
+    {
+      "ordinal": 253,
+      "names": [],
+      "target": "i8lwapi.#253"
+    },
+    {
+      "ordinal": 254,
+      "names": [],
+      "target": "i8lwapi.#254"
+    },
+    {
+      "ordinal": 255,
+      "names": [],
+      "target": "i8lwapi.#255"
+    },
+    {
+      "ordinal": 256,
+      "names": [],
+      "target": "i8lwapi.#256"
+    },
+    {
+      "ordinal": 257,
+      "names": [],
+      "target": "i8lwapi.#257"
+    },
+    {
+      "ordinal": 258,
+      "names": [],
+      "target": "i8lwapi.#258"
+    },
+    {
+      "ordinal": 259,
+      "names": [],
+      "target": "i8lwapi.#259"
+    },
+    {
+      "ordinal": 260,
+      "names": [],
+      "target": "i8lwapi.#260"
+    },
+    {
+      "ordinal": 261,
+      "names": [],
+      "target": "i8lwapi.#261"
+    },
+    {
+      "ordinal": 262,
+      "names": [],
+      "target": "i8lwapi.#262"
+    },
+    {
+      "ordinal": 263,
+      "names": [],
+      "target": "i8lwapi.#263"
+    },
+    {
+      "ordinal": 264,
+      "names": [],
+      "target": "i8lwapi.#264"
+    },
+    {
+      "ordinal": 265,
+      "names": [],
+      "target": "i8lwapi.#265"
+    },
+    {
+      "ordinal": 266,
+      "names": [],
+      "target": "i8lwapi.#266"
+    },
+    {
+      "ordinal": 267,
+      "names": [],
+      "target": "i8lwapi.#267"
+    },
+    {
+      "ordinal": 268,
+      "names": [],
+      "target": "i8lwapi.#268"
+    },
+    {
+      "ordinal": 269,
+      "names": [],
+      "target": "i8lwapi.#269"
+    },
+    {
+      "ordinal": 270,
+      "names": [],
+      "target": "i8lwapi.#270"
+    },
+    {
+      "ordinal": 271,
+      "names": [],
+      "target": "i8lwapi.#271"
+    },
+    {
+      "ordinal": 272,
+      "names": [],
+      "target": "i8lwapi.#272"
+    },
+    {
+      "ordinal": 273,
+      "names": [],
+      "target": "i8lwapi.#273"
+    },
+    {
+      "ordinal": 274,
+      "names": [],
+      "target": "i8lwapi.#274"
+    },
+    {
+      "ordinal": 275,
+      "names": [],
+      "target": "i8lwapi.#275"
+    },
+    {
+      "ordinal": 276,
+      "names": [],
+      "target": "i8lwapi.#276"
+    },
+    {
+      "ordinal": 277,
+      "names": [],
+      "target": "i8lwapi.#277"
+    },
+    {
+      "ordinal": 278,
+      "names": [],
+      "target": "i8lwapi.#278"
+    },
+    {
+      "ordinal": 279,
+      "names": [],
+      "target": "i8lwapi.#279"
+    },
+    {
+      "ordinal": 280,
+      "names": [],
+      "target": "i8lwapi.#280"
+    },
+    {
+      "ordinal": 281,
+      "names": [],
+      "target": "i8lwapi.#281"
+    },
+    {
+      "ordinal": 282,
+      "names": [],
+      "target": "i8lwapi.#282"
+    },
+    {
+      "ordinal": 283,
+      "names": [],
+      "target": "i8lwapi.#283"
+    },
+    {
+      "ordinal": 284,
+      "names": [],
+      "target": "i8lwapi.#284"
+    },
+    {
+      "ordinal": 285,
+      "names": [],
+      "target": "i8lwapi.#285"
+    },
+    {
+      "ordinal": 286,
+      "names": [],
+      "target": "i8lwapi.#286"
+    },
+    {
+      "ordinal": 287,
+      "names": [],
+      "target": "i8lwapi.#287"
+    },
+    {
+      "ordinal": 288,
+      "names": [],
+      "target": "i8lwapi.#288"
+    },
+    {
+      "ordinal": 289,
+      "names": [],
+      "target": "i8lwapi.#289"
+    },
+    {
+      "ordinal": 290,
+      "names": [],
+      "target": "i8lwapi.#290"
+    },
+    {
+      "ordinal": 291,
+      "names": [],
+      "target": "i8lwapi.#291"
+    },
+    {
+      "ordinal": 292,
+      "names": [],
+      "target": "i8lwapi.#292"
+    },
+    {
+      "ordinal": 293,
+      "names": [],
+      "target": "i8lwapi.#293"
+    },
+    {
+      "ordinal": 294,
+      "names": [],
+      "target": "i8lwapi.#294"
+    },
+    {
+      "ordinal": 295,
+      "names": [],
+      "target": "i8lwapi.#295"
+    },
+    {
+      "ordinal": 296,
+      "names": [],
+      "target": "i8lwapi.#296"
+    },
+    {
+      "ordinal": 297,
+      "names": [],
+      "target": "i8lwapi.#297"
+    },
+    {
+      "ordinal": 298,
+      "names": [],
+      "target": "i8lwapi.#298"
+    },
+    {
+      "ordinal": 299,
+      "names": [],
+      "target": "i8lwapi.#299"
+    },
+    {
+      "ordinal": 300,
+      "names": [],
+      "target": "i8lwapi.#300"
+    },
+    {
+      "ordinal": 301,
+      "names": [],
+      "target": "i8lwapi.#301"
+    },
+    {
+      "ordinal": 302,
+      "names": [],
+      "target": "i8lwapi.#302"
+    },
+    {
+      "ordinal": 303,
+      "names": [],
+      "target": "i8lwapi.#303"
+    },
+    {
+      "ordinal": 304,
+      "names": [],
+      "target": "i8lwapi.#304"
+    },
+    {
+      "ordinal": 305,
+      "names": [],
+      "target": "i8lwapi.#305"
+    },
+    {
+      "ordinal": 306,
+      "names": [],
+      "target": "i8lwapi.#306"
+    },
+    {
+      "ordinal": 307,
+      "names": [],
+      "target": "i8lwapi.#307"
+    },
+    {
+      "ordinal": 308,
+      "names": [],
+      "target": "i8lwapi.#308"
+    },
+    {
+      "ordinal": 309,
+      "names": [],
+      "target": "i8lwapi.#309"
+    },
+    {
+      "ordinal": 310,
+      "names": [],
+      "target": "i8lwapi.#310"
+    },
+    {
+      "ordinal": 311,
+      "names": [],
+      "target": "i8lwapi.#311"
+    },
+    {
+      "ordinal": 312,
+      "names": [],
+      "target": "i8lwapi.#312"
+    },
+    {
+      "ordinal": 313,
+      "names": [],
+      "target": "i8lwapi.#313"
+    },
+    {
+      "ordinal": 314,
+      "names": [],
+      "target": "i8lwapi.#314"
+    },
+    {
+      "ordinal": 315,
+      "names": [],
+      "target": "i8lwapi.#315"
+    },
+    {
+      "ordinal": 316,
+      "names": [],
+      "target": "i8lwapi.#316"
+    },
+    {
+      "ordinal": 317,
+      "names": [],
+      "target": "i8lwapi.#317"
+    },
+    {
+      "ordinal": 318,
+      "names": [],
+      "target": "i8lwapi.#318"
+    },
+    {
+      "ordinal": 319,
+      "names": [],
+      "target": "i8lwapi.#319"
+    },
+    {
+      "ordinal": 320,
+      "names": [],
+      "target": "i8lwapi.#320"
+    },
+    {
+      "ordinal": 321,
+      "names": [],
+      "target": "i8lwapi.#321"
+    },
+    {
+      "ordinal": 322,
+      "names": [],
+      "target": "i8lwapi.#322"
+    },
+    {
+      "ordinal": 323,
+      "names": [],
+      "target": "i8lwapi.#323"
+    },
+    {
+      "ordinal": 324,
+      "names": [],
+      "target": "i8lwapi.#324"
+    },
+    {
+      "ordinal": 325,
+      "names": [],
+      "target": "i8lwapi.#325"
+    },
+    {
+      "ordinal": 326,
+      "names": [],
+      "target": "i8lwapi.#326"
+    },
+    {
+      "ordinal": 327,
+      "names": [],
+      "target": "i8lwapi.#327"
+    },
+    {
+      "ordinal": 328,
+      "names": [],
+      "target": "i8lwapi.#328"
+    },
+    {
+      "ordinal": 329,
+      "names": [],
+      "target": "i8lwapi.#329"
+    },
+    {
+      "ordinal": 330,
+      "names": [],
+      "target": "i8lwapi.#330"
+    },
+    {
+      "ordinal": 331,
+      "names": [],
+      "target": "i8lwapi.#331"
+    },
+    {
+      "ordinal": 332,
+      "names": [],
+      "target": "i8lwapi.#332"
+    },
+    {
+      "ordinal": 333,
+      "names": [],
+      "target": "i8lwapi.#333"
+    },
+    {
+      "ordinal": 334,
+      "names": [],
+      "target": "i8lwapi.#334"
+    },
+    {
+      "ordinal": 335,
+      "names": [],
+      "target": "i8lwapi.#335"
+    },
+    {
+      "ordinal": 336,
+      "names": [],
+      "target": "i8lwapi.#336"
+    },
+    {
+      "ordinal": 337,
+      "names": [],
+      "target": "i8lwapi.#337"
+    },
+    {
+      "ordinal": 338,
+      "names": [],
+      "target": "i8lwapi.#338"
+    },
+    {
+      "ordinal": 339,
+      "names": [],
+      "target": "i8lwapi.#339"
+    },
+    {
+      "ordinal": 340,
+      "names": [],
+      "target": "i8lwapi.#340"
+    },
+    {
+      "ordinal": 341,
+      "names": [],
+      "target": "i8lwapi.#341"
+    },
+    {
+      "ordinal": 342,
+      "names": [],
+      "target": "i8lwapi.#342"
+    },
+    {
+      "ordinal": 343,
+      "names": [],
+      "target": "i8lwapi.#343"
+    },
+    {
+      "ordinal": 344,
+      "names": [],
+      "target": "i8lwapi.#344"
+    },
+    {
+      "ordinal": 345,
+      "names": [],
+      "target": "i8lwapi.#345"
+    },
+    {
+      "ordinal": 346,
+      "names": [],
+      "target": "i8lwapi.#346"
+    },
+    {
+      "ordinal": 347,
+      "names": [],
+      "target": "i8lwapi.#347"
+    },
+    {
+      "ordinal": 348,
+      "names": [],
+      "target": "i8lwapi.#348"
+    },
+    {
+      "ordinal": 349,
+      "names": [],
+      "target": "i8lwapi.#349"
+    },
+    {
+      "ordinal": 350,
+      "names": [],
+      "target": "i8lwapi.#350"
+    },
+    {
+      "ordinal": 351,
+      "names": [],
+      "target": "i8lwapi.#351"
+    },
+    {
+      "ordinal": 352,
+      "names": [],
+      "target": "i8lwapi.#352"
+    },
+    {
+      "ordinal": 353,
+      "names": [],
+      "target": "i8lwapi.#353"
+    },
+    {
+      "ordinal": 354,
+      "names": [],
+      "target": "i8lwapi.#354"
+    },
+    {
+      "ordinal": 355,
+      "names": [],
+      "target": "i8lwapi.#355"
+    },
+    {
+      "ordinal": 356,
+      "names": [
+        "AssocCreate"
+      ],
+      "target": "i8lwapi.AssocCreate"
+    },
+    {
+      "ordinal": 357,
+      "names": [],
+      "target": "i8lwapi.#357"
+    },
+    {
+      "ordinal": 358,
+      "names": [],
+      "target": "i8lwapi.#358"
+    },
+    {
+      "ordinal": 359,
+      "names": [],
+      "target": "i8lwapi.#359"
+    },
+    {
+      "ordinal": 360,
+      "names": [],
+      "target": "i8lwapi.#360"
+    },
+    {
+      "ordinal": 361,
+      "names": [],
+      "target": "i8lwapi.#361"
+    },
+    {
+      "ordinal": 362,
+      "names": [],
+      "target": "i8lwapi.#362"
+    },
+    {
+      "ordinal": 363,
+      "names": [],
+      "target": "i8lwapi.#363"
+    },
+    {
+      "ordinal": 364,
+      "names": [],
+      "target": "i8lwapi.#364"
+    },
+    {
+      "ordinal": 365,
+      "names": [],
+      "target": "i8lwapi.#365"
+    },
+    {
+      "ordinal": 366,
+      "names": [],
+      "target": "i8lwapi.#366"
+    },
+    {
+      "ordinal": 367,
+      "names": [],
+      "target": "i8lwapi.#367"
+    },
+    {
+      "ordinal": 368,
+      "names": [],
+      "target": "i8lwapi.#368"
+    },
+    {
+      "ordinal": 369,
+      "names": [],
+      "target": "i8lwapi.#369"
+    },
+    {
+      "ordinal": 370,
+      "names": [],
+      "target": "i8lwapi.#370"
+    },
+    {
+      "ordinal": 371,
+      "names": [],
+      "target": "i8lwapi.#371"
+    },
+    {
+      "ordinal": 372,
+      "names": [],
+      "target": "i8lwapi.#372"
+    },
+    {
+      "ordinal": 373,
+      "names": [],
+      "target": "i8lwapi.#373"
+    },
+    {
+      "ordinal": 374,
+      "names": [],
+      "target": "i8lwapi.#374"
+    },
+    {
+      "ordinal": 375,
+      "names": [],
+      "target": "i8lwapi.#375"
+    },
+    {
+      "ordinal": 376,
+      "names": [],
+      "target": "i8lwapi.#376"
+    },
+    {
+      "ordinal": 377,
+      "names": [],
+      "target": "i8lwapi.#377"
+    },
+    {
+      "ordinal": 378,
+      "names": [],
+      "target": "i8lwapi.#378"
+    },
+    {
+      "ordinal": 379,
+      "names": [],
+      "target": "i8lwapi.#379"
+    },
+    {
+      "ordinal": 380,
+      "names": [],
+      "target": "i8lwapi.#380"
+    },
+    {
+      "ordinal": 381,
+      "names": [],
+      "target": "i8lwapi.#381"
+    },
+    {
+      "ordinal": 382,
+      "names": [],
+      "target": "i8lwapi.#382"
+    },
+    {
+      "ordinal": 383,
+      "names": [],
+      "target": "i8lwapi.#383"
+    },
+    {
+      "ordinal": 384,
+      "names": [],
+      "target": "i8lwapi.#384"
+    },
+    {
+      "ordinal": 385,
+      "names": [],
+      "target": "i8lwapi.#385"
+    },
+    {
+      "ordinal": 386,
+      "names": [],
+      "target": "i8lwapi.#386"
+    },
+    {
+      "ordinal": 387,
+      "names": [],
+      "target": "i8lwapi.#387"
+    },
+    {
+      "ordinal": 388,
+      "names": [],
+      "target": "i8lwapi.#388"
+    },
+    {
+      "ordinal": 389,
+      "names": [],
+      "target": "i8lwapi.#389"
+    },
+    {
+      "ordinal": 390,
+      "names": [],
+      "target": "i8lwapi.#390"
+    },
+    {
+      "ordinal": 391,
+      "names": [],
+      "target": "i8lwapi.#391"
+    },
+    {
+      "ordinal": 392,
+      "names": [],
+      "target": "i8lwapi.#392"
+    },
+    {
+      "ordinal": 393,
+      "names": [],
+      "target": "i8lwapi.#393"
+    },
+    {
+      "ordinal": 394,
+      "names": [],
+      "target": "i8lwapi.#394"
+    },
+    {
+      "ordinal": 395,
+      "names": [],
+      "target": "i8lwapi.#395"
+    },
+    {
+      "ordinal": 396,
+      "names": [],
+      "target": "i8lwapi.#396"
+    },
+    {
+      "ordinal": 397,
+      "names": [],
+      "target": "i8lwapi.#397"
+    },
+    {
+      "ordinal": 398,
+      "names": [],
+      "target": "i8lwapi.#398"
+    },
+    {
+      "ordinal": 399,
+      "names": [],
+      "target": "i8lwapi.#399"
+    },
+    {
+      "ordinal": 400,
+      "names": [],
+      "target": "i8lwapi.#400"
+    },
+    {
+      "ordinal": 401,
+      "names": [],
+      "target": "i8lwapi.#401"
+    },
+    {
+      "ordinal": 402,
+      "names": [],
+      "target": "i8lwapi.#402"
+    },
+    {
+      "ordinal": 403,
+      "names": [],
+      "target": "i8lwapi.#403"
+    },
+    {
+      "ordinal": 404,
+      "names": [],
+      "target": "i8lwapi.#404"
+    },
+    {
+      "ordinal": 405,
+      "names": [],
+      "target": "i8lwapi.#405"
+    },
+    {
+      "ordinal": 406,
+      "names": [],
+      "target": "i8lwapi.#406"
+    },
+    {
+      "ordinal": 407,
+      "names": [],
+      "target": "i8lwapi.#407"
+    },
+    {
+      "ordinal": 408,
+      "names": [],
+      "target": "i8lwapi.#408"
+    },
+    {
+      "ordinal": 409,
+      "names": [],
+      "target": "i8lwapi.#409"
+    },
+    {
+      "ordinal": 410,
+      "names": [],
+      "target": "i8lwapi.#410"
+    },
+    {
+      "ordinal": 411,
+      "names": [],
+      "target": "i8lwapi.#411"
+    },
+    {
+      "ordinal": 412,
+      "names": [],
+      "target": "i8lwapi.#412"
+    },
+    {
+      "ordinal": 413,
+      "names": [],
+      "target": "i8lwapi.#413"
+    },
+    {
+      "ordinal": 414,
+      "names": [],
+      "target": "i8lwapi.#414"
+    },
+    {
+      "ordinal": 415,
+      "names": [],
+      "target": "i8lwapi.#415"
+    },
+    {
+      "ordinal": 416,
+      "names": [],
+      "target": "i8lwapi.#416"
+    },
+    {
+      "ordinal": 417,
+      "names": [],
+      "target": "i8lwapi.#417"
+    },
+    {
+      "ordinal": 418,
+      "names": [],
+      "target": "i8lwapi.#418"
+    },
+    {
+      "ordinal": 419,
+      "names": [],
+      "target": "i8lwapi.#419"
+    },
+    {
+      "ordinal": 420,
+      "names": [],
+      "target": "i8lwapi.#420"
+    },
+    {
+      "ordinal": 421,
+      "names": [],
+      "target": "i8lwapi.#421"
+    },
+    {
+      "ordinal": 422,
+      "names": [],
+      "target": "i8lwapi.#422"
+    },
+    {
+      "ordinal": 423,
+      "names": [],
+      "target": "i8lwapi.#423"
+    },
+    {
+      "ordinal": 424,
+      "names": [],
+      "target": "i8lwapi.#424"
+    },
+    {
+      "ordinal": 425,
+      "names": [],
+      "target": "i8lwapi.#425"
+    },
+    {
+      "ordinal": 426,
+      "names": [],
+      "target": "i8lwapi.#426"
+    },
+    {
+      "ordinal": 427,
+      "names": [],
+      "target": "i8lwapi.#427"
+    },
+    {
+      "ordinal": 428,
+      "names": [],
+      "target": "i8lwapi.#428"
+    },
+    {
+      "ordinal": 429,
+      "names": [],
+      "target": "i8lwapi.#429"
+    },
+    {
+      "ordinal": 430,
+      "names": [],
+      "target": "i8lwapi.#430"
+    },
+    {
+      "ordinal": 431,
+      "names": [],
+      "target": "i8lwapi.#431"
+    },
+    {
+      "ordinal": 432,
+      "names": [],
+      "target": "i8lwapi.#432"
+    },
+    {
+      "ordinal": 433,
+      "names": [],
+      "target": "i8lwapi.#433"
+    },
+    {
+      "ordinal": 434,
+      "names": [],
+      "target": "i8lwapi.#434"
+    },
+    {
+      "ordinal": 435,
+      "names": [],
+      "target": "i8lwapi.#435"
+    },
+    {
+      "ordinal": 436,
+      "names": [],
+      "target": "i8lwapi.#436"
+    },
+    {
+      "ordinal": 437,
+      "names": [],
+      "target": "i8lwapi.#437"
+    },
+    {
+      "ordinal": 438,
+      "names": [],
+      "target": "i8lwapi.#438"
+    },
+    {
+      "ordinal": 439,
+      "names": [],
+      "target": "i8lwapi.#439"
+    },
+    {
+      "ordinal": 440,
+      "names": [],
+      "target": "i8lwapi.#440"
+    },
+    {
+      "ordinal": 441,
+      "names": [],
+      "target": "i8lwapi.#441"
+    },
+    {
+      "ordinal": 442,
+      "names": [],
+      "target": "i8lwapi.#442"
+    },
+    {
+      "ordinal": 443,
+      "names": [],
+      "target": "i8lwapi.#443"
+    },
+    {
+      "ordinal": 444,
+      "names": [],
+      "target": "i8lwapi.#444"
+    },
+    {
+      "ordinal": 445,
+      "names": [],
+      "target": "i8lwapi.#445"
+    },
+    {
+      "ordinal": 446,
+      "names": [],
+      "target": "i8lwapi.#446"
+    },
+    {
+      "ordinal": 447,
+      "names": [],
+      "target": "i8lwapi.#447"
+    },
+    {
+      "ordinal": 448,
+      "names": [],
+      "target": "i8lwapi.#448"
+    },
+    {
+      "ordinal": 449,
+      "names": [],
+      "target": "i8lwapi.#449"
+    },
+    {
+      "ordinal": 450,
+      "names": [],
+      "target": "i8lwapi.#450"
+    },
+    {
+      "ordinal": 451,
+      "names": [],
+      "target": "i8lwapi.#451"
+    },
+    {
+      "ordinal": 452,
+      "names": [],
+      "target": "i8lwapi.#452"
+    },
+    {
+      "ordinal": 453,
+      "names": [],
+      "target": "i8lwapi.#453"
+    },
+    {
+      "ordinal": 454,
+      "names": [],
+      "target": "i8lwapi.#454"
+    },
+    {
+      "ordinal": 455,
+      "names": [],
+      "target": "i8lwapi.#455"
+    },
+    {
+      "ordinal": 456,
+      "names": [],
+      "target": "i8lwapi.#456"
+    },
+    {
+      "ordinal": 457,
+      "names": [],
+      "target": "i8lwapi.#457"
+    },
+    {
+      "ordinal": 458,
+      "names": [],
+      "target": "i8lwapi.#458"
+    },
+    {
+      "ordinal": 459,
+      "names": [],
+      "target": "i8lwapi.#459"
+    },
+    {
+      "ordinal": 460,
+      "names": [],
+      "target": "i8lwapi.#460"
+    },
+    {
+      "ordinal": 461,
+      "names": [],
+      "target": "i8lwapi.#461"
+    },
+    {
+      "ordinal": 462,
+      "names": [],
+      "target": "i8lwapi.#462"
+    },
+    {
+      "ordinal": 463,
+      "names": [],
+      "target": "i8lwapi.#463"
+    },
+    {
+      "ordinal": 464,
+      "names": [],
+      "target": "i8lwapi.#464"
+    },
+    {
+      "ordinal": 465,
+      "names": [],
+      "target": "i8lwapi.#465"
+    },
+    {
+      "ordinal": 466,
+      "names": [],
+      "target": "i8lwapi.#466"
+    },
+    {
+      "ordinal": 467,
+      "names": [],
+      "target": "i8lwapi.#467"
+    },
+    {
+      "ordinal": 468,
+      "names": [],
+      "target": "i8lwapi.#468"
+    },
+    {
+      "ordinal": 469,
+      "names": [],
+      "target": "i8lwapi.#469"
+    },
+    {
+      "ordinal": 470,
+      "names": [],
+      "target": "i8lwapi.#470"
+    },
+    {
+      "ordinal": 471,
+      "names": [],
+      "target": "i8lwapi.#471"
+    },
+    {
+      "ordinal": 472,
+      "names": [],
+      "target": "i8lwapi.#472"
+    },
+    {
+      "ordinal": 473,
+      "names": [],
+      "target": "i8lwapi.#473"
+    },
+    {
+      "ordinal": 474,
+      "names": [],
+      "target": "i8lwapi.#474"
+    },
+    {
+      "ordinal": 475,
+      "names": [],
+      "target": "i8lwapi.#475"
+    },
+    {
+      "ordinal": 476,
+      "names": [],
+      "target": "i8lwapi.#476"
+    },
+    {
+      "ordinal": 477,
+      "names": [],
+      "target": "i8lwapi.#477"
+    },
+    {
+      "ordinal": 478,
+      "names": [],
+      "target": "i8lwapi.#478"
+    },
+    {
+      "ordinal": 479,
+      "names": [],
+      "target": "i8lwapi.#479"
+    },
+    {
+      "ordinal": 480,
+      "names": [],
+      "target": "i8lwapi.#480"
+    },
+    {
+      "ordinal": 481,
+      "names": [],
+      "target": "i8lwapi.#481"
+    },
+    {
+      "ordinal": 482,
+      "names": [],
+      "target": "i8lwapi.#482"
+    },
+    {
+      "ordinal": 483,
+      "names": [],
+      "target": "i8lwapi.#483"
+    },
+    {
+      "ordinal": 484,
+      "names": [],
+      "target": "i8lwapi.#484"
+    },
+    {
+      "ordinal": 485,
+      "names": [],
+      "target": "i8lwapi.#485"
+    },
+    {
+      "ordinal": 486,
+      "names": [],
+      "target": "i8lwapi.#486"
+    },
+    {
+      "ordinal": 487,
+      "names": [
+        "SHLoadIndirectString"
+      ],
+      "target": "i8lwapi.SHLoadIndirectString"
+    },
+    {
+      "ordinal": 488,
+      "names": [],
+      "target": "i8lwapi.#488"
+    },
+    {
+      "ordinal": 489,
+      "names": [],
+      "target": "i8lwapi.#489"
+    },
+    {
+      "ordinal": 490,
+      "names": [],
+      "target": "i8lwapi.#490"
+    },
+    {
+      "ordinal": 491,
+      "names": [],
+      "target": "i8lwapi.#491"
+    },
+    {
+      "ordinal": 492,
+      "names": [],
+      "target": "i8lwapi.#492"
+    },
+    {
+      "ordinal": 493,
+      "names": [],
+      "target": "i8lwapi.#493"
+    },
+    {
+      "ordinal": 494,
+      "names": [],
+      "target": "i8lwapi.#494"
+    },
+    {
+      "ordinal": 495,
+      "names": [],
+      "target": "i8lwapi.#495"
+    },
+    {
+      "ordinal": 496,
+      "names": [],
+      "target": "i8lwapi.#496"
+    },
+    {
+      "ordinal": 497,
+      "names": [],
+      "target": "i8lwapi.#497"
+    },
+    {
+      "ordinal": 498,
+      "names": [],
+      "target": "i8lwapi.#498"
+    },
+    {
+      "ordinal": 499,
+      "names": [],
+      "target": "i8lwapi.#499"
+    },
+    {
+      "ordinal": 500,
+      "names": [
+        "AssocGetPerceivedType"
+      ],
+      "target": "i8lwapi.AssocGetPerceivedType"
+    },
+    {
+      "ordinal": 501,
+      "names": [
+        "AssocIsDangerous"
+      ],
+      "target": "i8lwapi.AssocIsDangerous"
+    },
+    {
+      "ordinal": 502,
+      "names": [
+        "AssocQueryKeyA"
+      ],
+      "target": "_CompatAssocQueryKeyA@20"
+    },
+    {
+      "ordinal": 503,
+      "names": [
+        "AssocQueryKeyW"
+      ],
+      "target": "_CompatAssocQueryKeyW@20"
+    },
+    {
+      "ordinal": 504,
+      "names": [
+        "AssocQueryStringA"
+      ],
+      "target": "_CompatAssocQueryStringA@24"
+    },
+    {
+      "ordinal": 505,
+      "names": [],
+      "target": "i8lwapi.#505"
+    },
+    {
+      "ordinal": 506,
+      "names": [],
+      "target": "i8lwapi.#506"
+    },
+    {
+      "ordinal": 507,
+      "names": [],
+      "target": "i8lwapi.#507"
+    },
+    {
+      "ordinal": 508,
+      "names": [],
+      "target": "i8lwapi.#508"
+    },
+    {
+      "ordinal": 509,
+      "names": [],
+      "target": "i8lwapi.#509"
+    },
+    {
+      "ordinal": 510,
+      "names": [],
+      "target": "i8lwapi.#510"
+    },
+    {
+      "ordinal": 511,
+      "names": [],
+      "target": "i8lwapi.#511"
+    },
+    {
+      "ordinal": 512,
+      "names": [],
+      "target": "i8lwapi.#512"
+    },
+    {
+      "ordinal": 513,
+      "names": [],
+      "target": "i8lwapi.#513"
+    },
+    {
+      "ordinal": 514,
+      "names": [],
+      "target": "i8lwapi.#514"
+    },
+    {
+      "ordinal": 515,
+      "names": [
+        "SHGetViewStatePropertyBag"
+      ],
+      "target": "i8lwapi.SHGetViewStatePropertyBag"
+    },
+    {
+      "ordinal": 516,
+      "names": [],
+      "target": "i8lwapi.#516"
+    },
+    {
+      "ordinal": 517,
+      "names": [],
+      "target": "i8lwapi.#517"
+    },
+    {
+      "ordinal": 518,
+      "names": [],
+      "target": "i8lwapi.#518"
+    },
+    {
+      "ordinal": 519,
+      "names": [],
+      "target": "i8lwapi.#519"
+    },
+    {
+      "ordinal": 520,
+      "names": [],
+      "target": "i8lwapi.#520"
+    },
+    {
+      "ordinal": 521,
+      "names": [],
+      "target": "i8lwapi.#521"
+    },
+    {
+      "ordinal": 522,
+      "names": [],
+      "target": "i8lwapi.#522"
+    },
+    {
+      "ordinal": 523,
+      "names": [],
+      "target": "i8lwapi.#523"
+    },
+    {
+      "ordinal": 524,
+      "names": [],
+      "target": "i8lwapi.#524"
+    },
+    {
+      "ordinal": 525,
+      "names": [],
+      "target": "i8lwapi.#525"
+    },
+    {
+      "ordinal": 526,
+      "names": [],
+      "target": "i8lwapi.#526"
+    },
+    {
+      "ordinal": 527,
+      "names": [],
+      "target": "i8lwapi.#527"
+    },
+    {
+      "ordinal": 528,
+      "names": [],
+      "target": "i8lwapi.#528"
+    },
+    {
+      "ordinal": 529,
+      "names": [],
+      "target": "i8lwapi.#529"
+    },
+    {
+      "ordinal": 530,
+      "names": [],
+      "target": "i8lwapi.#530"
+    },
+    {
+      "ordinal": 531,
+      "names": [],
+      "target": "i8lwapi.#531"
+    },
+    {
+      "ordinal": 532,
+      "names": [],
+      "target": "i8lwapi.#532"
+    },
+    {
+      "ordinal": 533,
+      "names": [],
+      "target": "i8lwapi.#533"
+    },
+    {
+      "ordinal": 534,
+      "names": [],
+      "target": "i8lwapi.#534"
+    },
+    {
+      "ordinal": 535,
+      "names": [],
+      "target": "i8lwapi.#535"
+    },
+    {
+      "ordinal": 536,
+      "names": [],
+      "target": "i8lwapi.#536"
+    },
+    {
+      "ordinal": 537,
+      "names": [],
+      "target": "i8lwapi.#537"
+    },
+    {
+      "ordinal": 538,
+      "names": [],
+      "target": "i8lwapi.#538"
+    },
+    {
+      "ordinal": 539,
+      "names": [],
+      "target": "i8lwapi.#539"
+    },
+    {
+      "ordinal": 540,
+      "names": [],
+      "target": "i8lwapi.#540"
+    },
+    {
+      "ordinal": 541,
+      "names": [],
+      "target": "i8lwapi.#541"
+    },
+    {
+      "ordinal": 542,
+      "names": [],
+      "target": "i8lwapi.#542"
+    },
+    {
+      "ordinal": 543,
+      "names": [],
+      "target": "i8lwapi.#543"
+    },
+    {
+      "ordinal": 544,
+      "names": [],
+      "target": "i8lwapi.#544"
+    },
+    {
+      "ordinal": 545,
+      "names": [],
+      "target": "i8lwapi.#545"
+    },
+    {
+      "ordinal": 546,
+      "names": [],
+      "target": "i8lwapi.#546"
+    },
+    {
+      "ordinal": 547,
+      "names": [
+        "DelayLoadFailureHook"
+      ],
+      "target": "i8lwapi.DelayLoadFailureHook"
+    },
+    {
+      "ordinal": 548,
+      "names": [],
+      "target": "i8lwapi.#548"
+    },
+    {
+      "ordinal": 549,
+      "names": [],
+      "target": "i8lwapi.#549"
+    },
+    {
+      "ordinal": 550,
+      "names": [],
+      "target": "i8lwapi.#550"
+    },
+    {
+      "ordinal": 551,
+      "names": [],
+      "target": "i8lwapi.#551"
+    },
+    {
+      "ordinal": 552,
+      "names": [],
+      "target": "i8lwapi.#552"
+    },
+    {
+      "ordinal": 553,
+      "names": [],
+      "target": "i8lwapi.#553"
+    },
+    {
+      "ordinal": 554,
+      "names": [],
+      "target": "i8lwapi.#554"
+    },
+    {
+      "ordinal": 555,
+      "names": [],
+      "target": "i8lwapi.#555"
+    },
+    {
+      "ordinal": 556,
+      "names": [],
+      "target": "i8lwapi.#556"
+    },
+    {
+      "ordinal": 557,
+      "names": [],
+      "target": "i8lwapi.#557"
+    },
+    {
+      "ordinal": 558,
+      "names": [],
+      "target": "i8lwapi.#558"
+    },
+    {
+      "ordinal": 559,
+      "names": [],
+      "target": "i8lwapi.#559"
+    },
+    {
+      "ordinal": 560,
+      "names": [],
+      "target": "i8lwapi.#560"
+    },
+    {
+      "ordinal": 561,
+      "names": [],
+      "target": "i8lwapi.#561"
+    },
+    {
+      "ordinal": 562,
+      "names": [],
+      "target": "i8lwapi.#562"
+    },
+    {
+      "ordinal": 563,
+      "names": [],
+      "target": "i8lwapi.#563"
+    },
+    {
+      "ordinal": 564,
+      "names": [],
+      "target": "i8lwapi.#564"
+    },
+    {
+      "ordinal": 565,
+      "names": [],
+      "target": "i8lwapi.#565"
+    },
+    {
+      "ordinal": 566,
+      "names": [
+        "AssocQueryStringByKeyA"
+      ],
+      "target": "_CompatAssocQueryStringByKeyA@24"
+    },
+    {
+      "ordinal": 567,
+      "names": [
+        "AssocQueryStringByKeyW"
+      ],
+      "target": "_CompatAssocQueryStringByKeyW@24"
+    },
+    {
+      "ordinal": 568,
+      "names": [
+        "AssocQueryStringW"
+      ],
+      "target": "_CompatAssocQueryStringW@24"
+    },
+    {
+      "ordinal": 569,
+      "names": [
+        "ChrCmpIA"
+      ],
+      "target": "i8lwapi.ChrCmpIA"
+    },
+    {
+      "ordinal": 570,
+      "names": [
+        "ChrCmpIW"
+      ],
+      "target": "i8lwapi.ChrCmpIW"
+    },
+    {
+      "ordinal": 571,
+      "names": [
+        "ColorAdjustLuma"
+      ],
+      "target": "i8lwapi.ColorAdjustLuma"
+    },
+    {
+      "ordinal": 572,
+      "names": [
+        "ColorHLSToRGB"
+      ],
+      "target": "i8lwapi.ColorHLSToRGB"
+    },
+    {
+      "ordinal": 573,
+      "names": [
+        "ColorRGBToHLS"
+      ],
+      "target": "i8lwapi.ColorRGBToHLS"
+    },
+    {
+      "ordinal": 574,
+      "names": [
+        "DllGetVersion"
+      ],
+      "target": "i8lwapi.DllGetVersion"
+    },
+    {
+      "ordinal": 575,
+      "names": [
+        "GetMenuPosFromID"
+      ],
+      "target": "i8lwapi.GetMenuPosFromID"
+    },
+    {
+      "ordinal": 576,
+      "names": [
+        "HashData"
+      ],
+      "target": "i8lwapi.HashData"
+    },
+    {
+      "ordinal": 577,
+      "names": [
+        "IntlStrEqWorkerA"
+      ],
+      "target": "i8lwapi.IntlStrEqWorkerA"
+    },
+    {
+      "ordinal": 578,
+      "names": [
+        "IntlStrEqWorkerW"
+      ],
+      "target": "i8lwapi.IntlStrEqWorkerW"
+    },
+    {
+      "ordinal": 579,
+      "names": [
+        "IsCharSpaceA"
+      ],
+      "target": "i8lwapi.IsCharSpaceA"
+    },
+    {
+      "ordinal": 580,
+      "names": [
+        "PathAddBackslashA"
+      ],
+      "target": "i8lwapi.PathAddBackslashA"
+    },
+    {
+      "ordinal": 581,
+      "names": [
+        "PathAddBackslashW"
+      ],
+      "target": "i8lwapi.PathAddBackslashW"
+    },
+    {
+      "ordinal": 582,
+      "names": [
+        "PathAddExtensionA"
+      ],
+      "target": "i8lwapi.PathAddExtensionA"
+    },
+    {
+      "ordinal": 583,
+      "names": [
+        "PathAddExtensionW"
+      ],
+      "target": "i8lwapi.PathAddExtensionW"
+    },
+    {
+      "ordinal": 584,
+      "names": [
+        "PathAppendA"
+      ],
+      "target": "i8lwapi.PathAppendA"
+    },
+    {
+      "ordinal": 585,
+      "names": [
+        "PathAppendW"
+      ],
+      "target": "i8lwapi.PathAppendW"
+    },
+    {
+      "ordinal": 586,
+      "names": [
+        "PathBuildRootA"
+      ],
+      "target": "i8lwapi.PathBuildRootA"
+    },
+    {
+      "ordinal": 587,
+      "names": [
+        "PathBuildRootW"
+      ],
+      "target": "i8lwapi.PathBuildRootW"
+    },
+    {
+      "ordinal": 588,
+      "names": [
+        "PathCanonicalizeA"
+      ],
+      "target": "i8lwapi.PathCanonicalizeA"
+    },
+    {
+      "ordinal": 589,
+      "names": [
+        "PathCanonicalizeW"
+      ],
+      "target": "i8lwapi.PathCanonicalizeW"
+    },
+    {
+      "ordinal": 590,
+      "names": [
+        "PathCombineA"
+      ],
+      "target": "i8lwapi.PathCombineA"
+    },
+    {
+      "ordinal": 591,
+      "names": [
+        "PathCombineW"
+      ],
+      "target": "i8lwapi.PathCombineW"
+    },
+    {
+      "ordinal": 592,
+      "names": [
+        "PathCommonPrefixA"
+      ],
+      "target": "i8lwapi.PathCommonPrefixA"
+    },
+    {
+      "ordinal": 593,
+      "names": [
+        "PathCommonPrefixW"
+      ],
+      "target": "i8lwapi.PathCommonPrefixW"
+    },
+    {
+      "ordinal": 594,
+      "names": [
+        "PathCompactPathA"
+      ],
+      "target": "i8lwapi.PathCompactPathA"
+    },
+    {
+      "ordinal": 595,
+      "names": [
+        "PathCompactPathExA"
+      ],
+      "target": "i8lwapi.PathCompactPathExA"
+    },
+    {
+      "ordinal": 596,
+      "names": [
+        "PathCompactPathExW"
+      ],
+      "target": "i8lwapi.PathCompactPathExW"
+    },
+    {
+      "ordinal": 597,
+      "names": [
+        "PathCompactPathW"
+      ],
+      "target": "i8lwapi.PathCompactPathW"
+    },
+    {
+      "ordinal": 598,
+      "names": [
+        "PathCreateFromUrlA"
+      ],
+      "target": "i8lwapi.PathCreateFromUrlA"
+    },
+    {
+      "ordinal": 599,
+      "names": [
+        "PathCreateFromUrlW"
+      ],
+      "target": "i8lwapi.PathCreateFromUrlW"
+    },
+    {
+      "ordinal": 600,
+      "names": [
+        "PathFileExistsA"
+      ],
+      "target": "i8lwapi.PathFileExistsA"
+    },
+    {
+      "ordinal": 601,
+      "names": [
+        "PathFileExistsW"
+      ],
+      "target": "i8lwapi.PathFileExistsW"
+    },
+    {
+      "ordinal": 602,
+      "names": [
+        "PathFindExtensionA"
+      ],
+      "target": "i8lwapi.PathFindExtensionA"
+    },
+    {
+      "ordinal": 603,
+      "names": [
+        "PathFindExtensionW"
+      ],
+      "target": "i8lwapi.PathFindExtensionW"
+    },
+    {
+      "ordinal": 604,
+      "names": [
+        "PathFindFileNameA"
+      ],
+      "target": "i8lwapi.PathFindFileNameA"
+    },
+    {
+      "ordinal": 605,
+      "names": [
+        "PathFindFileNameW"
+      ],
+      "target": "i8lwapi.PathFindFileNameW"
+    },
+    {
+      "ordinal": 606,
+      "names": [
+        "PathFindNextComponentA"
+      ],
+      "target": "i8lwapi.PathFindNextComponentA"
+    },
+    {
+      "ordinal": 607,
+      "names": [
+        "PathFindNextComponentW"
+      ],
+      "target": "i8lwapi.PathFindNextComponentW"
+    },
+    {
+      "ordinal": 608,
+      "names": [
+        "PathFindOnPathA"
+      ],
+      "target": "i8lwapi.PathFindOnPathA"
+    },
+    {
+      "ordinal": 609,
+      "names": [
+        "PathFindOnPathW"
+      ],
+      "target": "i8lwapi.PathFindOnPathW"
+    },
+    {
+      "ordinal": 610,
+      "names": [
+        "PathFindSuffixArrayA"
+      ],
+      "target": "i8lwapi.PathFindSuffixArrayA"
+    },
+    {
+      "ordinal": 611,
+      "names": [
+        "PathFindSuffixArrayW"
+      ],
+      "target": "i8lwapi.PathFindSuffixArrayW"
+    },
+    {
+      "ordinal": 612,
+      "names": [
+        "PathGetArgsA"
+      ],
+      "target": "i8lwapi.PathGetArgsA"
+    },
+    {
+      "ordinal": 613,
+      "names": [
+        "PathGetArgsW"
+      ],
+      "target": "i8lwapi.PathGetArgsW"
+    },
+    {
+      "ordinal": 614,
+      "names": [
+        "PathGetCharTypeA"
+      ],
+      "target": "i8lwapi.PathGetCharTypeA"
+    },
+    {
+      "ordinal": 615,
+      "names": [
+        "PathGetCharTypeW"
+      ],
+      "target": "i8lwapi.PathGetCharTypeW"
+    },
+    {
+      "ordinal": 616,
+      "names": [
+        "PathGetDriveNumberA"
+      ],
+      "target": "i8lwapi.PathGetDriveNumberA"
+    },
+    {
+      "ordinal": 617,
+      "names": [
+        "PathGetDriveNumberW"
+      ],
+      "target": "i8lwapi.PathGetDriveNumberW"
+    },
+    {
+      "ordinal": 618,
+      "names": [
+        "PathIsContentTypeA"
+      ],
+      "target": "i8lwapi.PathIsContentTypeA"
+    },
+    {
+      "ordinal": 619,
+      "names": [
+        "PathIsContentTypeW"
+      ],
+      "target": "i8lwapi.PathIsContentTypeW"
+    },
+    {
+      "ordinal": 620,
+      "names": [
+        "PathIsDirectoryA"
+      ],
+      "target": "i8lwapi.PathIsDirectoryA"
+    },
+    {
+      "ordinal": 621,
+      "names": [
+        "PathIsDirectoryEmptyA"
+      ],
+      "target": "i8lwapi.PathIsDirectoryEmptyA"
+    },
+    {
+      "ordinal": 622,
+      "names": [
+        "PathIsDirectoryEmptyW"
+      ],
+      "target": "i8lwapi.PathIsDirectoryEmptyW"
+    },
+    {
+      "ordinal": 623,
+      "names": [
+        "PathIsDirectoryW"
+      ],
+      "target": "i8lwapi.PathIsDirectoryW"
+    },
+    {
+      "ordinal": 624,
+      "names": [
+        "PathIsFileSpecA"
+      ],
+      "target": "i8lwapi.PathIsFileSpecA"
+    },
+    {
+      "ordinal": 625,
+      "names": [
+        "PathIsFileSpecW"
+      ],
+      "target": "i8lwapi.PathIsFileSpecW"
+    },
+    {
+      "ordinal": 626,
+      "names": [
+        "PathIsLFNFileSpecA"
+      ],
+      "target": "i8lwapi.PathIsLFNFileSpecA"
+    },
+    {
+      "ordinal": 627,
+      "names": [
+        "PathIsLFNFileSpecW"
+      ],
+      "target": "i8lwapi.PathIsLFNFileSpecW"
+    },
+    {
+      "ordinal": 628,
+      "names": [
+        "PathIsNetworkPathA"
+      ],
+      "target": "i8lwapi.PathIsNetworkPathA"
+    },
+    {
+      "ordinal": 629,
+      "names": [
+        "PathIsNetworkPathW"
+      ],
+      "target": "i8lwapi.PathIsNetworkPathW"
+    },
+    {
+      "ordinal": 630,
+      "names": [
+        "PathIsPrefixA"
+      ],
+      "target": "i8lwapi.PathIsPrefixA"
+    },
+    {
+      "ordinal": 631,
+      "names": [
+        "PathIsPrefixW"
+      ],
+      "target": "i8lwapi.PathIsPrefixW"
+    },
+    {
+      "ordinal": 632,
+      "names": [
+        "PathIsRelativeA"
+      ],
+      "target": "i8lwapi.PathIsRelativeA"
+    },
+    {
+      "ordinal": 633,
+      "names": [
+        "PathIsRelativeW"
+      ],
+      "target": "i8lwapi.PathIsRelativeW"
+    },
+    {
+      "ordinal": 634,
+      "names": [
+        "PathIsRootA"
+      ],
+      "target": "i8lwapi.PathIsRootA"
+    },
+    {
+      "ordinal": 635,
+      "names": [
+        "PathIsRootW"
+      ],
+      "target": "i8lwapi.PathIsRootW"
+    },
+    {
+      "ordinal": 636,
+      "names": [
+        "PathIsSameRootA"
+      ],
+      "target": "i8lwapi.PathIsSameRootA"
+    },
+    {
+      "ordinal": 637,
+      "names": [
+        "PathIsSameRootW"
+      ],
+      "target": "i8lwapi.PathIsSameRootW"
+    },
+    {
+      "ordinal": 638,
+      "names": [
+        "PathIsSystemFolderA"
+      ],
+      "target": "i8lwapi.PathIsSystemFolderA"
+    },
+    {
+      "ordinal": 639,
+      "names": [
+        "PathIsSystemFolderW"
+      ],
+      "target": "i8lwapi.PathIsSystemFolderW"
+    },
+    {
+      "ordinal": 640,
+      "names": [
+        "PathIsUNCA"
+      ],
+      "target": "i8lwapi.PathIsUNCA"
+    },
+    {
+      "ordinal": 641,
+      "names": [
+        "PathIsUNCServerA"
+      ],
+      "target": "i8lwapi.PathIsUNCServerA"
+    },
+    {
+      "ordinal": 642,
+      "names": [
+        "PathIsUNCServerShareA"
+      ],
+      "target": "i8lwapi.PathIsUNCServerShareA"
+    },
+    {
+      "ordinal": 643,
+      "names": [
+        "PathIsUNCServerShareW"
+      ],
+      "target": "i8lwapi.PathIsUNCServerShareW"
+    },
+    {
+      "ordinal": 644,
+      "names": [
+        "PathIsUNCServerW"
+      ],
+      "target": "i8lwapi.PathIsUNCServerW"
+    },
+    {
+      "ordinal": 645,
+      "names": [
+        "PathIsUNCW"
+      ],
+      "target": "i8lwapi.PathIsUNCW"
+    },
+    {
+      "ordinal": 646,
+      "names": [
+        "PathIsURLA"
+      ],
+      "target": "i8lwapi.PathIsURLA"
+    },
+    {
+      "ordinal": 647,
+      "names": [
+        "PathIsURLW"
+      ],
+      "target": "i8lwapi.PathIsURLW"
+    },
+    {
+      "ordinal": 648,
+      "names": [
+        "PathMakePrettyA"
+      ],
+      "target": "i8lwapi.PathMakePrettyA"
+    },
+    {
+      "ordinal": 649,
+      "names": [
+        "PathMakePrettyW"
+      ],
+      "target": "i8lwapi.PathMakePrettyW"
+    },
+    {
+      "ordinal": 650,
+      "names": [
+        "PathMakeSystemFolderA"
+      ],
+      "target": "i8lwapi.PathMakeSystemFolderA"
+    },
+    {
+      "ordinal": 651,
+      "names": [
+        "PathMakeSystemFolderW"
+      ],
+      "target": "i8lwapi.PathMakeSystemFolderW"
+    },
+    {
+      "ordinal": 652,
+      "names": [
+        "PathMatchSpecA"
+      ],
+      "target": "i8lwapi.PathMatchSpecA"
+    },
+    {
+      "ordinal": 653,
+      "names": [
+        "PathMatchSpecW"
+      ],
+      "target": "i8lwapi.PathMatchSpecW"
+    },
+    {
+      "ordinal": 654,
+      "names": [
+        "PathParseIconLocationA"
+      ],
+      "target": "i8lwapi.PathParseIconLocationA"
+    },
+    {
+      "ordinal": 655,
+      "names": [
+        "PathParseIconLocationW"
+      ],
+      "target": "i8lwapi.PathParseIconLocationW"
+    },
+    {
+      "ordinal": 656,
+      "names": [
+        "PathQuoteSpacesA"
+      ],
+      "target": "i8lwapi.PathQuoteSpacesA"
+    },
+    {
+      "ordinal": 657,
+      "names": [
+        "PathQuoteSpacesW"
+      ],
+      "target": "i8lwapi.PathQuoteSpacesW"
+    },
+    {
+      "ordinal": 658,
+      "names": [
+        "PathRelativePathToA"
+      ],
+      "target": "i8lwapi.PathRelativePathToA"
+    },
+    {
+      "ordinal": 659,
+      "names": [
+        "PathRelativePathToW"
+      ],
+      "target": "i8lwapi.PathRelativePathToW"
+    },
+    {
+      "ordinal": 660,
+      "names": [
+        "PathRemoveArgsA"
+      ],
+      "target": "i8lwapi.PathRemoveArgsA"
+    },
+    {
+      "ordinal": 661,
+      "names": [
+        "PathRemoveArgsW"
+      ],
+      "target": "i8lwapi.PathRemoveArgsW"
+    },
+    {
+      "ordinal": 662,
+      "names": [
+        "PathRemoveBackslashA"
+      ],
+      "target": "i8lwapi.PathRemoveBackslashA"
+    },
+    {
+      "ordinal": 663,
+      "names": [
+        "PathRemoveBackslashW"
+      ],
+      "target": "i8lwapi.PathRemoveBackslashW"
+    },
+    {
+      "ordinal": 664,
+      "names": [
+        "PathRemoveBlanksA"
+      ],
+      "target": "i8lwapi.PathRemoveBlanksA"
+    },
+    {
+      "ordinal": 665,
+      "names": [
+        "PathRemoveBlanksW"
+      ],
+      "target": "i8lwapi.PathRemoveBlanksW"
+    },
+    {
+      "ordinal": 666,
+      "names": [
+        "PathRemoveExtensionA"
+      ],
+      "target": "i8lwapi.PathRemoveExtensionA"
+    },
+    {
+      "ordinal": 667,
+      "names": [
+        "PathRemoveExtensionW"
+      ],
+      "target": "i8lwapi.PathRemoveExtensionW"
+    },
+    {
+      "ordinal": 668,
+      "names": [
+        "PathRemoveFileSpecA"
+      ],
+      "target": "i8lwapi.PathRemoveFileSpecA"
+    },
+    {
+      "ordinal": 669,
+      "names": [
+        "PathRemoveFileSpecW"
+      ],
+      "target": "i8lwapi.PathRemoveFileSpecW"
+    },
+    {
+      "ordinal": 670,
+      "names": [
+        "PathRenameExtensionA"
+      ],
+      "target": "i8lwapi.PathRenameExtensionA"
+    },
+    {
+      "ordinal": 671,
+      "names": [
+        "PathRenameExtensionW"
+      ],
+      "target": "i8lwapi.PathRenameExtensionW"
+    },
+    {
+      "ordinal": 672,
+      "names": [
+        "PathSearchAndQualifyA"
+      ],
+      "target": "i8lwapi.PathSearchAndQualifyA"
+    },
+    {
+      "ordinal": 673,
+      "names": [
+        "PathSearchAndQualifyW"
+      ],
+      "target": "i8lwapi.PathSearchAndQualifyW"
+    },
+    {
+      "ordinal": 674,
+      "names": [
+        "PathSetDlgItemPathA"
+      ],
+      "target": "i8lwapi.PathSetDlgItemPathA"
+    },
+    {
+      "ordinal": 675,
+      "names": [
+        "PathSetDlgItemPathW"
+      ],
+      "target": "i8lwapi.PathSetDlgItemPathW"
+    },
+    {
+      "ordinal": 676,
+      "names": [
+        "PathSkipRootA"
+      ],
+      "target": "i8lwapi.PathSkipRootA"
+    },
+    {
+      "ordinal": 677,
+      "names": [
+        "PathSkipRootW"
+      ],
+      "target": "i8lwapi.PathSkipRootW"
+    },
+    {
+      "ordinal": 678,
+      "names": [
+        "PathStripPathA"
+      ],
+      "target": "i8lwapi.PathStripPathA"
+    },
+    {
+      "ordinal": 679,
+      "names": [
+        "PathStripPathW"
+      ],
+      "target": "i8lwapi.PathStripPathW"
+    },
+    {
+      "ordinal": 680,
+      "names": [
+        "PathStripToRootA"
+      ],
+      "target": "i8lwapi.PathStripToRootA"
+    },
+    {
+      "ordinal": 681,
+      "names": [
+        "PathStripToRootW"
+      ],
+      "target": "i8lwapi.PathStripToRootW"
+    },
+    {
+      "ordinal": 682,
+      "names": [
+        "PathUnExpandEnvStringsA"
+      ],
+      "target": "i8lwapi.PathUnExpandEnvStringsA"
+    },
+    {
+      "ordinal": 683,
+      "names": [
+        "PathUnExpandEnvStringsW"
+      ],
+      "target": "i8lwapi.PathUnExpandEnvStringsW"
+    },
+    {
+      "ordinal": 684,
+      "names": [
+        "PathUndecorateA"
+      ],
+      "target": "i8lwapi.PathUndecorateA"
+    },
+    {
+      "ordinal": 685,
+      "names": [
+        "PathUndecorateW"
+      ],
+      "target": "i8lwapi.PathUndecorateW"
+    },
+    {
+      "ordinal": 686,
+      "names": [
+        "PathUnmakeSystemFolderA"
+      ],
+      "target": "i8lwapi.PathUnmakeSystemFolderA"
+    },
+    {
+      "ordinal": 687,
+      "names": [
+        "PathUnmakeSystemFolderW"
+      ],
+      "target": "i8lwapi.PathUnmakeSystemFolderW"
+    },
+    {
+      "ordinal": 688,
+      "names": [
+        "PathUnquoteSpacesA"
+      ],
+      "target": "i8lwapi.PathUnquoteSpacesA"
+    },
+    {
+      "ordinal": 689,
+      "names": [
+        "PathUnquoteSpacesW"
+      ],
+      "target": "i8lwapi.PathUnquoteSpacesW"
+    },
+    {
+      "ordinal": 690,
+      "names": [
+        "SHAutoComplete"
+      ],
+      "target": "i8lwapi.SHAutoComplete"
+    },
+    {
+      "ordinal": 691,
+      "names": [
+        "SHCopyKeyA"
+      ],
+      "target": "i8lwapi.SHCopyKeyA"
+    },
+    {
+      "ordinal": 692,
+      "names": [
+        "SHCopyKeyW"
+      ],
+      "target": "i8lwapi.SHCopyKeyW"
+    },
+    {
+      "ordinal": 693,
+      "names": [
+        "SHCreateShellPalette"
+      ],
+      "target": "i8lwapi.SHCreateShellPalette"
+    },
+    {
+      "ordinal": 694,
+      "names": [
+        "SHCreateStreamOnFileA"
+      ],
+      "target": "i8lwapi.SHCreateStreamOnFileA"
+    },
+    {
+      "ordinal": 695,
+      "names": [
+        "SHCreateStreamOnFileEx"
+      ],
+      "target": "i8lwapi.SHCreateStreamOnFileEx"
+    },
+    {
+      "ordinal": 696,
+      "names": [
+        "SHCreateStreamOnFileW"
+      ],
+      "target": "i8lwapi.SHCreateStreamOnFileW"
+    },
+    {
+      "ordinal": 697,
+      "names": [
+        "SHCreateStreamWrapper"
+      ],
+      "target": "i8lwapi.SHCreateStreamWrapper"
+    },
+    {
+      "ordinal": 698,
+      "names": [
+        "SHCreateThreadRef"
+      ],
+      "target": "i8lwapi.SHCreateThreadRef"
+    },
+    {
+      "ordinal": 699,
+      "names": [
+        "SHDeleteEmptyKeyA"
+      ],
+      "target": "i8lwapi.SHDeleteEmptyKeyA"
+    },
+    {
+      "ordinal": 700,
+      "names": [
+        "SHDeleteEmptyKeyW"
+      ],
+      "target": "i8lwapi.SHDeleteEmptyKeyW"
+    },
+    {
+      "ordinal": 701,
+      "names": [
+        "SHDeleteKeyA"
+      ],
+      "target": "i8lwapi.SHDeleteKeyA"
+    },
+    {
+      "ordinal": 702,
+      "names": [
+        "SHDeleteKeyW"
+      ],
+      "target": "i8lwapi.SHDeleteKeyW"
+    },
+    {
+      "ordinal": 703,
+      "names": [
+        "SHDeleteOrphanKeyA"
+      ],
+      "target": "i8lwapi.SHDeleteOrphanKeyA"
+    },
+    {
+      "ordinal": 704,
+      "names": [
+        "SHDeleteOrphanKeyW"
+      ],
+      "target": "i8lwapi.SHDeleteOrphanKeyW"
+    },
+    {
+      "ordinal": 705,
+      "names": [
+        "SHDeleteValueA"
+      ],
+      "target": "i8lwapi.SHDeleteValueA"
+    },
+    {
+      "ordinal": 706,
+      "names": [
+        "SHDeleteValueW"
+      ],
+      "target": "i8lwapi.SHDeleteValueW"
+    },
+    {
+      "ordinal": 707,
+      "names": [
+        "SHEnumKeyExA"
+      ],
+      "target": "i8lwapi.SHEnumKeyExA"
+    },
+    {
+      "ordinal": 708,
+      "names": [
+        "SHEnumKeyExW"
+      ],
+      "target": "i8lwapi.SHEnumKeyExW"
+    },
+    {
+      "ordinal": 709,
+      "names": [
+        "SHEnumValueA"
+      ],
+      "target": "i8lwapi.SHEnumValueA"
+    },
+    {
+      "ordinal": 710,
+      "names": [
+        "SHEnumValueW"
+      ],
+      "target": "i8lwapi.SHEnumValueW"
+    },
+    {
+      "ordinal": 711,
+      "names": [
+        "SHGetInverseCMAP"
+      ],
+      "target": "i8lwapi.SHGetInverseCMAP"
+    },
+    {
+      "ordinal": 712,
+      "names": [
+        "SHGetThreadRef"
+      ],
+      "target": "i8lwapi.SHGetThreadRef"
+    },
+    {
+      "ordinal": 713,
+      "names": [
+        "SHGetValueA"
+      ],
+      "target": "i8lwapi.SHGetValueA"
+    },
+    {
+      "ordinal": 714,
+      "names": [
+        "SHGetValueW"
+      ],
+      "target": "i8lwapi.SHGetValueW"
+    },
+    {
+      "ordinal": 715,
+      "names": [
+        "SHIsLowMemoryMachine"
+      ],
+      "target": "i8lwapi.SHIsLowMemoryMachine"
+    },
+    {
+      "ordinal": 716,
+      "names": [
+        "SHOpenRegStream2A"
+      ],
+      "target": "i8lwapi.SHOpenRegStream2A"
+    },
+    {
+      "ordinal": 717,
+      "names": [
+        "SHOpenRegStream2W"
+      ],
+      "target": "i8lwapi.SHOpenRegStream2W"
+    },
+    {
+      "ordinal": 718,
+      "names": [
+        "SHOpenRegStreamA"
+      ],
+      "target": "i8lwapi.SHOpenRegStreamA"
+    },
+    {
+      "ordinal": 719,
+      "names": [
+        "SHOpenRegStreamW"
+      ],
+      "target": "i8lwapi.SHOpenRegStreamW"
+    },
+    {
+      "ordinal": 720,
+      "names": [
+        "SHQueryInfoKeyA"
+      ],
+      "target": "i8lwapi.SHQueryInfoKeyA"
+    },
+    {
+      "ordinal": 721,
+      "names": [
+        "SHQueryInfoKeyW"
+      ],
+      "target": "i8lwapi.SHQueryInfoKeyW"
+    },
+    {
+      "ordinal": 722,
+      "names": [
+        "SHQueryValueExA"
+      ],
+      "target": "i8lwapi.SHQueryValueExA"
+    },
+    {
+      "ordinal": 723,
+      "names": [
+        "SHQueryValueExW"
+      ],
+      "target": "i8lwapi.SHQueryValueExW"
+    },
+    {
+      "ordinal": 724,
+      "names": [
+        "SHRegCloseUSKey"
+      ],
+      "target": "i8lwapi.SHRegCloseUSKey"
+    },
+    {
+      "ordinal": 725,
+      "names": [
+        "SHRegCreateUSKeyA"
+      ],
+      "target": "i8lwapi.SHRegCreateUSKeyA"
+    },
+    {
+      "ordinal": 726,
+      "names": [
+        "SHRegCreateUSKeyW"
+      ],
+      "target": "i8lwapi.SHRegCreateUSKeyW"
+    },
+    {
+      "ordinal": 727,
+      "names": [
+        "SHRegDeleteEmptyUSKeyA"
+      ],
+      "target": "i8lwapi.SHRegDeleteEmptyUSKeyA"
+    },
+    {
+      "ordinal": 728,
+      "names": [
+        "SHRegDeleteEmptyUSKeyW"
+      ],
+      "target": "i8lwapi.SHRegDeleteEmptyUSKeyW"
+    },
+    {
+      "ordinal": 729,
+      "names": [
+        "SHRegDeleteUSValueA"
+      ],
+      "target": "i8lwapi.SHRegDeleteUSValueA"
+    },
+    {
+      "ordinal": 730,
+      "names": [
+        "SHRegDeleteUSValueW"
+      ],
+      "target": "i8lwapi.SHRegDeleteUSValueW"
+    },
+    {
+      "ordinal": 731,
+      "names": [
+        "SHRegDuplicateHKey"
+      ],
+      "target": "i8lwapi.SHRegDuplicateHKey"
+    },
+    {
+      "ordinal": 732,
+      "names": [
+        "SHRegEnumUSKeyA"
+      ],
+      "target": "i8lwapi.SHRegEnumUSKeyA"
+    },
+    {
+      "ordinal": 733,
+      "names": [
+        "SHRegEnumUSKeyW"
+      ],
+      "target": "i8lwapi.SHRegEnumUSKeyW"
+    },
+    {
+      "ordinal": 734,
+      "names": [
+        "SHRegEnumUSValueA"
+      ],
+      "target": "i8lwapi.SHRegEnumUSValueA"
+    },
+    {
+      "ordinal": 735,
+      "names": [
+        "SHRegEnumUSValueW"
+      ],
+      "target": "i8lwapi.SHRegEnumUSValueW"
+    },
+    {
+      "ordinal": 736,
+      "names": [
+        "SHRegGetBoolUSValueA"
+      ],
+      "target": "i8lwapi.SHRegGetBoolUSValueA"
+    },
+    {
+      "ordinal": 737,
+      "names": [
+        "SHRegGetBoolUSValueW"
+      ],
+      "target": "i8lwapi.SHRegGetBoolUSValueW"
+    },
+    {
+      "ordinal": 738,
+      "names": [
+        "SHRegGetPathA"
+      ],
+      "target": "i8lwapi.SHRegGetPathA"
+    },
+    {
+      "ordinal": 739,
+      "names": [
+        "SHRegGetPathW"
+      ],
+      "target": "i8lwapi.SHRegGetPathW"
+    },
+    {
+      "ordinal": 740,
+      "names": [
+        "SHRegGetUSValueA"
+      ],
+      "target": "i8lwapi.SHRegGetUSValueA"
+    },
+    {
+      "ordinal": 741,
+      "names": [
+        "SHRegGetUSValueW"
+      ],
+      "target": "i8lwapi.SHRegGetUSValueW"
+    },
+    {
+      "ordinal": 742,
+      "names": [
+        "SHRegGetValueA"
+      ],
+      "target": "i8lwapi.SHRegGetValueA"
+    },
+    {
+      "ordinal": 743,
+      "names": [
+        "SHRegGetValueW"
+      ],
+      "target": "i8lwapi.SHRegGetValueW"
+    },
+    {
+      "ordinal": 744,
+      "names": [
+        "SHRegOpenUSKeyA"
+      ],
+      "target": "i8lwapi.SHRegOpenUSKeyA"
+    },
+    {
+      "ordinal": 745,
+      "names": [
+        "SHRegOpenUSKeyW"
+      ],
+      "target": "i8lwapi.SHRegOpenUSKeyW"
+    },
+    {
+      "ordinal": 746,
+      "names": [
+        "SHRegQueryInfoUSKeyA"
+      ],
+      "target": "i8lwapi.SHRegQueryInfoUSKeyA"
+    },
+    {
+      "ordinal": 747,
+      "names": [
+        "SHRegQueryInfoUSKeyW"
+      ],
+      "target": "i8lwapi.SHRegQueryInfoUSKeyW"
+    },
+    {
+      "ordinal": 748,
+      "names": [
+        "SHRegQueryUSValueA"
+      ],
+      "target": "i8lwapi.SHRegQueryUSValueA"
+    },
+    {
+      "ordinal": 749,
+      "names": [
+        "SHRegQueryUSValueW"
+      ],
+      "target": "i8lwapi.SHRegQueryUSValueW"
+    },
+    {
+      "ordinal": 750,
+      "names": [
+        "SHRegSetPathA"
+      ],
+      "target": "i8lwapi.SHRegSetPathA"
+    },
+    {
+      "ordinal": 751,
+      "names": [
+        "SHRegSetPathW"
+      ],
+      "target": "i8lwapi.SHRegSetPathW"
+    },
+    {
+      "ordinal": 752,
+      "names": [
+        "SHRegSetUSValueA"
+      ],
+      "target": "i8lwapi.SHRegSetUSValueA"
+    },
+    {
+      "ordinal": 753,
+      "names": [
+        "SHRegSetUSValueW"
+      ],
+      "target": "i8lwapi.SHRegSetUSValueW"
+    },
+    {
+      "ordinal": 754,
+      "names": [
+        "SHRegWriteUSValueA"
+      ],
+      "target": "i8lwapi.SHRegWriteUSValueA"
+    },
+    {
+      "ordinal": 755,
+      "names": [
+        "SHRegWriteUSValueW"
+      ],
+      "target": "i8lwapi.SHRegWriteUSValueW"
+    },
+    {
+      "ordinal": 756,
+      "names": [
+        "SHRegisterValidateTemplate"
+      ],
+      "target": "i8lwapi.SHRegisterValidateTemplate"
+    },
+    {
+      "ordinal": 757,
+      "names": [
+        "SHReleaseThreadRef"
+      ],
+      "target": "i8lwapi.SHReleaseThreadRef"
+    },
+    {
+      "ordinal": 758,
+      "names": [
+        "SHSetThreadRef"
+      ],
+      "target": "i8lwapi.SHSetThreadRef"
+    },
+    {
+      "ordinal": 759,
+      "names": [
+        "SHSetValueA"
+      ],
+      "target": "i8lwapi.SHSetValueA"
+    },
+    {
+      "ordinal": 760,
+      "names": [
+        "SHSetValueW"
+      ],
+      "target": "i8lwapi.SHSetValueW"
+    },
+    {
+      "ordinal": 761,
+      "names": [
+        "SHSkipJunction"
+      ],
+      "target": "i8lwapi.SHSkipJunction"
+    },
+    {
+      "ordinal": 762,
+      "names": [
+        "SHStrDupA"
+      ],
+      "target": "i8lwapi.SHStrDupA"
+    },
+    {
+      "ordinal": 763,
+      "names": [
+        "SHStrDupW"
+      ],
+      "target": "i8lwapi.SHStrDupW"
+    },
+    {
+      "ordinal": 764,
+      "names": [
+        "StrCSpnA"
+      ],
+      "target": "i8lwapi.StrCSpnA"
+    },
+    {
+      "ordinal": 765,
+      "names": [
+        "StrCSpnIA"
+      ],
+      "target": "i8lwapi.StrCSpnIA"
+    },
+    {
+      "ordinal": 766,
+      "names": [
+        "StrCSpnIW"
+      ],
+      "target": "i8lwapi.StrCSpnIW"
+    },
+    {
+      "ordinal": 767,
+      "names": [
+        "StrCSpnW"
+      ],
+      "target": "i8lwapi.StrCSpnW"
+    },
+    {
+      "ordinal": 768,
+      "names": [
+        "StrCatBuffA"
+      ],
+      "target": "i8lwapi.StrCatBuffA"
+    },
+    {
+      "ordinal": 769,
+      "names": [
+        "StrCatBuffW"
+      ],
+      "target": "i8lwapi.StrCatBuffW"
+    },
+    {
+      "ordinal": 770,
+      "names": [
+        "StrCatChainW"
+      ],
+      "target": "i8lwapi.StrCatChainW"
+    },
+    {
+      "ordinal": 771,
+      "names": [
+        "StrCatW"
+      ],
+      "target": "i8lwapi.StrCatW"
+    },
+    {
+      "ordinal": 772,
+      "names": [
+        "StrChrA"
+      ],
+      "target": "i8lwapi.StrChrA"
+    },
+    {
+      "ordinal": 773,
+      "names": [
+        "StrChrIA"
+      ],
+      "target": "i8lwapi.StrChrIA"
+    },
+    {
+      "ordinal": 774,
+      "names": [
+        "StrChrIW"
+      ],
+      "target": "i8lwapi.StrChrIW"
+    },
+    {
+      "ordinal": 775,
+      "names": [
+        "StrChrNIW"
+      ],
+      "target": "i8lwapi.StrChrNIW"
+    },
+    {
+      "ordinal": 776,
+      "names": [
+        "StrChrNW"
+      ],
+      "target": "i8lwapi.StrChrNW"
+    },
+    {
+      "ordinal": 777,
+      "names": [
+        "StrChrW"
+      ],
+      "target": "i8lwapi.StrChrW"
+    },
+    {
+      "ordinal": 778,
+      "names": [
+        "StrCmpIW"
+      ],
+      "target": "i8lwapi.StrCmpIW"
+    },
+    {
+      "ordinal": 779,
+      "names": [
+        "StrCmpLogicalW"
+      ],
+      "target": "i8lwapi.StrCmpLogicalW"
+    },
+    {
+      "ordinal": 780,
+      "names": [
+        "StrCmpNA"
+      ],
+      "target": "i8lwapi.StrCmpNA"
+    },
+    {
+      "ordinal": 781,
+      "names": [
+        "StrCmpNIA"
+      ],
+      "target": "i8lwapi.StrCmpNIA"
+    },
+    {
+      "ordinal": 782,
+      "names": [
+        "StrCmpNIW"
+      ],
+      "target": "i8lwapi.StrCmpNIW"
+    },
+    {
+      "ordinal": 783,
+      "names": [
+        "StrCmpNW"
+      ],
+      "target": "i8lwapi.StrCmpNW"
+    },
+    {
+      "ordinal": 784,
+      "names": [
+        "StrCmpW"
+      ],
+      "target": "i8lwapi.StrCmpW"
+    },
+    {
+      "ordinal": 785,
+      "names": [
+        "StrCpyNW"
+      ],
+      "target": "i8lwapi.StrCpyNW"
+    },
+    {
+      "ordinal": 786,
+      "names": [
+        "StrCpyW"
+      ],
+      "target": "i8lwapi.StrCpyW"
+    },
+    {
+      "ordinal": 787,
+      "names": [
+        "StrDupA"
+      ],
+      "target": "i8lwapi.StrDupA"
+    },
+    {
+      "ordinal": 788,
+      "names": [
+        "StrDupW"
+      ],
+      "target": "i8lwapi.StrDupW"
+    },
+    {
+      "ordinal": 789,
+      "names": [
+        "StrFormatByteSize64A"
+      ],
+      "target": "i8lwapi.StrFormatByteSize64A"
+    },
+    {
+      "ordinal": 790,
+      "names": [
+        "StrFormatByteSizeA"
+      ],
+      "target": "i8lwapi.StrFormatByteSizeA"
+    },
+    {
+      "ordinal": 791,
+      "names": [
+        "StrFormatByteSizeW"
+      ],
+      "target": "i8lwapi.StrFormatByteSizeW"
+    },
+    {
+      "ordinal": 792,
+      "names": [
+        "StrFormatKBSizeA"
+      ],
+      "target": "i8lwapi.StrFormatKBSizeA"
+    },
+    {
+      "ordinal": 793,
+      "names": [
+        "StrFormatKBSizeW"
+      ],
+      "target": "i8lwapi.StrFormatKBSizeW"
+    },
+    {
+      "ordinal": 794,
+      "names": [
+        "StrFromTimeIntervalA"
+      ],
+      "target": "i8lwapi.StrFromTimeIntervalA"
+    },
+    {
+      "ordinal": 795,
+      "names": [
+        "StrFromTimeIntervalW"
+      ],
+      "target": "i8lwapi.StrFromTimeIntervalW"
+    },
+    {
+      "ordinal": 796,
+      "names": [
+        "StrIsIntlEqualA"
+      ],
+      "target": "i8lwapi.StrIsIntlEqualA"
+    },
+    {
+      "ordinal": 797,
+      "names": [
+        "StrIsIntlEqualW"
+      ],
+      "target": "i8lwapi.StrIsIntlEqualW"
+    },
+    {
+      "ordinal": 798,
+      "names": [
+        "StrNCatA"
+      ],
+      "target": "i8lwapi.StrNCatA"
+    },
+    {
+      "ordinal": 799,
+      "names": [
+        "StrNCatW"
+      ],
+      "target": "i8lwapi.StrNCatW"
+    },
+    {
+      "ordinal": 800,
+      "names": [
+        "StrPBrkA"
+      ],
+      "target": "i8lwapi.StrPBrkA"
+    },
+    {
+      "ordinal": 801,
+      "names": [
+        "StrPBrkW"
+      ],
+      "target": "i8lwapi.StrPBrkW"
+    },
+    {
+      "ordinal": 802,
+      "names": [
+        "StrRChrA"
+      ],
+      "target": "i8lwapi.StrRChrA"
+    },
+    {
+      "ordinal": 803,
+      "names": [
+        "StrRChrIA"
+      ],
+      "target": "i8lwapi.StrRChrIA"
+    },
+    {
+      "ordinal": 804,
+      "names": [
+        "StrRChrIW"
+      ],
+      "target": "i8lwapi.StrRChrIW"
+    },
+    {
+      "ordinal": 805,
+      "names": [
+        "StrRChrW"
+      ],
+      "target": "i8lwapi.StrRChrW"
+    },
+    {
+      "ordinal": 806,
+      "names": [
+        "StrRStrIA"
+      ],
+      "target": "i8lwapi.StrRStrIA"
+    },
+    {
+      "ordinal": 807,
+      "names": [
+        "StrRStrIW"
+      ],
+      "target": "i8lwapi.StrRStrIW"
+    },
+    {
+      "ordinal": 808,
+      "names": [
+        "StrRetToBSTR"
+      ],
+      "target": "i8lwapi.StrRetToBSTR"
+    },
+    {
+      "ordinal": 809,
+      "names": [
+        "StrRetToBufA"
+      ],
+      "target": "i8lwapi.StrRetToBufA"
+    },
+    {
+      "ordinal": 810,
+      "names": [
+        "StrRetToBufW"
+      ],
+      "target": "i8lwapi.StrRetToBufW"
+    },
+    {
+      "ordinal": 811,
+      "names": [
+        "StrRetToStrA"
+      ],
+      "target": "i8lwapi.StrRetToStrA"
+    },
+    {
+      "ordinal": 812,
+      "names": [
+        "StrRetToStrW"
+      ],
+      "target": "i8lwapi.StrRetToStrW"
+    },
+    {
+      "ordinal": 813,
+      "names": [
+        "StrSpnA"
+      ],
+      "target": "i8lwapi.StrSpnA"
+    },
+    {
+      "ordinal": 814,
+      "names": [
+        "StrSpnW"
+      ],
+      "target": "i8lwapi.StrSpnW"
+    },
+    {
+      "ordinal": 815,
+      "names": [
+        "StrStrA"
+      ],
+      "target": "i8lwapi.StrStrA"
+    },
+    {
+      "ordinal": 816,
+      "names": [
+        "StrStrIA"
+      ],
+      "target": "i8lwapi.StrStrIA"
+    },
+    {
+      "ordinal": 817,
+      "names": [
+        "StrStrIW"
+      ],
+      "target": "i8lwapi.StrStrIW"
+    },
+    {
+      "ordinal": 818,
+      "names": [
+        "StrStrNIW"
+      ],
+      "target": "i8lwapi.StrStrNIW"
+    },
+    {
+      "ordinal": 819,
+      "names": [
+        "StrStrNW"
+      ],
+      "target": "i8lwapi.StrStrNW"
+    },
+    {
+      "ordinal": 820,
+      "names": [
+        "StrStrW"
+      ],
+      "target": "i8lwapi.StrStrW"
+    },
+    {
+      "ordinal": 821,
+      "names": [
+        "StrToInt64ExA"
+      ],
+      "target": "i8lwapi.StrToInt64ExA"
+    },
+    {
+      "ordinal": 822,
+      "names": [
+        "StrToInt64ExW"
+      ],
+      "target": "i8lwapi.StrToInt64ExW"
+    },
+    {
+      "ordinal": 823,
+      "names": [
+        "StrToIntA"
+      ],
+      "target": "i8lwapi.StrToIntA"
+    },
+    {
+      "ordinal": 824,
+      "names": [
+        "StrToIntExA"
+      ],
+      "target": "i8lwapi.StrToIntExA"
+    },
+    {
+      "ordinal": 825,
+      "names": [
+        "StrToIntExW"
+      ],
+      "target": "i8lwapi.StrToIntExW"
+    },
+    {
+      "ordinal": 826,
+      "names": [
+        "StrToIntW"
+      ],
+      "target": "i8lwapi.StrToIntW"
+    },
+    {
+      "ordinal": 827,
+      "names": [
+        "StrTrimA"
+      ],
+      "target": "i8lwapi.StrTrimA"
+    },
+    {
+      "ordinal": 828,
+      "names": [
+        "StrTrimW"
+      ],
+      "target": "i8lwapi.StrTrimW"
+    },
+    {
+      "ordinal": 829,
+      "names": [
+        "UrlApplySchemeA"
+      ],
+      "target": "i8lwapi.UrlApplySchemeA"
+    },
+    {
+      "ordinal": 830,
+      "names": [
+        "UrlApplySchemeW"
+      ],
+      "target": "i8lwapi.UrlApplySchemeW"
+    },
+    {
+      "ordinal": 831,
+      "names": [
+        "UrlCanonicalizeA"
+      ],
+      "target": "i8lwapi.UrlCanonicalizeA"
+    },
+    {
+      "ordinal": 832,
+      "names": [
+        "UrlCanonicalizeW"
+      ],
+      "target": "i8lwapi.UrlCanonicalizeW"
+    },
+    {
+      "ordinal": 833,
+      "names": [
+        "UrlCombineA"
+      ],
+      "target": "i8lwapi.UrlCombineA"
+    },
+    {
+      "ordinal": 834,
+      "names": [
+        "UrlCombineW"
+      ],
+      "target": "i8lwapi.UrlCombineW"
+    },
+    {
+      "ordinal": 835,
+      "names": [
+        "UrlCompareA"
+      ],
+      "target": "i8lwapi.UrlCompareA"
+    },
+    {
+      "ordinal": 836,
+      "names": [
+        "UrlCompareW"
+      ],
+      "target": "i8lwapi.UrlCompareW"
+    },
+    {
+      "ordinal": 837,
+      "names": [
+        "UrlCreateFromPathA"
+      ],
+      "target": "i8lwapi.UrlCreateFromPathA"
+    },
+    {
+      "ordinal": 838,
+      "names": [
+        "UrlCreateFromPathW"
+      ],
+      "target": "i8lwapi.UrlCreateFromPathW"
+    },
+    {
+      "ordinal": 839,
+      "names": [
+        "UrlEscapeA"
+      ],
+      "target": "i8lwapi.UrlEscapeA"
+    },
+    {
+      "ordinal": 840,
+      "names": [
+        "UrlEscapeW"
+      ],
+      "target": "i8lwapi.UrlEscapeW"
+    },
+    {
+      "ordinal": 841,
+      "names": [
+        "UrlGetLocationA"
+      ],
+      "target": "i8lwapi.UrlGetLocationA"
+    },
+    {
+      "ordinal": 842,
+      "names": [
+        "UrlGetLocationW"
+      ],
+      "target": "i8lwapi.UrlGetLocationW"
+    },
+    {
+      "ordinal": 843,
+      "names": [
+        "UrlGetPartA"
+      ],
+      "target": "i8lwapi.UrlGetPartA"
+    },
+    {
+      "ordinal": 844,
+      "names": [
+        "UrlGetPartW"
+      ],
+      "target": "i8lwapi.UrlGetPartW"
+    },
+    {
+      "ordinal": 845,
+      "names": [
+        "UrlHashA"
+      ],
+      "target": "i8lwapi.UrlHashA"
+    },
+    {
+      "ordinal": 846,
+      "names": [
+        "UrlHashW"
+      ],
+      "target": "i8lwapi.UrlHashW"
+    },
+    {
+      "ordinal": 847,
+      "names": [
+        "UrlIsA"
+      ],
+      "target": "i8lwapi.UrlIsA"
+    },
+    {
+      "ordinal": 848,
+      "names": [
+        "UrlIsNoHistoryA"
+      ],
+      "target": "i8lwapi.UrlIsNoHistoryA"
+    },
+    {
+      "ordinal": 849,
+      "names": [
+        "UrlIsNoHistoryW"
+      ],
+      "target": "i8lwapi.UrlIsNoHistoryW"
+    },
+    {
+      "ordinal": 850,
+      "names": [
+        "UrlIsOpaqueA"
+      ],
+      "target": "i8lwapi.UrlIsOpaqueA"
+    },
+    {
+      "ordinal": 851,
+      "names": [
+        "UrlIsOpaqueW"
+      ],
+      "target": "i8lwapi.UrlIsOpaqueW"
+    },
+    {
+      "ordinal": 852,
+      "names": [
+        "UrlIsW"
+      ],
+      "target": "i8lwapi.UrlIsW"
+    },
+    {
+      "ordinal": 853,
+      "names": [
+        "UrlUnescapeA"
+      ],
+      "target": "i8lwapi.UrlUnescapeA"
+    },
+    {
+      "ordinal": 854,
+      "names": [
+        "UrlUnescapeW"
+      ],
+      "target": "i8lwapi.UrlUnescapeW"
+    },
+    {
+      "ordinal": 855,
+      "names": [
+        "wnsprintfA"
+      ],
+      "target": "i8lwapi.wnsprintfA"
+    },
+    {
+      "ordinal": 856,
+      "names": [
+        "wnsprintfW"
+      ],
+      "target": "i8lwapi.wnsprintfW"
+    },
+    {
+      "ordinal": 857,
+      "names": [
+        "wvnsprintfA"
+      ],
+      "target": "i8lwapi.wvnsprintfA"
+    },
+    {
+      "ordinal": 858,
+      "names": [
+        "wvnsprintfW"
+      ],
+      "target": "i8lwapi.wvnsprintfW"
+    }
+  ]
+}

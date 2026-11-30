@@ -1,0 +1,93 @@
+VISTA UI AND IE8 SAVE FOLLOW-UP - 29 November 2026
+================================================
+
+Current package
+---------------
+dist/IENative-Vista-Test-20261129-r4.zip
+55,266,945 bytes; SHA-256:
+6dc264191c62f5eebd5ed93c4baf6b34cd98b527db7f4adae0c0bdd1479d4a2d
+Extract into a new folder; do not merge it into an older test package.
+
+IE8 Save
+--------
+The user clicked the original local download link, selected Save and completed
+the original file picker on the foreground development-host desktop. The saved
+H:\Downloads2\local-fixture.bin matched all 65,536 fixture bytes, SHA-256:
+f8a38b49873588eea0fa55c178b2ad20a05eb7f3eccf55623323405fdec79fe9
+Evidence: ie8-save-fix/foreground-save-evidence.json and
+ie8-functional/assisted-save-original-05/summary.json.
+This was a user-assisted Save, not a fully automated Save or a Vista Save test.
+
+The previous inactive-desktop failure was in the original activation guard;
+it did not establish a foreground browser saving defect. No activation guard
+was bypassed, no security policy changed and no replacement download UI added.
+Temporary tracing wrappers were removed. The test harness now reports missing
+real foreground interaction explicitly, filters dialogs to its own browser PID,
+and supports --manual-save. Background Save requires an explicit diagnostic
+flag and is excluded from the default functional pass set.
+
+Vista glass and address layout
+------------------------------
+Launcher header paint now preserves zero-alpha background pixels in its DWM
+buffer and renders text/icon alpha, with an opaque non-composed fallback.
+Original navigation theme graphics are retained. Launcher alpha self-checks:
+ie8-save-fix/launcher-glass-check.txt.
+
+On real Vista, the IE7/8 version adapters now return Vista rather than XP,
+enabling the original browser Vista broker/glass path. Later hosts keep the
+existing XP path. The existing native navigation rebar sizing correction is
+also applied on Vista, restoring space for the original address band.
+Snapshot flags and icon checks now account for APIs absent on Vista.
+The user confirmed that all glass effects work in r2; the address bar also
+appeared normally in the Vista observation. Comprehensive Vista behavior is
+not yet verified. Start-XP-fallback.cmd provides a process-local comparison.
+
+Small Back-button crop
+---------------------
+After r2 the user reported a slight flat crop on the left of IE7/8 Back.
+r3 adds a real-Vista-only travel-band correction: prevent a negative child
+x position and clear a negative first-button toolbar indent when present.
+The original button, graphics, browser interface and engine remain in use.
+Check-Vista-UI.cmd records native travel/rebar bounds at both tested widths.
+The user confirmed that r3 fixed the Back edge, but reported slight clipping
+of the address bar. r4 records the original negative travel inset once per
+window and adds that amount to the fixed rebar band width before maximizing
+the address band. This reserves the space consumed by moving the original
+travel child right, keeping both controls and avoiding repeated size growth.
+ADDRESS_LEADING_GAP diagnostics now report travel-right and address-left.
+The user subsequently confirmed that both the Back button and address bar
+look correct on Vista in IE7 and IE8 with r4. Development-host tests exercise
+the preserved XP path; the Vista visual result is user-reported evidence.
+
+Build and regression checks
+---------------------------
+MSVC v141 Win32 Release, static CRT, API target 0x0600, subsystem 6.0.
+Build and checker logs are in ie8-save-fix/r3-build.log and r3-checker-build.log.
+All ten exact-r3-package tests passed without a debugger on Windows 10 19044:
+IE6/7/8 strict local pages and launcher checks, IE8 navigation, independent
+tabs, 200 refreshes, cancellation followed by navigation. IE7/8 launcher tests
+include native layout/paint/search/icon assertions. Native-server fixture bytes
+and 404 responses were checked. Evidence: vista-r3-qa-20261129/summary.json.
+The packager checks x86 OS/subsystem <=6.0 headers and ZIP CRCs; the QA tool
+also checks package file hashes after testing. This is not a complete Vista
+import audit or a guarantee for arbitrary websites, TLS or long-running use.
+
+r4 follow-up: the targeted v141 build passed (ie8-save-fix/r4-build.log).
+All ten exact-r4-package checks also passed, including 200 refreshes and
+cancellation followed by navigation; the final manifest hash check passed.
+Evidence: vista-r4-qa-20261129/summary.json. IE7/8 UI logs record a two-pixel
+leading gap on the development-host XP path at both tested widths. The Vista
+path's Back/address appearance was then confirmed by the user. Only four compatibility forwarders,
+IENormalTest and the package manifest differ from r3; browser executables and
+engine DLLs are identical. See ie8-save-fix/r4-package-changes.json.
+
+Preservation
+------------
+Original extracted payloads, live private runtimes, earlier packages and full
+recovery checkpoints are retained. Four new IE7/8 compatibility forwarders are
+overlaid only in the new portable package. Engine DLLs and original resources
+are preserved. No system DLL replacement or global COM registration is used.
+There is still no Git repository; checkpoint manifests provide file evidence.
+The initial RECOVERY.txt remains a historical assessment; this file supersedes
+its old Vista/Save status. See ie8-save-fix/preservation-final.json for hashes
+and the separate ie-native-vista-save-fix-20261129 source/report checkpoint.

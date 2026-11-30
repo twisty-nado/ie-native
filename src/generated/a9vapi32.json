@@ -1,0 +1,6030 @@
+{
+  "library": "a9vapi32",
+  "exports": [
+    {
+      "ordinal": 1000,
+      "names": [],
+      "target": "advapi32.#1000"
+    },
+    {
+      "ordinal": 1001,
+      "names": [
+        "I_ScGetCurrentGroupStateW"
+      ],
+      "target": "advapi32.I_ScGetCurrentGroupStateW"
+    },
+    {
+      "ordinal": 1002,
+      "names": [
+        "A_SHAFinal"
+      ],
+      "target": "advapi32.A_SHAFinal"
+    },
+    {
+      "ordinal": 1003,
+      "names": [
+        "A_SHAInit"
+      ],
+      "target": "advapi32.A_SHAInit"
+    },
+    {
+      "ordinal": 1004,
+      "names": [
+        "A_SHAUpdate"
+      ],
+      "target": "advapi32.A_SHAUpdate"
+    },
+    {
+      "ordinal": 1005,
+      "names": [
+        "AbortSystemShutdownA"
+      ],
+      "target": "advapi32.AbortSystemShutdownA"
+    },
+    {
+      "ordinal": 1006,
+      "names": [
+        "AbortSystemShutdownW"
+      ],
+      "target": "advapi32.AbortSystemShutdownW"
+    },
+    {
+      "ordinal": 1007,
+      "names": [
+        "AccessCheck"
+      ],
+      "target": "advapi32.AccessCheck"
+    },
+    {
+      "ordinal": 1008,
+      "names": [
+        "AccessCheckAndAuditAlarmA"
+      ],
+      "target": "advapi32.AccessCheckAndAuditAlarmA"
+    },
+    {
+      "ordinal": 1009,
+      "names": [
+        "AccessCheckAndAuditAlarmW"
+      ],
+      "target": "advapi32.AccessCheckAndAuditAlarmW"
+    },
+    {
+      "ordinal": 1010,
+      "names": [
+        "AccessCheckByType"
+      ],
+      "target": "advapi32.AccessCheckByType"
+    },
+    {
+      "ordinal": 1011,
+      "names": [
+        "AccessCheckByTypeAndAuditAlarmA"
+      ],
+      "target": "advapi32.AccessCheckByTypeAndAuditAlarmA"
+    },
+    {
+      "ordinal": 1012,
+      "names": [
+        "AccessCheckByTypeAndAuditAlarmW"
+      ],
+      "target": "advapi32.AccessCheckByTypeAndAuditAlarmW"
+    },
+    {
+      "ordinal": 1013,
+      "names": [
+        "AccessCheckByTypeResultList"
+      ],
+      "target": "advapi32.AccessCheckByTypeResultList"
+    },
+    {
+      "ordinal": 1014,
+      "names": [
+        "AccessCheckByTypeResultListAndAuditAlarmA"
+      ],
+      "target": "advapi32.AccessCheckByTypeResultListAndAuditAlarmA"
+    },
+    {
+      "ordinal": 1015,
+      "names": [
+        "AccessCheckByTypeResultListAndAuditAlarmByHandleA"
+      ],
+      "target": "advapi32.AccessCheckByTypeResultListAndAuditAlarmByHandleA"
+    },
+    {
+      "ordinal": 1016,
+      "names": [
+        "AccessCheckByTypeResultListAndAuditAlarmByHandleW"
+      ],
+      "target": "advapi32.AccessCheckByTypeResultListAndAuditAlarmByHandleW"
+    },
+    {
+      "ordinal": 1017,
+      "names": [
+        "AccessCheckByTypeResultListAndAuditAlarmW"
+      ],
+      "target": "advapi32.AccessCheckByTypeResultListAndAuditAlarmW"
+    },
+    {
+      "ordinal": 1018,
+      "names": [
+        "AddAccessAllowedAce"
+      ],
+      "target": "advapi32.AddAccessAllowedAce"
+    },
+    {
+      "ordinal": 1019,
+      "names": [
+        "AddAccessAllowedAceEx"
+      ],
+      "target": "advapi32.AddAccessAllowedAceEx"
+    },
+    {
+      "ordinal": 1020,
+      "names": [
+        "AddAccessAllowedObjectAce"
+      ],
+      "target": "advapi32.AddAccessAllowedObjectAce"
+    },
+    {
+      "ordinal": 1021,
+      "names": [
+        "AddAccessDeniedAce"
+      ],
+      "target": "advapi32.AddAccessDeniedAce"
+    },
+    {
+      "ordinal": 1022,
+      "names": [
+        "AddAccessDeniedAceEx"
+      ],
+      "target": "advapi32.AddAccessDeniedAceEx"
+    },
+    {
+      "ordinal": 1023,
+      "names": [
+        "AddAccessDeniedObjectAce"
+      ],
+      "target": "advapi32.AddAccessDeniedObjectAce"
+    },
+    {
+      "ordinal": 1024,
+      "names": [
+        "AddAce"
+      ],
+      "target": "advapi32.AddAce"
+    },
+    {
+      "ordinal": 1025,
+      "names": [
+        "AddAuditAccessAce"
+      ],
+      "target": "advapi32.AddAuditAccessAce"
+    },
+    {
+      "ordinal": 1026,
+      "names": [
+        "AddAuditAccessAceEx"
+      ],
+      "target": "advapi32.AddAuditAccessAceEx"
+    },
+    {
+      "ordinal": 1027,
+      "names": [
+        "AddAuditAccessObjectAce"
+      ],
+      "target": "advapi32.AddAuditAccessObjectAce"
+    },
+    {
+      "ordinal": 1028,
+      "names": [
+        "AddConditionalAce"
+      ],
+      "target": "advapi32.AddConditionalAce"
+    },
+    {
+      "ordinal": 1029,
+      "names": [
+        "AddMandatoryAce"
+      ],
+      "target": "advapi32.AddMandatoryAce"
+    },
+    {
+      "ordinal": 1030,
+      "names": [
+        "AddUsersToEncryptedFile"
+      ],
+      "target": "advapi32.AddUsersToEncryptedFile"
+    },
+    {
+      "ordinal": 1031,
+      "names": [
+        "AddUsersToEncryptedFileEx"
+      ],
+      "target": "advapi32.AddUsersToEncryptedFileEx"
+    },
+    {
+      "ordinal": 1032,
+      "names": [
+        "AdjustTokenGroups"
+      ],
+      "target": "advapi32.AdjustTokenGroups"
+    },
+    {
+      "ordinal": 1033,
+      "names": [
+        "AdjustTokenPrivileges"
+      ],
+      "target": "advapi32.AdjustTokenPrivileges"
+    },
+    {
+      "ordinal": 1034,
+      "names": [
+        "AllocateAndInitializeSid"
+      ],
+      "target": "advapi32.AllocateAndInitializeSid"
+    },
+    {
+      "ordinal": 1035,
+      "names": [
+        "AllocateLocallyUniqueId"
+      ],
+      "target": "advapi32.AllocateLocallyUniqueId"
+    },
+    {
+      "ordinal": 1036,
+      "names": [
+        "AreAllAccessesGranted"
+      ],
+      "target": "advapi32.AreAllAccessesGranted"
+    },
+    {
+      "ordinal": 1037,
+      "names": [
+        "AreAnyAccessesGranted"
+      ],
+      "target": "advapi32.AreAnyAccessesGranted"
+    },
+    {
+      "ordinal": 1038,
+      "names": [
+        "AuditComputeEffectivePolicyBySid"
+      ],
+      "target": "advapi32.AuditComputeEffectivePolicyBySid"
+    },
+    {
+      "ordinal": 1039,
+      "names": [
+        "AuditComputeEffectivePolicyByToken"
+      ],
+      "target": "advapi32.AuditComputeEffectivePolicyByToken"
+    },
+    {
+      "ordinal": 1040,
+      "names": [
+        "AuditEnumerateCategories"
+      ],
+      "target": "advapi32.AuditEnumerateCategories"
+    },
+    {
+      "ordinal": 1041,
+      "names": [
+        "AuditEnumeratePerUserPolicy"
+      ],
+      "target": "advapi32.AuditEnumeratePerUserPolicy"
+    },
+    {
+      "ordinal": 1042,
+      "names": [
+        "AuditEnumerateSubCategories"
+      ],
+      "target": "advapi32.AuditEnumerateSubCategories"
+    },
+    {
+      "ordinal": 1043,
+      "names": [
+        "AuditFree"
+      ],
+      "target": "advapi32.AuditFree"
+    },
+    {
+      "ordinal": 1044,
+      "names": [
+        "AuditLookupCategoryGuidFromCategoryId"
+      ],
+      "target": "advapi32.AuditLookupCategoryGuidFromCategoryId"
+    },
+    {
+      "ordinal": 1045,
+      "names": [
+        "AuditLookupCategoryIdFromCategoryGuid"
+      ],
+      "target": "advapi32.AuditLookupCategoryIdFromCategoryGuid"
+    },
+    {
+      "ordinal": 1046,
+      "names": [
+        "AuditLookupCategoryNameA"
+      ],
+      "target": "advapi32.AuditLookupCategoryNameA"
+    },
+    {
+      "ordinal": 1047,
+      "names": [
+        "AuditLookupCategoryNameW"
+      ],
+      "target": "advapi32.AuditLookupCategoryNameW"
+    },
+    {
+      "ordinal": 1048,
+      "names": [
+        "AuditLookupSubCategoryNameA"
+      ],
+      "target": "advapi32.AuditLookupSubCategoryNameA"
+    },
+    {
+      "ordinal": 1049,
+      "names": [
+        "AuditLookupSubCategoryNameW"
+      ],
+      "target": "advapi32.AuditLookupSubCategoryNameW"
+    },
+    {
+      "ordinal": 1050,
+      "names": [
+        "AuditQueryGlobalSaclA"
+      ],
+      "target": "advapi32.AuditQueryGlobalSaclA"
+    },
+    {
+      "ordinal": 1051,
+      "names": [
+        "AuditQueryGlobalSaclW"
+      ],
+      "target": "advapi32.AuditQueryGlobalSaclW"
+    },
+    {
+      "ordinal": 1052,
+      "names": [
+        "AuditQueryPerUserPolicy"
+      ],
+      "target": "advapi32.AuditQueryPerUserPolicy"
+    },
+    {
+      "ordinal": 1053,
+      "names": [
+        "AuditQuerySecurity"
+      ],
+      "target": "advapi32.AuditQuerySecurity"
+    },
+    {
+      "ordinal": 1054,
+      "names": [
+        "AuditQuerySystemPolicy"
+      ],
+      "target": "advapi32.AuditQuerySystemPolicy"
+    },
+    {
+      "ordinal": 1055,
+      "names": [
+        "AuditSetGlobalSaclA"
+      ],
+      "target": "advapi32.AuditSetGlobalSaclA"
+    },
+    {
+      "ordinal": 1056,
+      "names": [
+        "AuditSetGlobalSaclW"
+      ],
+      "target": "advapi32.AuditSetGlobalSaclW"
+    },
+    {
+      "ordinal": 1057,
+      "names": [
+        "AuditSetPerUserPolicy"
+      ],
+      "target": "advapi32.AuditSetPerUserPolicy"
+    },
+    {
+      "ordinal": 1058,
+      "names": [
+        "AuditSetSecurity"
+      ],
+      "target": "advapi32.AuditSetSecurity"
+    },
+    {
+      "ordinal": 1059,
+      "names": [
+        "AuditSetSystemPolicy"
+      ],
+      "target": "advapi32.AuditSetSystemPolicy"
+    },
+    {
+      "ordinal": 1060,
+      "names": [
+        "BackupEventLogA"
+      ],
+      "target": "advapi32.BackupEventLogA"
+    },
+    {
+      "ordinal": 1061,
+      "names": [
+        "BackupEventLogW"
+      ],
+      "target": "advapi32.BackupEventLogW"
+    },
+    {
+      "ordinal": 1062,
+      "names": [
+        "BaseRegCloseKey"
+      ],
+      "target": "advapi32.BaseRegCloseKey"
+    },
+    {
+      "ordinal": 1063,
+      "names": [
+        "BaseRegCreateKey"
+      ],
+      "target": "advapi32.BaseRegCreateKey"
+    },
+    {
+      "ordinal": 1064,
+      "names": [
+        "BaseRegDeleteKeyEx"
+      ],
+      "target": "advapi32.BaseRegDeleteKeyEx"
+    },
+    {
+      "ordinal": 1065,
+      "names": [
+        "BaseRegDeleteValue"
+      ],
+      "target": "advapi32.BaseRegDeleteValue"
+    },
+    {
+      "ordinal": 1066,
+      "names": [
+        "BaseRegFlushKey"
+      ],
+      "target": "advapi32.BaseRegFlushKey"
+    },
+    {
+      "ordinal": 1067,
+      "names": [
+        "BaseRegGetVersion"
+      ],
+      "target": "advapi32.BaseRegGetVersion"
+    },
+    {
+      "ordinal": 1068,
+      "names": [
+        "BaseRegLoadKey"
+      ],
+      "target": "advapi32.BaseRegLoadKey"
+    },
+    {
+      "ordinal": 1069,
+      "names": [
+        "BaseRegOpenKey"
+      ],
+      "target": "advapi32.BaseRegOpenKey"
+    },
+    {
+      "ordinal": 1070,
+      "names": [
+        "BaseRegRestoreKey"
+      ],
+      "target": "advapi32.BaseRegRestoreKey"
+    },
+    {
+      "ordinal": 1071,
+      "names": [
+        "BaseRegSaveKeyEx"
+      ],
+      "target": "advapi32.BaseRegSaveKeyEx"
+    },
+    {
+      "ordinal": 1072,
+      "names": [
+        "BaseRegSetKeySecurity"
+      ],
+      "target": "advapi32.BaseRegSetKeySecurity"
+    },
+    {
+      "ordinal": 1073,
+      "names": [
+        "BaseRegSetValue"
+      ],
+      "target": "advapi32.BaseRegSetValue"
+    },
+    {
+      "ordinal": 1074,
+      "names": [
+        "BaseRegUnLoadKey"
+      ],
+      "target": "advapi32.BaseRegUnLoadKey"
+    },
+    {
+      "ordinal": 1075,
+      "names": [
+        "BuildExplicitAccessWithNameA"
+      ],
+      "target": "advapi32.BuildExplicitAccessWithNameA"
+    },
+    {
+      "ordinal": 1076,
+      "names": [
+        "BuildExplicitAccessWithNameW"
+      ],
+      "target": "advapi32.BuildExplicitAccessWithNameW"
+    },
+    {
+      "ordinal": 1077,
+      "names": [
+        "BuildImpersonateExplicitAccessWithNameA"
+      ],
+      "target": "advapi32.BuildImpersonateExplicitAccessWithNameA"
+    },
+    {
+      "ordinal": 1078,
+      "names": [
+        "BuildImpersonateExplicitAccessWithNameW"
+      ],
+      "target": "advapi32.BuildImpersonateExplicitAccessWithNameW"
+    },
+    {
+      "ordinal": 1079,
+      "names": [
+        "BuildImpersonateTrusteeA"
+      ],
+      "target": "advapi32.BuildImpersonateTrusteeA"
+    },
+    {
+      "ordinal": 1080,
+      "names": [
+        "BuildImpersonateTrusteeW"
+      ],
+      "target": "advapi32.BuildImpersonateTrusteeW"
+    },
+    {
+      "ordinal": 1081,
+      "names": [
+        "BuildSecurityDescriptorA"
+      ],
+      "target": "advapi32.BuildSecurityDescriptorA"
+    },
+    {
+      "ordinal": 1082,
+      "names": [
+        "BuildSecurityDescriptorW"
+      ],
+      "target": "advapi32.BuildSecurityDescriptorW"
+    },
+    {
+      "ordinal": 1083,
+      "names": [
+        "BuildTrusteeWithNameA"
+      ],
+      "target": "advapi32.BuildTrusteeWithNameA"
+    },
+    {
+      "ordinal": 1084,
+      "names": [
+        "BuildTrusteeWithNameW"
+      ],
+      "target": "advapi32.BuildTrusteeWithNameW"
+    },
+    {
+      "ordinal": 1085,
+      "names": [
+        "BuildTrusteeWithObjectsAndNameA"
+      ],
+      "target": "advapi32.BuildTrusteeWithObjectsAndNameA"
+    },
+    {
+      "ordinal": 1086,
+      "names": [
+        "BuildTrusteeWithObjectsAndNameW"
+      ],
+      "target": "advapi32.BuildTrusteeWithObjectsAndNameW"
+    },
+    {
+      "ordinal": 1087,
+      "names": [
+        "BuildTrusteeWithObjectsAndSidA"
+      ],
+      "target": "advapi32.BuildTrusteeWithObjectsAndSidA"
+    },
+    {
+      "ordinal": 1088,
+      "names": [
+        "BuildTrusteeWithObjectsAndSidW"
+      ],
+      "target": "advapi32.BuildTrusteeWithObjectsAndSidW"
+    },
+    {
+      "ordinal": 1089,
+      "names": [
+        "BuildTrusteeWithSidA"
+      ],
+      "target": "advapi32.BuildTrusteeWithSidA"
+    },
+    {
+      "ordinal": 1090,
+      "names": [
+        "BuildTrusteeWithSidW"
+      ],
+      "target": "advapi32.BuildTrusteeWithSidW"
+    },
+    {
+      "ordinal": 1091,
+      "names": [
+        "CancelOverlappedAccess"
+      ],
+      "target": "advapi32.CancelOverlappedAccess"
+    },
+    {
+      "ordinal": 1092,
+      "names": [
+        "ChangeServiceConfig2A"
+      ],
+      "target": "advapi32.ChangeServiceConfig2A"
+    },
+    {
+      "ordinal": 1093,
+      "names": [
+        "ChangeServiceConfig2W"
+      ],
+      "target": "advapi32.ChangeServiceConfig2W"
+    },
+    {
+      "ordinal": 1094,
+      "names": [
+        "ChangeServiceConfigA"
+      ],
+      "target": "advapi32.ChangeServiceConfigA"
+    },
+    {
+      "ordinal": 1095,
+      "names": [
+        "ChangeServiceConfigW"
+      ],
+      "target": "advapi32.ChangeServiceConfigW"
+    },
+    {
+      "ordinal": 1096,
+      "names": [
+        "CheckForHiberboot"
+      ],
+      "target": "advapi32.CheckForHiberboot"
+    },
+    {
+      "ordinal": 1097,
+      "names": [
+        "CheckTokenMembership"
+      ],
+      "target": "advapi32.CheckTokenMembership"
+    },
+    {
+      "ordinal": 1098,
+      "names": [
+        "ClearEventLogA"
+      ],
+      "target": "advapi32.ClearEventLogA"
+    },
+    {
+      "ordinal": 1099,
+      "names": [
+        "ClearEventLogW"
+      ],
+      "target": "advapi32.ClearEventLogW"
+    },
+    {
+      "ordinal": 1100,
+      "names": [
+        "CloseCodeAuthzLevel"
+      ],
+      "target": "advapi32.CloseCodeAuthzLevel"
+    },
+    {
+      "ordinal": 1101,
+      "names": [
+        "CloseEncryptedFileRaw"
+      ],
+      "target": "advapi32.CloseEncryptedFileRaw"
+    },
+    {
+      "ordinal": 1102,
+      "names": [
+        "CloseEventLog"
+      ],
+      "target": "advapi32.CloseEventLog"
+    },
+    {
+      "ordinal": 1103,
+      "names": [
+        "CloseServiceHandle"
+      ],
+      "target": "advapi32.CloseServiceHandle"
+    },
+    {
+      "ordinal": 1104,
+      "names": [
+        "CloseThreadWaitChainSession"
+      ],
+      "target": "advapi32.CloseThreadWaitChainSession"
+    },
+    {
+      "ordinal": 1105,
+      "names": [
+        "CloseTrace"
+      ],
+      "target": "advapi32.CloseTrace"
+    },
+    {
+      "ordinal": 1106,
+      "names": [
+        "CommandLineFromMsiDescriptor"
+      ],
+      "target": "advapi32.CommandLineFromMsiDescriptor"
+    },
+    {
+      "ordinal": 1107,
+      "names": [
+        "ComputeAccessTokenFromCodeAuthzLevel"
+      ],
+      "target": "advapi32.ComputeAccessTokenFromCodeAuthzLevel"
+    },
+    {
+      "ordinal": 1108,
+      "names": [
+        "ControlService"
+      ],
+      "target": "advapi32.ControlService"
+    },
+    {
+      "ordinal": 1109,
+      "names": [
+        "ControlServiceExA"
+      ],
+      "target": "advapi32.ControlServiceExA"
+    },
+    {
+      "ordinal": 1110,
+      "names": [
+        "ControlServiceExW"
+      ],
+      "target": "advapi32.ControlServiceExW"
+    },
+    {
+      "ordinal": 1111,
+      "names": [
+        "ControlTraceA"
+      ],
+      "target": "advapi32.ControlTraceA"
+    },
+    {
+      "ordinal": 1112,
+      "names": [
+        "ControlTraceW"
+      ],
+      "target": "advapi32.ControlTraceW"
+    },
+    {
+      "ordinal": 1113,
+      "names": [
+        "ConvertAccessToSecurityDescriptorA"
+      ],
+      "target": "advapi32.ConvertAccessToSecurityDescriptorA"
+    },
+    {
+      "ordinal": 1114,
+      "names": [
+        "ConvertAccessToSecurityDescriptorW"
+      ],
+      "target": "advapi32.ConvertAccessToSecurityDescriptorW"
+    },
+    {
+      "ordinal": 1115,
+      "names": [
+        "ConvertSDToStringSDDomainW"
+      ],
+      "target": "advapi32.ConvertSDToStringSDDomainW"
+    },
+    {
+      "ordinal": 1116,
+      "names": [
+        "ConvertSDToStringSDRootDomainA"
+      ],
+      "target": "advapi32.ConvertSDToStringSDRootDomainA"
+    },
+    {
+      "ordinal": 1117,
+      "names": [
+        "ConvertSDToStringSDRootDomainW"
+      ],
+      "target": "advapi32.ConvertSDToStringSDRootDomainW"
+    },
+    {
+      "ordinal": 1118,
+      "names": [
+        "ConvertSecurityDescriptorToAccessA"
+      ],
+      "target": "advapi32.ConvertSecurityDescriptorToAccessA"
+    },
+    {
+      "ordinal": 1119,
+      "names": [
+        "ConvertSecurityDescriptorToAccessNamedA"
+      ],
+      "target": "advapi32.ConvertSecurityDescriptorToAccessNamedA"
+    },
+    {
+      "ordinal": 1120,
+      "names": [
+        "ConvertSecurityDescriptorToAccessNamedW"
+      ],
+      "target": "advapi32.ConvertSecurityDescriptorToAccessNamedW"
+    },
+    {
+      "ordinal": 1121,
+      "names": [
+        "ConvertSecurityDescriptorToAccessW"
+      ],
+      "target": "advapi32.ConvertSecurityDescriptorToAccessW"
+    },
+    {
+      "ordinal": 1122,
+      "names": [
+        "ConvertSecurityDescriptorToStringSecurityDescriptorA"
+      ],
+      "target": "advapi32.ConvertSecurityDescriptorToStringSecurityDescriptorA"
+    },
+    {
+      "ordinal": 1123,
+      "names": [
+        "ConvertSecurityDescriptorToStringSecurityDescriptorW"
+      ],
+      "target": "advapi32.ConvertSecurityDescriptorToStringSecurityDescriptorW"
+    },
+    {
+      "ordinal": 1124,
+      "names": [
+        "ConvertSidToStringSidA"
+      ],
+      "target": "advapi32.ConvertSidToStringSidA"
+    },
+    {
+      "ordinal": 1125,
+      "names": [
+        "ConvertSidToStringSidW"
+      ],
+      "target": "advapi32.ConvertSidToStringSidW"
+    },
+    {
+      "ordinal": 1126,
+      "names": [
+        "ConvertStringSDToSDDomainA"
+      ],
+      "target": "advapi32.ConvertStringSDToSDDomainA"
+    },
+    {
+      "ordinal": 1127,
+      "names": [
+        "ConvertStringSDToSDDomainW"
+      ],
+      "target": "advapi32.ConvertStringSDToSDDomainW"
+    },
+    {
+      "ordinal": 1128,
+      "names": [
+        "ConvertStringSDToSDRootDomainA"
+      ],
+      "target": "advapi32.ConvertStringSDToSDRootDomainA"
+    },
+    {
+      "ordinal": 1129,
+      "names": [
+        "ConvertStringSDToSDRootDomainW"
+      ],
+      "target": "advapi32.ConvertStringSDToSDRootDomainW"
+    },
+    {
+      "ordinal": 1130,
+      "names": [
+        "ConvertStringSecurityDescriptorToSecurityDescriptorA"
+      ],
+      "target": "advapi32.ConvertStringSecurityDescriptorToSecurityDescriptorA"
+    },
+    {
+      "ordinal": 1131,
+      "names": [
+        "ConvertStringSecurityDescriptorToSecurityDescriptorW"
+      ],
+      "target": "advapi32.ConvertStringSecurityDescriptorToSecurityDescriptorW"
+    },
+    {
+      "ordinal": 1132,
+      "names": [
+        "ConvertStringSidToSidA"
+      ],
+      "target": "advapi32.ConvertStringSidToSidA"
+    },
+    {
+      "ordinal": 1133,
+      "names": [
+        "ConvertStringSidToSidW"
+      ],
+      "target": "advapi32.ConvertStringSidToSidW"
+    },
+    {
+      "ordinal": 1134,
+      "names": [
+        "ConvertToAutoInheritPrivateObjectSecurity"
+      ],
+      "target": "advapi32.ConvertToAutoInheritPrivateObjectSecurity"
+    },
+    {
+      "ordinal": 1135,
+      "names": [
+        "CopySid"
+      ],
+      "target": "advapi32.CopySid"
+    },
+    {
+      "ordinal": 1136,
+      "names": [
+        "CreateCodeAuthzLevel"
+      ],
+      "target": "advapi32.CreateCodeAuthzLevel"
+    },
+    {
+      "ordinal": 1137,
+      "names": [
+        "CreatePrivateObjectSecurity"
+      ],
+      "target": "advapi32.CreatePrivateObjectSecurity"
+    },
+    {
+      "ordinal": 1138,
+      "names": [
+        "CreatePrivateObjectSecurityEx"
+      ],
+      "target": "advapi32.CreatePrivateObjectSecurityEx"
+    },
+    {
+      "ordinal": 1139,
+      "names": [
+        "CreatePrivateObjectSecurityWithMultipleInheritance"
+      ],
+      "target": "advapi32.CreatePrivateObjectSecurityWithMultipleInheritance"
+    },
+    {
+      "ordinal": 1140,
+      "names": [
+        "CreateProcessAsUserA"
+      ],
+      "target": "advapi32.CreateProcessAsUserA"
+    },
+    {
+      "ordinal": 1141,
+      "names": [
+        "CreateProcessAsUserW"
+      ],
+      "target": "advapi32.CreateProcessAsUserW"
+    },
+    {
+      "ordinal": 1142,
+      "names": [
+        "CreateProcessWithLogonW"
+      ],
+      "target": "advapi32.CreateProcessWithLogonW"
+    },
+    {
+      "ordinal": 1143,
+      "names": [
+        "CreateProcessWithTokenW"
+      ],
+      "target": "advapi32.CreateProcessWithTokenW"
+    },
+    {
+      "ordinal": 1144,
+      "names": [
+        "CreateRestrictedToken"
+      ],
+      "target": "advapi32.CreateRestrictedToken"
+    },
+    {
+      "ordinal": 1145,
+      "names": [
+        "CreateServiceA"
+      ],
+      "target": "advapi32.CreateServiceA"
+    },
+    {
+      "ordinal": 1146,
+      "names": [
+        "CreateServiceEx"
+      ],
+      "target": "advapi32.CreateServiceEx"
+    },
+    {
+      "ordinal": 1147,
+      "names": [
+        "CreateServiceW"
+      ],
+      "target": "advapi32.CreateServiceW"
+    },
+    {
+      "ordinal": 1148,
+      "names": [
+        "CreateTraceInstanceId"
+      ],
+      "target": "advapi32.CreateTraceInstanceId"
+    },
+    {
+      "ordinal": 1149,
+      "names": [
+        "CreateWellKnownSid"
+      ],
+      "target": "advapi32.CreateWellKnownSid"
+    },
+    {
+      "ordinal": 1150,
+      "names": [
+        "CredBackupCredentials"
+      ],
+      "target": "advapi32.CredBackupCredentials"
+    },
+    {
+      "ordinal": 1151,
+      "names": [
+        "CredDeleteA"
+      ],
+      "target": "advapi32.CredDeleteA"
+    },
+    {
+      "ordinal": 1152,
+      "names": [
+        "CredDeleteW"
+      ],
+      "target": "advapi32.CredDeleteW"
+    },
+    {
+      "ordinal": 1153,
+      "names": [
+        "CredEncryptAndMarshalBinaryBlob"
+      ],
+      "target": "advapi32.CredEncryptAndMarshalBinaryBlob"
+    },
+    {
+      "ordinal": 1154,
+      "names": [
+        "CredEnumerateA"
+      ],
+      "target": "advapi32.CredEnumerateA"
+    },
+    {
+      "ordinal": 1155,
+      "names": [
+        "CredEnumerateW"
+      ],
+      "target": "advapi32.CredEnumerateW"
+    },
+    {
+      "ordinal": 1156,
+      "names": [
+        "CredFindBestCredentialA"
+      ],
+      "target": "advapi32.CredFindBestCredentialA"
+    },
+    {
+      "ordinal": 1157,
+      "names": [
+        "CredFindBestCredentialW"
+      ],
+      "target": "advapi32.CredFindBestCredentialW"
+    },
+    {
+      "ordinal": 1158,
+      "names": [
+        "CredFree"
+      ],
+      "target": "advapi32.CredFree"
+    },
+    {
+      "ordinal": 1159,
+      "names": [
+        "CredGetSessionTypes"
+      ],
+      "target": "advapi32.CredGetSessionTypes"
+    },
+    {
+      "ordinal": 1160,
+      "names": [
+        "CredGetTargetInfoA"
+      ],
+      "target": "advapi32.CredGetTargetInfoA"
+    },
+    {
+      "ordinal": 1161,
+      "names": [
+        "CredGetTargetInfoW"
+      ],
+      "target": "advapi32.CredGetTargetInfoW"
+    },
+    {
+      "ordinal": 1162,
+      "names": [
+        "CredIsMarshaledCredentialA"
+      ],
+      "target": "advapi32.CredIsMarshaledCredentialA"
+    },
+    {
+      "ordinal": 1163,
+      "names": [
+        "CredIsMarshaledCredentialW"
+      ],
+      "target": "advapi32.CredIsMarshaledCredentialW"
+    },
+    {
+      "ordinal": 1164,
+      "names": [
+        "CredIsProtectedA"
+      ],
+      "target": "advapi32.CredIsProtectedA"
+    },
+    {
+      "ordinal": 1165,
+      "names": [
+        "CredIsProtectedW"
+      ],
+      "target": "advapi32.CredIsProtectedW"
+    },
+    {
+      "ordinal": 1166,
+      "names": [
+        "CredMarshalCredentialA"
+      ],
+      "target": "advapi32.CredMarshalCredentialA"
+    },
+    {
+      "ordinal": 1167,
+      "names": [
+        "CredMarshalCredentialW"
+      ],
+      "target": "advapi32.CredMarshalCredentialW"
+    },
+    {
+      "ordinal": 1168,
+      "names": [
+        "CredProfileLoaded"
+      ],
+      "target": "advapi32.CredProfileLoaded"
+    },
+    {
+      "ordinal": 1169,
+      "names": [
+        "CredProfileLoadedEx"
+      ],
+      "target": "advapi32.CredProfileLoadedEx"
+    },
+    {
+      "ordinal": 1170,
+      "names": [
+        "CredProfileUnloaded"
+      ],
+      "target": "advapi32.CredProfileUnloaded"
+    },
+    {
+      "ordinal": 1171,
+      "names": [
+        "CredProtectA"
+      ],
+      "target": "advapi32.CredProtectA"
+    },
+    {
+      "ordinal": 1172,
+      "names": [
+        "CredProtectW"
+      ],
+      "target": "advapi32.CredProtectW"
+    },
+    {
+      "ordinal": 1173,
+      "names": [
+        "CredReadA"
+      ],
+      "target": "advapi32.CredReadA"
+    },
+    {
+      "ordinal": 1174,
+      "names": [
+        "CredReadByTokenHandle"
+      ],
+      "target": "advapi32.CredReadByTokenHandle"
+    },
+    {
+      "ordinal": 1175,
+      "names": [
+        "CredReadDomainCredentialsA"
+      ],
+      "target": "advapi32.CredReadDomainCredentialsA"
+    },
+    {
+      "ordinal": 1176,
+      "names": [
+        "CredReadDomainCredentialsW"
+      ],
+      "target": "advapi32.CredReadDomainCredentialsW"
+    },
+    {
+      "ordinal": 1177,
+      "names": [
+        "CredReadW"
+      ],
+      "target": "advapi32.CredReadW"
+    },
+    {
+      "ordinal": 1178,
+      "names": [
+        "CredRenameA"
+      ],
+      "target": "advapi32.CredRenameA"
+    },
+    {
+      "ordinal": 1179,
+      "names": [
+        "CredRenameW"
+      ],
+      "target": "advapi32.CredRenameW"
+    },
+    {
+      "ordinal": 1180,
+      "names": [
+        "CredRestoreCredentials"
+      ],
+      "target": "advapi32.CredRestoreCredentials"
+    },
+    {
+      "ordinal": 1181,
+      "names": [
+        "CredUnmarshalCredentialA"
+      ],
+      "target": "advapi32.CredUnmarshalCredentialA"
+    },
+    {
+      "ordinal": 1182,
+      "names": [
+        "CredUnmarshalCredentialW"
+      ],
+      "target": "advapi32.CredUnmarshalCredentialW"
+    },
+    {
+      "ordinal": 1183,
+      "names": [
+        "CredUnprotectA"
+      ],
+      "target": "advapi32.CredUnprotectA"
+    },
+    {
+      "ordinal": 1184,
+      "names": [
+        "CredUnprotectW"
+      ],
+      "target": "advapi32.CredUnprotectW"
+    },
+    {
+      "ordinal": 1185,
+      "names": [
+        "CredWriteA"
+      ],
+      "target": "advapi32.CredWriteA"
+    },
+    {
+      "ordinal": 1186,
+      "names": [
+        "CredWriteDomainCredentialsA"
+      ],
+      "target": "advapi32.CredWriteDomainCredentialsA"
+    },
+    {
+      "ordinal": 1187,
+      "names": [
+        "CredWriteDomainCredentialsW"
+      ],
+      "target": "advapi32.CredWriteDomainCredentialsW"
+    },
+    {
+      "ordinal": 1188,
+      "names": [
+        "CredWriteW"
+      ],
+      "target": "advapi32.CredWriteW"
+    },
+    {
+      "ordinal": 1189,
+      "names": [
+        "CredpConvertCredential"
+      ],
+      "target": "advapi32.CredpConvertCredential"
+    },
+    {
+      "ordinal": 1190,
+      "names": [
+        "CredpConvertOneCredentialSize"
+      ],
+      "target": "advapi32.CredpConvertOneCredentialSize"
+    },
+    {
+      "ordinal": 1191,
+      "names": [
+        "CredpConvertTargetInfo"
+      ],
+      "target": "advapi32.CredpConvertTargetInfo"
+    },
+    {
+      "ordinal": 1192,
+      "names": [
+        "CredpDecodeCredential"
+      ],
+      "target": "advapi32.CredpDecodeCredential"
+    },
+    {
+      "ordinal": 1193,
+      "names": [
+        "CredpEncodeCredential"
+      ],
+      "target": "advapi32.CredpEncodeCredential"
+    },
+    {
+      "ordinal": 1194,
+      "names": [
+        "CredpEncodeSecret"
+      ],
+      "target": "advapi32.CredpEncodeSecret"
+    },
+    {
+      "ordinal": 1195,
+      "names": [
+        "CryptAcquireContextA"
+      ],
+      "target": "advapi32.CryptAcquireContextA"
+    },
+    {
+      "ordinal": 1196,
+      "names": [
+        "CryptAcquireContextW"
+      ],
+      "target": "advapi32.CryptAcquireContextW"
+    },
+    {
+      "ordinal": 1197,
+      "names": [
+        "CryptContextAddRef"
+      ],
+      "target": "advapi32.CryptContextAddRef"
+    },
+    {
+      "ordinal": 1198,
+      "names": [
+        "CryptCreateHash"
+      ],
+      "target": "advapi32.CryptCreateHash"
+    },
+    {
+      "ordinal": 1199,
+      "names": [
+        "CryptDecrypt"
+      ],
+      "target": "advapi32.CryptDecrypt"
+    },
+    {
+      "ordinal": 1200,
+      "names": [
+        "CryptDeriveKey"
+      ],
+      "target": "advapi32.CryptDeriveKey"
+    },
+    {
+      "ordinal": 1201,
+      "names": [
+        "CryptDestroyHash"
+      ],
+      "target": "advapi32.CryptDestroyHash"
+    },
+    {
+      "ordinal": 1202,
+      "names": [
+        "CryptDestroyKey"
+      ],
+      "target": "advapi32.CryptDestroyKey"
+    },
+    {
+      "ordinal": 1203,
+      "names": [
+        "CryptDuplicateHash"
+      ],
+      "target": "advapi32.CryptDuplicateHash"
+    },
+    {
+      "ordinal": 1204,
+      "names": [
+        "CryptDuplicateKey"
+      ],
+      "target": "advapi32.CryptDuplicateKey"
+    },
+    {
+      "ordinal": 1205,
+      "names": [
+        "CryptEncrypt"
+      ],
+      "target": "advapi32.CryptEncrypt"
+    },
+    {
+      "ordinal": 1206,
+      "names": [
+        "CryptEnumProviderTypesA"
+      ],
+      "target": "advapi32.CryptEnumProviderTypesA"
+    },
+    {
+      "ordinal": 1207,
+      "names": [
+        "CryptEnumProviderTypesW"
+      ],
+      "target": "advapi32.CryptEnumProviderTypesW"
+    },
+    {
+      "ordinal": 1208,
+      "names": [
+        "CryptEnumProvidersA"
+      ],
+      "target": "advapi32.CryptEnumProvidersA"
+    },
+    {
+      "ordinal": 1209,
+      "names": [
+        "CryptEnumProvidersW"
+      ],
+      "target": "advapi32.CryptEnumProvidersW"
+    },
+    {
+      "ordinal": 1210,
+      "names": [
+        "CryptExportKey"
+      ],
+      "target": "advapi32.CryptExportKey"
+    },
+    {
+      "ordinal": 1211,
+      "names": [
+        "CryptGenKey"
+      ],
+      "target": "advapi32.CryptGenKey"
+    },
+    {
+      "ordinal": 1212,
+      "names": [
+        "CryptGenRandom"
+      ],
+      "target": "advapi32.CryptGenRandom"
+    },
+    {
+      "ordinal": 1213,
+      "names": [
+        "CryptGetDefaultProviderA"
+      ],
+      "target": "advapi32.CryptGetDefaultProviderA"
+    },
+    {
+      "ordinal": 1214,
+      "names": [
+        "CryptGetDefaultProviderW"
+      ],
+      "target": "advapi32.CryptGetDefaultProviderW"
+    },
+    {
+      "ordinal": 1215,
+      "names": [
+        "CryptGetHashParam"
+      ],
+      "target": "advapi32.CryptGetHashParam"
+    },
+    {
+      "ordinal": 1216,
+      "names": [
+        "CryptGetKeyParam"
+      ],
+      "target": "advapi32.CryptGetKeyParam"
+    },
+    {
+      "ordinal": 1217,
+      "names": [
+        "CryptGetProvParam"
+      ],
+      "target": "advapi32.CryptGetProvParam"
+    },
+    {
+      "ordinal": 1218,
+      "names": [
+        "CryptGetUserKey"
+      ],
+      "target": "advapi32.CryptGetUserKey"
+    },
+    {
+      "ordinal": 1219,
+      "names": [
+        "CryptHashData"
+      ],
+      "target": "advapi32.CryptHashData"
+    },
+    {
+      "ordinal": 1220,
+      "names": [
+        "CryptHashSessionKey"
+      ],
+      "target": "advapi32.CryptHashSessionKey"
+    },
+    {
+      "ordinal": 1221,
+      "names": [
+        "CryptImportKey"
+      ],
+      "target": "advapi32.CryptImportKey"
+    },
+    {
+      "ordinal": 1222,
+      "names": [
+        "CryptReleaseContext"
+      ],
+      "target": "advapi32.CryptReleaseContext"
+    },
+    {
+      "ordinal": 1223,
+      "names": [
+        "CryptSetHashParam"
+      ],
+      "target": "advapi32.CryptSetHashParam"
+    },
+    {
+      "ordinal": 1224,
+      "names": [
+        "CryptSetKeyParam"
+      ],
+      "target": "advapi32.CryptSetKeyParam"
+    },
+    {
+      "ordinal": 1225,
+      "names": [
+        "CryptSetProvParam"
+      ],
+      "target": "advapi32.CryptSetProvParam"
+    },
+    {
+      "ordinal": 1226,
+      "names": [
+        "CryptSetProviderA"
+      ],
+      "target": "advapi32.CryptSetProviderA"
+    },
+    {
+      "ordinal": 1227,
+      "names": [
+        "CryptSetProviderExA"
+      ],
+      "target": "advapi32.CryptSetProviderExA"
+    },
+    {
+      "ordinal": 1228,
+      "names": [
+        "CryptSetProviderExW"
+      ],
+      "target": "advapi32.CryptSetProviderExW"
+    },
+    {
+      "ordinal": 1229,
+      "names": [
+        "CryptSetProviderW"
+      ],
+      "target": "advapi32.CryptSetProviderW"
+    },
+    {
+      "ordinal": 1230,
+      "names": [
+        "CryptSignHashA"
+      ],
+      "target": "advapi32.CryptSignHashA"
+    },
+    {
+      "ordinal": 1231,
+      "names": [
+        "CryptSignHashW"
+      ],
+      "target": "advapi32.CryptSignHashW"
+    },
+    {
+      "ordinal": 1232,
+      "names": [
+        "CryptVerifySignatureA"
+      ],
+      "target": "advapi32.CryptVerifySignatureA"
+    },
+    {
+      "ordinal": 1233,
+      "names": [
+        "CryptVerifySignatureW"
+      ],
+      "target": "advapi32.CryptVerifySignatureW"
+    },
+    {
+      "ordinal": 1234,
+      "names": [
+        "CveEventWrite"
+      ],
+      "target": "advapi32.CveEventWrite"
+    },
+    {
+      "ordinal": 1235,
+      "names": [
+        "DecryptFileA"
+      ],
+      "target": "advapi32.DecryptFileA"
+    },
+    {
+      "ordinal": 1236,
+      "names": [
+        "DecryptFileW"
+      ],
+      "target": "advapi32.DecryptFileW"
+    },
+    {
+      "ordinal": 1237,
+      "names": [
+        "DeleteAce"
+      ],
+      "target": "advapi32.DeleteAce"
+    },
+    {
+      "ordinal": 1238,
+      "names": [
+        "DeleteService"
+      ],
+      "target": "advapi32.DeleteService"
+    },
+    {
+      "ordinal": 1239,
+      "names": [
+        "DeregisterEventSource"
+      ],
+      "target": "advapi32.DeregisterEventSource"
+    },
+    {
+      "ordinal": 1240,
+      "names": [
+        "DestroyPrivateObjectSecurity"
+      ],
+      "target": "advapi32.DestroyPrivateObjectSecurity"
+    },
+    {
+      "ordinal": 1241,
+      "names": [
+        "DuplicateEncryptionInfoFile"
+      ],
+      "target": "advapi32.DuplicateEncryptionInfoFile"
+    },
+    {
+      "ordinal": 1242,
+      "names": [
+        "DuplicateToken"
+      ],
+      "target": "advapi32.DuplicateToken"
+    },
+    {
+      "ordinal": 1243,
+      "names": [
+        "DuplicateTokenEx"
+      ],
+      "target": "advapi32.DuplicateTokenEx"
+    },
+    {
+      "ordinal": 1244,
+      "names": [
+        "ElfBackupEventLogFileA"
+      ],
+      "target": "advapi32.ElfBackupEventLogFileA"
+    },
+    {
+      "ordinal": 1245,
+      "names": [
+        "ElfBackupEventLogFileW"
+      ],
+      "target": "advapi32.ElfBackupEventLogFileW"
+    },
+    {
+      "ordinal": 1246,
+      "names": [
+        "ElfChangeNotify"
+      ],
+      "target": "advapi32.ElfChangeNotify"
+    },
+    {
+      "ordinal": 1247,
+      "names": [
+        "ElfClearEventLogFileA"
+      ],
+      "target": "advapi32.ElfClearEventLogFileA"
+    },
+    {
+      "ordinal": 1248,
+      "names": [
+        "ElfClearEventLogFileW"
+      ],
+      "target": "advapi32.ElfClearEventLogFileW"
+    },
+    {
+      "ordinal": 1249,
+      "names": [
+        "ElfCloseEventLog"
+      ],
+      "target": "advapi32.ElfCloseEventLog"
+    },
+    {
+      "ordinal": 1250,
+      "names": [
+        "ElfDeregisterEventSource"
+      ],
+      "target": "advapi32.ElfDeregisterEventSource"
+    },
+    {
+      "ordinal": 1251,
+      "names": [
+        "ElfFlushEventLog"
+      ],
+      "target": "advapi32.ElfFlushEventLog"
+    },
+    {
+      "ordinal": 1252,
+      "names": [
+        "ElfNumberOfRecords"
+      ],
+      "target": "advapi32.ElfNumberOfRecords"
+    },
+    {
+      "ordinal": 1253,
+      "names": [
+        "ElfOldestRecord"
+      ],
+      "target": "advapi32.ElfOldestRecord"
+    },
+    {
+      "ordinal": 1254,
+      "names": [
+        "ElfOpenBackupEventLogA"
+      ],
+      "target": "advapi32.ElfOpenBackupEventLogA"
+    },
+    {
+      "ordinal": 1255,
+      "names": [
+        "ElfOpenBackupEventLogW"
+      ],
+      "target": "advapi32.ElfOpenBackupEventLogW"
+    },
+    {
+      "ordinal": 1256,
+      "names": [
+        "ElfOpenEventLogA"
+      ],
+      "target": "advapi32.ElfOpenEventLogA"
+    },
+    {
+      "ordinal": 1257,
+      "names": [
+        "ElfOpenEventLogW"
+      ],
+      "target": "advapi32.ElfOpenEventLogW"
+    },
+    {
+      "ordinal": 1258,
+      "names": [
+        "ElfReadEventLogA"
+      ],
+      "target": "advapi32.ElfReadEventLogA"
+    },
+    {
+      "ordinal": 1259,
+      "names": [
+        "ElfReadEventLogW"
+      ],
+      "target": "advapi32.ElfReadEventLogW"
+    },
+    {
+      "ordinal": 1260,
+      "names": [
+        "ElfRegisterEventSourceA"
+      ],
+      "target": "advapi32.ElfRegisterEventSourceA"
+    },
+    {
+      "ordinal": 1261,
+      "names": [
+        "ElfRegisterEventSourceW"
+      ],
+      "target": "advapi32.ElfRegisterEventSourceW"
+    },
+    {
+      "ordinal": 1262,
+      "names": [
+        "ElfReportEventA"
+      ],
+      "target": "advapi32.ElfReportEventA"
+    },
+    {
+      "ordinal": 1263,
+      "names": [
+        "ElfReportEventAndSourceW"
+      ],
+      "target": "advapi32.ElfReportEventAndSourceW"
+    },
+    {
+      "ordinal": 1264,
+      "names": [
+        "ElfReportEventW"
+      ],
+      "target": "advapi32.ElfReportEventW"
+    },
+    {
+      "ordinal": 1265,
+      "names": [
+        "EnableTrace"
+      ],
+      "target": "advapi32.EnableTrace"
+    },
+    {
+      "ordinal": 1266,
+      "names": [
+        "EnableTraceEx2"
+      ],
+      "target": "advapi32.EnableTraceEx2"
+    },
+    {
+      "ordinal": 1267,
+      "names": [
+        "EnableTraceEx"
+      ],
+      "target": "advapi32.EnableTraceEx"
+    },
+    {
+      "ordinal": 1268,
+      "names": [
+        "EncryptFileA"
+      ],
+      "target": "advapi32.EncryptFileA"
+    },
+    {
+      "ordinal": 1269,
+      "names": [
+        "EncryptFileW"
+      ],
+      "target": "advapi32.EncryptFileW"
+    },
+    {
+      "ordinal": 1270,
+      "names": [
+        "EncryptedFileKeyInfo"
+      ],
+      "target": "advapi32.EncryptedFileKeyInfo"
+    },
+    {
+      "ordinal": 1271,
+      "names": [
+        "EncryptionDisable"
+      ],
+      "target": "advapi32.EncryptionDisable"
+    },
+    {
+      "ordinal": 1272,
+      "names": [
+        "EnumDependentServicesA"
+      ],
+      "target": "advapi32.EnumDependentServicesA"
+    },
+    {
+      "ordinal": 1273,
+      "names": [
+        "EnumDependentServicesW"
+      ],
+      "target": "advapi32.EnumDependentServicesW"
+    },
+    {
+      "ordinal": 1274,
+      "names": [
+        "EnumDynamicTimeZoneInformation"
+      ],
+      "target": "advapi32.EnumDynamicTimeZoneInformation"
+    },
+    {
+      "ordinal": 1275,
+      "names": [
+        "EnumServiceGroupW"
+      ],
+      "target": "advapi32.EnumServiceGroupW"
+    },
+    {
+      "ordinal": 1276,
+      "names": [
+        "EnumServicesStatusA"
+      ],
+      "target": "advapi32.EnumServicesStatusA"
+    },
+    {
+      "ordinal": 1277,
+      "names": [
+        "EnumServicesStatusExA"
+      ],
+      "target": "advapi32.EnumServicesStatusExA"
+    },
+    {
+      "ordinal": 1278,
+      "names": [
+        "EnumServicesStatusExW"
+      ],
+      "target": "advapi32.EnumServicesStatusExW"
+    },
+    {
+      "ordinal": 1279,
+      "names": [
+        "EnumServicesStatusW"
+      ],
+      "target": "advapi32.EnumServicesStatusW"
+    },
+    {
+      "ordinal": 1280,
+      "names": [
+        "EnumerateTraceGuids"
+      ],
+      "target": "advapi32.EnumerateTraceGuids"
+    },
+    {
+      "ordinal": 1281,
+      "names": [
+        "EnumerateTraceGuidsEx"
+      ],
+      "target": "advapi32.EnumerateTraceGuidsEx"
+    },
+    {
+      "ordinal": 1282,
+      "names": [
+        "EqualDomainSid"
+      ],
+      "target": "advapi32.EqualDomainSid"
+    },
+    {
+      "ordinal": 1283,
+      "names": [
+        "EqualPrefixSid"
+      ],
+      "target": "advapi32.EqualPrefixSid"
+    },
+    {
+      "ordinal": 1284,
+      "names": [
+        "EqualSid"
+      ],
+      "target": "advapi32.EqualSid"
+    },
+    {
+      "ordinal": 1285,
+      "names": [
+        "EventAccessControl"
+      ],
+      "target": "advapi32.EventAccessControl"
+    },
+    {
+      "ordinal": 1286,
+      "names": [
+        "EventAccessQuery"
+      ],
+      "target": "advapi32.EventAccessQuery"
+    },
+    {
+      "ordinal": 1287,
+      "names": [
+        "EventAccessRemove"
+      ],
+      "target": "advapi32.EventAccessRemove"
+    },
+    {
+      "ordinal": 1288,
+      "names": [
+        "EventActivityIdControl"
+      ],
+      "target": "advapi32.EventActivityIdControl"
+    },
+    {
+      "ordinal": 1289,
+      "names": [
+        "EventEnabled"
+      ],
+      "target": "advapi32.EventEnabled"
+    },
+    {
+      "ordinal": 1290,
+      "names": [
+        "EventProviderEnabled"
+      ],
+      "target": "advapi32.EventProviderEnabled"
+    },
+    {
+      "ordinal": 1291,
+      "names": [
+        "EventRegister"
+      ],
+      "target": "advapi32.EventRegister"
+    },
+    {
+      "ordinal": 1292,
+      "names": [
+        "EventSetInformation"
+      ],
+      "target": "advapi32.EventSetInformation"
+    },
+    {
+      "ordinal": 1293,
+      "names": [
+        "EventUnregister"
+      ],
+      "target": "advapi32.EventUnregister"
+    },
+    {
+      "ordinal": 1294,
+      "names": [
+        "EventWrite"
+      ],
+      "target": "advapi32.EventWrite"
+    },
+    {
+      "ordinal": 1295,
+      "names": [
+        "EventWriteEndScenario"
+      ],
+      "target": "advapi32.EventWriteEndScenario"
+    },
+    {
+      "ordinal": 1296,
+      "names": [
+        "EventWriteEx"
+      ],
+      "target": "advapi32.EventWriteEx"
+    },
+    {
+      "ordinal": 1297,
+      "names": [
+        "EventWriteStartScenario"
+      ],
+      "target": "advapi32.EventWriteStartScenario"
+    },
+    {
+      "ordinal": 1298,
+      "names": [
+        "EventWriteString"
+      ],
+      "target": "advapi32.EventWriteString"
+    },
+    {
+      "ordinal": 1299,
+      "names": [
+        "EventWriteTransfer"
+      ],
+      "target": "advapi32.EventWriteTransfer"
+    },
+    {
+      "ordinal": 1300,
+      "names": [
+        "FileEncryptionStatusA"
+      ],
+      "target": "advapi32.FileEncryptionStatusA"
+    },
+    {
+      "ordinal": 1301,
+      "names": [
+        "FileEncryptionStatusW"
+      ],
+      "target": "advapi32.FileEncryptionStatusW"
+    },
+    {
+      "ordinal": 1302,
+      "names": [
+        "FindFirstFreeAce"
+      ],
+      "target": "advapi32.FindFirstFreeAce"
+    },
+    {
+      "ordinal": 1303,
+      "names": [
+        "FlushEfsCache"
+      ],
+      "target": "advapi32.FlushEfsCache"
+    },
+    {
+      "ordinal": 1304,
+      "names": [
+        "FlushTraceA"
+      ],
+      "target": "advapi32.FlushTraceA"
+    },
+    {
+      "ordinal": 1305,
+      "names": [
+        "FlushTraceW"
+      ],
+      "target": "advapi32.FlushTraceW"
+    },
+    {
+      "ordinal": 1306,
+      "names": [
+        "FreeEncryptedFileKeyInfo"
+      ],
+      "target": "advapi32.FreeEncryptedFileKeyInfo"
+    },
+    {
+      "ordinal": 1307,
+      "names": [
+        "FreeEncryptedFileMetadata"
+      ],
+      "target": "advapi32.FreeEncryptedFileMetadata"
+    },
+    {
+      "ordinal": 1308,
+      "names": [
+        "FreeEncryptionCertificateHashList"
+      ],
+      "target": "advapi32.FreeEncryptionCertificateHashList"
+    },
+    {
+      "ordinal": 1309,
+      "names": [
+        "FreeInheritedFromArray"
+      ],
+      "target": "advapi32.FreeInheritedFromArray"
+    },
+    {
+      "ordinal": 1310,
+      "names": [
+        "FreeSid"
+      ],
+      "target": "advapi32.FreeSid"
+    },
+    {
+      "ordinal": 1311,
+      "names": [
+        "GetAccessPermissionsForObjectA"
+      ],
+      "target": "advapi32.GetAccessPermissionsForObjectA"
+    },
+    {
+      "ordinal": 1312,
+      "names": [
+        "GetAccessPermissionsForObjectW"
+      ],
+      "target": "advapi32.GetAccessPermissionsForObjectW"
+    },
+    {
+      "ordinal": 1313,
+      "names": [
+        "GetAce"
+      ],
+      "target": "advapi32.GetAce"
+    },
+    {
+      "ordinal": 1314,
+      "names": [
+        "GetAclInformation"
+      ],
+      "target": "advapi32.GetAclInformation"
+    },
+    {
+      "ordinal": 1315,
+      "names": [
+        "GetAuditedPermissionsFromAclA"
+      ],
+      "target": "advapi32.GetAuditedPermissionsFromAclA"
+    },
+    {
+      "ordinal": 1316,
+      "names": [
+        "GetAuditedPermissionsFromAclW"
+      ],
+      "target": "advapi32.GetAuditedPermissionsFromAclW"
+    },
+    {
+      "ordinal": 1317,
+      "names": [
+        "GetCurrentHwProfileA"
+      ],
+      "target": "advapi32.GetCurrentHwProfileA"
+    },
+    {
+      "ordinal": 1318,
+      "names": [
+        "GetCurrentHwProfileW"
+      ],
+      "target": "advapi32.GetCurrentHwProfileW"
+    },
+    {
+      "ordinal": 1319,
+      "names": [
+        "GetDynamicTimeZoneInformationEffectiveYears"
+      ],
+      "target": "advapi32.GetDynamicTimeZoneInformationEffectiveYears"
+    },
+    {
+      "ordinal": 1320,
+      "names": [
+        "GetEffectiveRightsFromAclA"
+      ],
+      "target": "advapi32.GetEffectiveRightsFromAclA"
+    },
+    {
+      "ordinal": 1321,
+      "names": [
+        "GetEffectiveRightsFromAclW"
+      ],
+      "target": "advapi32.GetEffectiveRightsFromAclW"
+    },
+    {
+      "ordinal": 1322,
+      "names": [
+        "GetEncryptedFileMetadata"
+      ],
+      "target": "advapi32.GetEncryptedFileMetadata"
+    },
+    {
+      "ordinal": 1323,
+      "names": [
+        "GetEventLogInformation"
+      ],
+      "target": "advapi32.GetEventLogInformation"
+    },
+    {
+      "ordinal": 1324,
+      "names": [
+        "GetExplicitEntriesFromAclA"
+      ],
+      "target": "advapi32.GetExplicitEntriesFromAclA"
+    },
+    {
+      "ordinal": 1325,
+      "names": [
+        "GetExplicitEntriesFromAclW"
+      ],
+      "target": "advapi32.GetExplicitEntriesFromAclW"
+    },
+    {
+      "ordinal": 1326,
+      "names": [
+        "GetFileSecurityA"
+      ],
+      "target": "advapi32.GetFileSecurityA"
+    },
+    {
+      "ordinal": 1327,
+      "names": [
+        "GetFileSecurityW"
+      ],
+      "target": "advapi32.GetFileSecurityW"
+    },
+    {
+      "ordinal": 1328,
+      "names": [
+        "GetInformationCodeAuthzLevelW"
+      ],
+      "target": "advapi32.GetInformationCodeAuthzLevelW"
+    },
+    {
+      "ordinal": 1329,
+      "names": [
+        "GetInformationCodeAuthzPolicyW"
+      ],
+      "target": "advapi32.GetInformationCodeAuthzPolicyW"
+    },
+    {
+      "ordinal": 1330,
+      "names": [
+        "GetInheritanceSourceA"
+      ],
+      "target": "advapi32.GetInheritanceSourceA"
+    },
+    {
+      "ordinal": 1331,
+      "names": [
+        "GetInheritanceSourceW"
+      ],
+      "target": "advapi32.GetInheritanceSourceW"
+    },
+    {
+      "ordinal": 1332,
+      "names": [
+        "GetKernelObjectSecurity"
+      ],
+      "target": "advapi32.GetKernelObjectSecurity"
+    },
+    {
+      "ordinal": 1333,
+      "names": [
+        "GetLengthSid"
+      ],
+      "target": "advapi32.GetLengthSid"
+    },
+    {
+      "ordinal": 1334,
+      "names": [
+        "GetLocalManagedApplicationData"
+      ],
+      "target": "advapi32.GetLocalManagedApplicationData"
+    },
+    {
+      "ordinal": 1335,
+      "names": [
+        "GetLocalManagedApplications"
+      ],
+      "target": "advapi32.GetLocalManagedApplications"
+    },
+    {
+      "ordinal": 1336,
+      "names": [
+        "GetManagedApplicationCategories"
+      ],
+      "target": "advapi32.GetManagedApplicationCategories"
+    },
+    {
+      "ordinal": 1337,
+      "names": [
+        "GetManagedApplications"
+      ],
+      "target": "advapi32.GetManagedApplications"
+    },
+    {
+      "ordinal": 1338,
+      "names": [
+        "GetMultipleTrusteeA"
+      ],
+      "target": "advapi32.GetMultipleTrusteeA"
+    },
+    {
+      "ordinal": 1339,
+      "names": [
+        "GetMultipleTrusteeOperationA"
+      ],
+      "target": "advapi32.GetMultipleTrusteeOperationA"
+    },
+    {
+      "ordinal": 1340,
+      "names": [
+        "GetMultipleTrusteeOperationW"
+      ],
+      "target": "advapi32.GetMultipleTrusteeOperationW"
+    },
+    {
+      "ordinal": 1341,
+      "names": [
+        "GetMultipleTrusteeW"
+      ],
+      "target": "advapi32.GetMultipleTrusteeW"
+    },
+    {
+      "ordinal": 1342,
+      "names": [
+        "GetNamedSecurityInfoA"
+      ],
+      "target": "advapi32.GetNamedSecurityInfoA"
+    },
+    {
+      "ordinal": 1343,
+      "names": [
+        "GetNamedSecurityInfoExA"
+      ],
+      "target": "advapi32.GetNamedSecurityInfoExA"
+    },
+    {
+      "ordinal": 1344,
+      "names": [
+        "GetNamedSecurityInfoExW"
+      ],
+      "target": "advapi32.GetNamedSecurityInfoExW"
+    },
+    {
+      "ordinal": 1345,
+      "names": [
+        "GetNamedSecurityInfoW"
+      ],
+      "target": "advapi32.GetNamedSecurityInfoW"
+    },
+    {
+      "ordinal": 1346,
+      "names": [
+        "GetNumberOfEventLogRecords"
+      ],
+      "target": "advapi32.GetNumberOfEventLogRecords"
+    },
+    {
+      "ordinal": 1347,
+      "names": [
+        "GetOldestEventLogRecord"
+      ],
+      "target": "advapi32.GetOldestEventLogRecord"
+    },
+    {
+      "ordinal": 1348,
+      "names": [
+        "GetOverlappedAccessResults"
+      ],
+      "target": "advapi32.GetOverlappedAccessResults"
+    },
+    {
+      "ordinal": 1349,
+      "names": [
+        "GetPrivateObjectSecurity"
+      ],
+      "target": "advapi32.GetPrivateObjectSecurity"
+    },
+    {
+      "ordinal": 1350,
+      "names": [
+        "GetSecurityDescriptorControl"
+      ],
+      "target": "advapi32.GetSecurityDescriptorControl"
+    },
+    {
+      "ordinal": 1351,
+      "names": [
+        "GetSecurityDescriptorDacl"
+      ],
+      "target": "advapi32.GetSecurityDescriptorDacl"
+    },
+    {
+      "ordinal": 1352,
+      "names": [
+        "GetSecurityDescriptorGroup"
+      ],
+      "target": "advapi32.GetSecurityDescriptorGroup"
+    },
+    {
+      "ordinal": 1353,
+      "names": [
+        "GetSecurityDescriptorLength"
+      ],
+      "target": "advapi32.GetSecurityDescriptorLength"
+    },
+    {
+      "ordinal": 1354,
+      "names": [
+        "GetSecurityDescriptorOwner"
+      ],
+      "target": "advapi32.GetSecurityDescriptorOwner"
+    },
+    {
+      "ordinal": 1355,
+      "names": [
+        "GetSecurityDescriptorRMControl"
+      ],
+      "target": "advapi32.GetSecurityDescriptorRMControl"
+    },
+    {
+      "ordinal": 1356,
+      "names": [
+        "GetSecurityDescriptorSacl"
+      ],
+      "target": "advapi32.GetSecurityDescriptorSacl"
+    },
+    {
+      "ordinal": 1357,
+      "names": [
+        "GetSecurityInfo"
+      ],
+      "target": "advapi32.GetSecurityInfo"
+    },
+    {
+      "ordinal": 1358,
+      "names": [
+        "GetSecurityInfoExA"
+      ],
+      "target": "advapi32.GetSecurityInfoExA"
+    },
+    {
+      "ordinal": 1359,
+      "names": [
+        "GetSecurityInfoExW"
+      ],
+      "target": "advapi32.GetSecurityInfoExW"
+    },
+    {
+      "ordinal": 1360,
+      "names": [
+        "GetServiceDisplayNameA"
+      ],
+      "target": "advapi32.GetServiceDisplayNameA"
+    },
+    {
+      "ordinal": 1361,
+      "names": [
+        "GetServiceDisplayNameW"
+      ],
+      "target": "advapi32.GetServiceDisplayNameW"
+    },
+    {
+      "ordinal": 1362,
+      "names": [
+        "GetServiceKeyNameA"
+      ],
+      "target": "advapi32.GetServiceKeyNameA"
+    },
+    {
+      "ordinal": 1363,
+      "names": [
+        "GetServiceKeyNameW"
+      ],
+      "target": "advapi32.GetServiceKeyNameW"
+    },
+    {
+      "ordinal": 1364,
+      "names": [
+        "GetSidIdentifierAuthority"
+      ],
+      "target": "advapi32.GetSidIdentifierAuthority"
+    },
+    {
+      "ordinal": 1365,
+      "names": [
+        "GetSidLengthRequired"
+      ],
+      "target": "advapi32.GetSidLengthRequired"
+    },
+    {
+      "ordinal": 1366,
+      "names": [
+        "GetSidSubAuthority"
+      ],
+      "target": "advapi32.GetSidSubAuthority"
+    },
+    {
+      "ordinal": 1367,
+      "names": [
+        "GetSidSubAuthorityCount"
+      ],
+      "target": "advapi32.GetSidSubAuthorityCount"
+    },
+    {
+      "ordinal": 1368,
+      "names": [
+        "GetStringConditionFromBinary"
+      ],
+      "target": "advapi32.GetStringConditionFromBinary"
+    },
+    {
+      "ordinal": 1369,
+      "names": [
+        "GetThreadWaitChain"
+      ],
+      "target": "advapi32.GetThreadWaitChain"
+    },
+    {
+      "ordinal": 1370,
+      "names": [
+        "GetTokenInformation"
+      ],
+      "target": "advapi32.GetTokenInformation"
+    },
+    {
+      "ordinal": 1371,
+      "names": [
+        "GetTraceEnableFlags"
+      ],
+      "target": "advapi32.GetTraceEnableFlags"
+    },
+    {
+      "ordinal": 1372,
+      "names": [
+        "GetTraceEnableLevel"
+      ],
+      "target": "advapi32.GetTraceEnableLevel"
+    },
+    {
+      "ordinal": 1373,
+      "names": [
+        "GetTraceLoggerHandle"
+      ],
+      "target": "advapi32.GetTraceLoggerHandle"
+    },
+    {
+      "ordinal": 1374,
+      "names": [
+        "GetTrusteeFormA"
+      ],
+      "target": "advapi32.GetTrusteeFormA"
+    },
+    {
+      "ordinal": 1375,
+      "names": [
+        "GetTrusteeFormW"
+      ],
+      "target": "advapi32.GetTrusteeFormW"
+    },
+    {
+      "ordinal": 1376,
+      "names": [
+        "GetTrusteeNameA"
+      ],
+      "target": "advapi32.GetTrusteeNameA"
+    },
+    {
+      "ordinal": 1377,
+      "names": [
+        "GetTrusteeNameW"
+      ],
+      "target": "advapi32.GetTrusteeNameW"
+    },
+    {
+      "ordinal": 1378,
+      "names": [
+        "GetTrusteeTypeA"
+      ],
+      "target": "advapi32.GetTrusteeTypeA"
+    },
+    {
+      "ordinal": 1379,
+      "names": [
+        "GetTrusteeTypeW"
+      ],
+      "target": "advapi32.GetTrusteeTypeW"
+    },
+    {
+      "ordinal": 1380,
+      "names": [
+        "GetUserNameA"
+      ],
+      "target": "advapi32.GetUserNameA"
+    },
+    {
+      "ordinal": 1381,
+      "names": [
+        "GetUserNameW"
+      ],
+      "target": "advapi32.GetUserNameW"
+    },
+    {
+      "ordinal": 1382,
+      "names": [
+        "GetWindowsAccountDomainSid"
+      ],
+      "target": "advapi32.GetWindowsAccountDomainSid"
+    },
+    {
+      "ordinal": 1383,
+      "names": [
+        "I_QueryTagInformation"
+      ],
+      "target": "advapi32.I_QueryTagInformation"
+    },
+    {
+      "ordinal": 1384,
+      "names": [
+        "I_ScIsSecurityProcess"
+      ],
+      "target": "advapi32.I_ScIsSecurityProcess"
+    },
+    {
+      "ordinal": 1385,
+      "names": [
+        "I_ScPnPGetServiceName"
+      ],
+      "target": "advapi32.I_ScPnPGetServiceName"
+    },
+    {
+      "ordinal": 1386,
+      "names": [
+        "I_ScQueryServiceConfig"
+      ],
+      "target": "advapi32.I_ScQueryServiceConfig"
+    },
+    {
+      "ordinal": 1387,
+      "names": [
+        "I_ScRegisterPreshutdownRestart"
+      ],
+      "target": "advapi32.I_ScRegisterPreshutdownRestart"
+    },
+    {
+      "ordinal": 1388,
+      "names": [
+        "I_ScReparseServiceDatabase"
+      ],
+      "target": "advapi32.I_ScReparseServiceDatabase"
+    },
+    {
+      "ordinal": 1389,
+      "names": [
+        "I_ScSendPnPMessage"
+      ],
+      "target": "advapi32.I_ScSendPnPMessage"
+    },
+    {
+      "ordinal": 1390,
+      "names": [
+        "I_ScSendTSMessage"
+      ],
+      "target": "advapi32.I_ScSendTSMessage"
+    },
+    {
+      "ordinal": 1391,
+      "names": [
+        "I_ScSetServiceBitsA"
+      ],
+      "target": "advapi32.I_ScSetServiceBitsA"
+    },
+    {
+      "ordinal": 1392,
+      "names": [
+        "I_ScSetServiceBitsW"
+      ],
+      "target": "advapi32.I_ScSetServiceBitsW"
+    },
+    {
+      "ordinal": 1393,
+      "names": [
+        "I_ScValidatePnPService"
+      ],
+      "target": "advapi32.I_ScValidatePnPService"
+    },
+    {
+      "ordinal": 1394,
+      "names": [
+        "IdentifyCodeAuthzLevelW"
+      ],
+      "target": "advapi32.IdentifyCodeAuthzLevelW"
+    },
+    {
+      "ordinal": 1395,
+      "names": [
+        "ImpersonateAnonymousToken"
+      ],
+      "target": "advapi32.ImpersonateAnonymousToken"
+    },
+    {
+      "ordinal": 1396,
+      "names": [
+        "ImpersonateLoggedOnUser"
+      ],
+      "target": "advapi32.ImpersonateLoggedOnUser"
+    },
+    {
+      "ordinal": 1397,
+      "names": [
+        "ImpersonateNamedPipeClient"
+      ],
+      "target": "advapi32.ImpersonateNamedPipeClient"
+    },
+    {
+      "ordinal": 1398,
+      "names": [
+        "ImpersonateSelf"
+      ],
+      "target": "advapi32.ImpersonateSelf"
+    },
+    {
+      "ordinal": 1399,
+      "names": [
+        "InitializeAcl"
+      ],
+      "target": "advapi32.InitializeAcl"
+    },
+    {
+      "ordinal": 1400,
+      "names": [
+        "InitializeSecurityDescriptor"
+      ],
+      "target": "advapi32.InitializeSecurityDescriptor"
+    },
+    {
+      "ordinal": 1401,
+      "names": [
+        "InitializeSid"
+      ],
+      "target": "advapi32.InitializeSid"
+    },
+    {
+      "ordinal": 1402,
+      "names": [
+        "InitiateShutdownA"
+      ],
+      "target": "advapi32.InitiateShutdownA"
+    },
+    {
+      "ordinal": 1403,
+      "names": [
+        "InitiateShutdownW"
+      ],
+      "target": "advapi32.InitiateShutdownW"
+    },
+    {
+      "ordinal": 1404,
+      "names": [
+        "InitiateSystemShutdownA"
+      ],
+      "target": "advapi32.InitiateSystemShutdownA"
+    },
+    {
+      "ordinal": 1405,
+      "names": [
+        "InitiateSystemShutdownExA"
+      ],
+      "target": "advapi32.InitiateSystemShutdownExA"
+    },
+    {
+      "ordinal": 1406,
+      "names": [
+        "InitiateSystemShutdownExW"
+      ],
+      "target": "advapi32.InitiateSystemShutdownExW"
+    },
+    {
+      "ordinal": 1407,
+      "names": [
+        "InitiateSystemShutdownW"
+      ],
+      "target": "advapi32.InitiateSystemShutdownW"
+    },
+    {
+      "ordinal": 1408,
+      "names": [
+        "InstallApplication"
+      ],
+      "target": "advapi32.InstallApplication"
+    },
+    {
+      "ordinal": 1409,
+      "names": [
+        "IsTextUnicode"
+      ],
+      "target": "advapi32.IsTextUnicode"
+    },
+    {
+      "ordinal": 1410,
+      "names": [
+        "IsTokenRestricted"
+      ],
+      "target": "advapi32.IsTokenRestricted"
+    },
+    {
+      "ordinal": 1411,
+      "names": [
+        "IsTokenUntrusted"
+      ],
+      "target": "advapi32.IsTokenUntrusted"
+    },
+    {
+      "ordinal": 1412,
+      "names": [
+        "IsValidAcl"
+      ],
+      "target": "advapi32.IsValidAcl"
+    },
+    {
+      "ordinal": 1413,
+      "names": [
+        "IsValidRelativeSecurityDescriptor"
+      ],
+      "target": "advapi32.IsValidRelativeSecurityDescriptor"
+    },
+    {
+      "ordinal": 1414,
+      "names": [
+        "IsValidSecurityDescriptor"
+      ],
+      "target": "advapi32.IsValidSecurityDescriptor"
+    },
+    {
+      "ordinal": 1415,
+      "names": [
+        "IsValidSid"
+      ],
+      "target": "advapi32.IsValidSid"
+    },
+    {
+      "ordinal": 1416,
+      "names": [
+        "IsWellKnownSid"
+      ],
+      "target": "advapi32.IsWellKnownSid"
+    },
+    {
+      "ordinal": 1417,
+      "names": [
+        "LockServiceDatabase"
+      ],
+      "target": "advapi32.LockServiceDatabase"
+    },
+    {
+      "ordinal": 1418,
+      "names": [
+        "LogonUserA"
+      ],
+      "target": "advapi32.LogonUserA"
+    },
+    {
+      "ordinal": 1419,
+      "names": [
+        "LogonUserExA"
+      ],
+      "target": "advapi32.LogonUserExA"
+    },
+    {
+      "ordinal": 1420,
+      "names": [
+        "LogonUserExExW"
+      ],
+      "target": "advapi32.LogonUserExExW"
+    },
+    {
+      "ordinal": 1421,
+      "names": [
+        "LogonUserExW"
+      ],
+      "target": "advapi32.LogonUserExW"
+    },
+    {
+      "ordinal": 1422,
+      "names": [
+        "LogonUserW"
+      ],
+      "target": "advapi32.LogonUserW"
+    },
+    {
+      "ordinal": 1423,
+      "names": [
+        "LookupAccountNameA"
+      ],
+      "target": "advapi32.LookupAccountNameA"
+    },
+    {
+      "ordinal": 1424,
+      "names": [
+        "LookupAccountNameW"
+      ],
+      "target": "advapi32.LookupAccountNameW"
+    },
+    {
+      "ordinal": 1425,
+      "names": [
+        "LookupAccountSidA"
+      ],
+      "target": "advapi32.LookupAccountSidA"
+    },
+    {
+      "ordinal": 1426,
+      "names": [
+        "LookupAccountSidW"
+      ],
+      "target": "advapi32.LookupAccountSidW"
+    },
+    {
+      "ordinal": 1427,
+      "names": [
+        "LookupPrivilegeDisplayNameA"
+      ],
+      "target": "advapi32.LookupPrivilegeDisplayNameA"
+    },
+    {
+      "ordinal": 1428,
+      "names": [
+        "LookupPrivilegeDisplayNameW"
+      ],
+      "target": "advapi32.LookupPrivilegeDisplayNameW"
+    },
+    {
+      "ordinal": 1429,
+      "names": [
+        "LookupPrivilegeNameA"
+      ],
+      "target": "advapi32.LookupPrivilegeNameA"
+    },
+    {
+      "ordinal": 1430,
+      "names": [
+        "LookupPrivilegeNameW"
+      ],
+      "target": "advapi32.LookupPrivilegeNameW"
+    },
+    {
+      "ordinal": 1431,
+      "names": [
+        "LookupPrivilegeValueA"
+      ],
+      "target": "advapi32.LookupPrivilegeValueA"
+    },
+    {
+      "ordinal": 1432,
+      "names": [
+        "LookupPrivilegeValueW"
+      ],
+      "target": "advapi32.LookupPrivilegeValueW"
+    },
+    {
+      "ordinal": 1433,
+      "names": [
+        "LookupSecurityDescriptorPartsA"
+      ],
+      "target": "advapi32.LookupSecurityDescriptorPartsA"
+    },
+    {
+      "ordinal": 1434,
+      "names": [
+        "LookupSecurityDescriptorPartsW"
+      ],
+      "target": "advapi32.LookupSecurityDescriptorPartsW"
+    },
+    {
+      "ordinal": 1435,
+      "names": [
+        "LsaAddAccountRights"
+      ],
+      "target": "advapi32.LsaAddAccountRights"
+    },
+    {
+      "ordinal": 1436,
+      "names": [
+        "LsaAddPrivilegesToAccount"
+      ],
+      "target": "advapi32.LsaAddPrivilegesToAccount"
+    },
+    {
+      "ordinal": 1437,
+      "names": [
+        "LsaClearAuditLog"
+      ],
+      "target": "advapi32.LsaClearAuditLog"
+    },
+    {
+      "ordinal": 1438,
+      "names": [
+        "LsaClose"
+      ],
+      "target": "advapi32.LsaClose"
+    },
+    {
+      "ordinal": 1439,
+      "names": [
+        "LsaCreateAccount"
+      ],
+      "target": "advapi32.LsaCreateAccount"
+    },
+    {
+      "ordinal": 1440,
+      "names": [
+        "LsaCreateSecret"
+      ],
+      "target": "advapi32.LsaCreateSecret"
+    },
+    {
+      "ordinal": 1441,
+      "names": [
+        "LsaCreateTrustedDomain"
+      ],
+      "target": "advapi32.LsaCreateTrustedDomain"
+    },
+    {
+      "ordinal": 1442,
+      "names": [
+        "LsaCreateTrustedDomainEx"
+      ],
+      "target": "advapi32.LsaCreateTrustedDomainEx"
+    },
+    {
+      "ordinal": 1443,
+      "names": [
+        "LsaDelete"
+      ],
+      "target": "advapi32.LsaDelete"
+    },
+    {
+      "ordinal": 1444,
+      "names": [
+        "LsaDeleteTrustedDomain"
+      ],
+      "target": "advapi32.LsaDeleteTrustedDomain"
+    },
+    {
+      "ordinal": 1445,
+      "names": [
+        "LsaEnumerateAccountRights"
+      ],
+      "target": "advapi32.LsaEnumerateAccountRights"
+    },
+    {
+      "ordinal": 1446,
+      "names": [
+        "LsaEnumerateAccounts"
+      ],
+      "target": "advapi32.LsaEnumerateAccounts"
+    },
+    {
+      "ordinal": 1447,
+      "names": [
+        "LsaEnumerateAccountsWithUserRight"
+      ],
+      "target": "advapi32.LsaEnumerateAccountsWithUserRight"
+    },
+    {
+      "ordinal": 1448,
+      "names": [
+        "LsaEnumeratePrivileges"
+      ],
+      "target": "advapi32.LsaEnumeratePrivileges"
+    },
+    {
+      "ordinal": 1449,
+      "names": [
+        "LsaEnumeratePrivilegesOfAccount"
+      ],
+      "target": "advapi32.LsaEnumeratePrivilegesOfAccount"
+    },
+    {
+      "ordinal": 1450,
+      "names": [
+        "LsaEnumerateTrustedDomains"
+      ],
+      "target": "advapi32.LsaEnumerateTrustedDomains"
+    },
+    {
+      "ordinal": 1451,
+      "names": [
+        "LsaEnumerateTrustedDomainsEx"
+      ],
+      "target": "advapi32.LsaEnumerateTrustedDomainsEx"
+    },
+    {
+      "ordinal": 1452,
+      "names": [
+        "LsaFreeMemory"
+      ],
+      "target": "advapi32.LsaFreeMemory"
+    },
+    {
+      "ordinal": 1453,
+      "names": [
+        "LsaGetAppliedCAPIDs"
+      ],
+      "target": "advapi32.LsaGetAppliedCAPIDs"
+    },
+    {
+      "ordinal": 1454,
+      "names": [
+        "LsaGetQuotasForAccount"
+      ],
+      "target": "advapi32.LsaGetQuotasForAccount"
+    },
+    {
+      "ordinal": 1455,
+      "names": [
+        "LsaGetRemoteUserName"
+      ],
+      "target": "advapi32.LsaGetRemoteUserName"
+    },
+    {
+      "ordinal": 1456,
+      "names": [
+        "LsaGetSystemAccessAccount"
+      ],
+      "target": "advapi32.LsaGetSystemAccessAccount"
+    },
+    {
+      "ordinal": 1457,
+      "names": [
+        "LsaGetUserName"
+      ],
+      "target": "advapi32.LsaGetUserName"
+    },
+    {
+      "ordinal": 1458,
+      "names": [
+        "LsaICLookupNames"
+      ],
+      "target": "advapi32.LsaICLookupNames"
+    },
+    {
+      "ordinal": 1459,
+      "names": [
+        "LsaICLookupNamesWithCreds"
+      ],
+      "target": "advapi32.LsaICLookupNamesWithCreds"
+    },
+    {
+      "ordinal": 1460,
+      "names": [
+        "LsaICLookupSids"
+      ],
+      "target": "advapi32.LsaICLookupSids"
+    },
+    {
+      "ordinal": 1461,
+      "names": [
+        "LsaICLookupSidsWithCreds"
+      ],
+      "target": "advapi32.LsaICLookupSidsWithCreds"
+    },
+    {
+      "ordinal": 1462,
+      "names": [
+        "LsaInvokeTrustScanner"
+      ],
+      "target": "advapi32.LsaInvokeTrustScanner"
+    },
+    {
+      "ordinal": 1463,
+      "names": [
+        "LsaLookupNames2"
+      ],
+      "target": "advapi32.LsaLookupNames2"
+    },
+    {
+      "ordinal": 1464,
+      "names": [
+        "LsaLookupNames"
+      ],
+      "target": "advapi32.LsaLookupNames"
+    },
+    {
+      "ordinal": 1465,
+      "names": [
+        "LsaLookupPrivilegeDisplayName"
+      ],
+      "target": "advapi32.LsaLookupPrivilegeDisplayName"
+    },
+    {
+      "ordinal": 1466,
+      "names": [
+        "LsaLookupPrivilegeName"
+      ],
+      "target": "advapi32.LsaLookupPrivilegeName"
+    },
+    {
+      "ordinal": 1467,
+      "names": [
+        "LsaLookupPrivilegeValue"
+      ],
+      "target": "advapi32.LsaLookupPrivilegeValue"
+    },
+    {
+      "ordinal": 1468,
+      "names": [
+        "LsaLookupSids2"
+      ],
+      "target": "advapi32.LsaLookupSids2"
+    },
+    {
+      "ordinal": 1469,
+      "names": [
+        "LsaLookupSids"
+      ],
+      "target": "advapi32.LsaLookupSids"
+    },
+    {
+      "ordinal": 1470,
+      "names": [
+        "LsaManageSidNameMapping"
+      ],
+      "target": "advapi32.LsaManageSidNameMapping"
+    },
+    {
+      "ordinal": 1471,
+      "names": [
+        "LsaNtStatusToWinError"
+      ],
+      "target": "advapi32.LsaNtStatusToWinError"
+    },
+    {
+      "ordinal": 1472,
+      "names": [
+        "LsaOpenAccount"
+      ],
+      "target": "advapi32.LsaOpenAccount"
+    },
+    {
+      "ordinal": 1473,
+      "names": [
+        "LsaOpenPolicy"
+      ],
+      "target": "advapi32.LsaOpenPolicy"
+    },
+    {
+      "ordinal": 1474,
+      "names": [
+        "LsaOpenPolicySce"
+      ],
+      "target": "advapi32.LsaOpenPolicySce"
+    },
+    {
+      "ordinal": 1475,
+      "names": [
+        "LsaOpenSecret"
+      ],
+      "target": "advapi32.LsaOpenSecret"
+    },
+    {
+      "ordinal": 1476,
+      "names": [
+        "LsaOpenTrustedDomain"
+      ],
+      "target": "advapi32.LsaOpenTrustedDomain"
+    },
+    {
+      "ordinal": 1477,
+      "names": [
+        "LsaOpenTrustedDomainByName"
+      ],
+      "target": "advapi32.LsaOpenTrustedDomainByName"
+    },
+    {
+      "ordinal": 1478,
+      "names": [
+        "LsaQueryCAPs"
+      ],
+      "target": "advapi32.LsaQueryCAPs"
+    },
+    {
+      "ordinal": 1479,
+      "names": [
+        "LsaQueryDomainInformationPolicy"
+      ],
+      "target": "advapi32.LsaQueryDomainInformationPolicy"
+    },
+    {
+      "ordinal": 1480,
+      "names": [
+        "LsaQueryForestTrustInformation2"
+      ],
+      "target": "advapi32.LsaQueryForestTrustInformation2"
+    },
+    {
+      "ordinal": 1481,
+      "names": [
+        "LsaQueryForestTrustInformation"
+      ],
+      "target": "advapi32.LsaQueryForestTrustInformation"
+    },
+    {
+      "ordinal": 1482,
+      "names": [
+        "LsaQueryInfoTrustedDomain"
+      ],
+      "target": "advapi32.LsaQueryInfoTrustedDomain"
+    },
+    {
+      "ordinal": 1483,
+      "names": [
+        "LsaQueryInformationPolicy"
+      ],
+      "target": "advapi32.LsaQueryInformationPolicy"
+    },
+    {
+      "ordinal": 1484,
+      "names": [
+        "LsaQuerySecret"
+      ],
+      "target": "advapi32.LsaQuerySecret"
+    },
+    {
+      "ordinal": 1485,
+      "names": [
+        "LsaQuerySecurityObject"
+      ],
+      "target": "advapi32.LsaQuerySecurityObject"
+    },
+    {
+      "ordinal": 1486,
+      "names": [
+        "LsaQueryTrustedDomainInfo"
+      ],
+      "target": "advapi32.LsaQueryTrustedDomainInfo"
+    },
+    {
+      "ordinal": 1487,
+      "names": [
+        "LsaQueryTrustedDomainInfoByName"
+      ],
+      "target": "advapi32.LsaQueryTrustedDomainInfoByName"
+    },
+    {
+      "ordinal": 1488,
+      "names": [
+        "LsaRemoveAccountRights"
+      ],
+      "target": "advapi32.LsaRemoveAccountRights"
+    },
+    {
+      "ordinal": 1489,
+      "names": [
+        "LsaRemovePrivilegesFromAccount"
+      ],
+      "target": "advapi32.LsaRemovePrivilegesFromAccount"
+    },
+    {
+      "ordinal": 1490,
+      "names": [
+        "LsaRetrievePrivateData"
+      ],
+      "target": "advapi32.LsaRetrievePrivateData"
+    },
+    {
+      "ordinal": 1491,
+      "names": [
+        "LsaSetCAPs"
+      ],
+      "target": "advapi32.LsaSetCAPs"
+    },
+    {
+      "ordinal": 1492,
+      "names": [
+        "LsaSetDomainInformationPolicy"
+      ],
+      "target": "advapi32.LsaSetDomainInformationPolicy"
+    },
+    {
+      "ordinal": 1493,
+      "names": [
+        "LsaSetForestTrustInformation2"
+      ],
+      "target": "advapi32.LsaSetForestTrustInformation2"
+    },
+    {
+      "ordinal": 1494,
+      "names": [
+        "LsaSetForestTrustInformation"
+      ],
+      "target": "advapi32.LsaSetForestTrustInformation"
+    },
+    {
+      "ordinal": 1495,
+      "names": [
+        "LsaSetInformationPolicy"
+      ],
+      "target": "advapi32.LsaSetInformationPolicy"
+    },
+    {
+      "ordinal": 1496,
+      "names": [
+        "LsaSetInformationTrustedDomain"
+      ],
+      "target": "advapi32.LsaSetInformationTrustedDomain"
+    },
+    {
+      "ordinal": 1497,
+      "names": [
+        "LsaSetQuotasForAccount"
+      ],
+      "target": "advapi32.LsaSetQuotasForAccount"
+    },
+    {
+      "ordinal": 1498,
+      "names": [
+        "LsaSetSecret"
+      ],
+      "target": "advapi32.LsaSetSecret"
+    },
+    {
+      "ordinal": 1499,
+      "names": [
+        "LsaSetSecurityObject"
+      ],
+      "target": "advapi32.LsaSetSecurityObject"
+    },
+    {
+      "ordinal": 1500,
+      "names": [
+        "LsaSetSystemAccessAccount"
+      ],
+      "target": "advapi32.LsaSetSystemAccessAccount"
+    },
+    {
+      "ordinal": 1501,
+      "names": [
+        "LsaSetTrustedDomainInfoByName"
+      ],
+      "target": "advapi32.LsaSetTrustedDomainInfoByName"
+    },
+    {
+      "ordinal": 1502,
+      "names": [
+        "LsaSetTrustedDomainInformation"
+      ],
+      "target": "advapi32.LsaSetTrustedDomainInformation"
+    },
+    {
+      "ordinal": 1503,
+      "names": [
+        "LsaStorePrivateData"
+      ],
+      "target": "advapi32.LsaStorePrivateData"
+    },
+    {
+      "ordinal": 1504,
+      "names": [
+        "MD4Final"
+      ],
+      "target": "advapi32.MD4Final"
+    },
+    {
+      "ordinal": 1505,
+      "names": [
+        "MD4Init"
+      ],
+      "target": "advapi32.MD4Init"
+    },
+    {
+      "ordinal": 1506,
+      "names": [
+        "MD4Update"
+      ],
+      "target": "advapi32.MD4Update"
+    },
+    {
+      "ordinal": 1507,
+      "names": [
+        "MD5Final"
+      ],
+      "target": "advapi32.MD5Final"
+    },
+    {
+      "ordinal": 1508,
+      "names": [
+        "MD5Init"
+      ],
+      "target": "advapi32.MD5Init"
+    },
+    {
+      "ordinal": 1509,
+      "names": [
+        "MD5Update"
+      ],
+      "target": "advapi32.MD5Update"
+    },
+    {
+      "ordinal": 1510,
+      "names": [
+        "MIDL_user_free_Ext"
+      ],
+      "target": "advapi32.MIDL_user_free_Ext"
+    },
+    {
+      "ordinal": 1511,
+      "names": [
+        "MSChapSrvChangePassword2"
+      ],
+      "target": "advapi32.MSChapSrvChangePassword2"
+    },
+    {
+      "ordinal": 1512,
+      "names": [
+        "MSChapSrvChangePassword"
+      ],
+      "target": "advapi32.MSChapSrvChangePassword"
+    },
+    {
+      "ordinal": 1513,
+      "names": [
+        "MakeAbsoluteSD2"
+      ],
+      "target": "advapi32.MakeAbsoluteSD2"
+    },
+    {
+      "ordinal": 1514,
+      "names": [
+        "MakeAbsoluteSD"
+      ],
+      "target": "advapi32.MakeAbsoluteSD"
+    },
+    {
+      "ordinal": 1515,
+      "names": [
+        "MakeSelfRelativeSD"
+      ],
+      "target": "advapi32.MakeSelfRelativeSD"
+    },
+    {
+      "ordinal": 1516,
+      "names": [
+        "MapGenericMask"
+      ],
+      "target": "advapi32.MapGenericMask"
+    },
+    {
+      "ordinal": 1517,
+      "names": [
+        "NotifyBootConfigStatus"
+      ],
+      "target": "advapi32.NotifyBootConfigStatus"
+    },
+    {
+      "ordinal": 1518,
+      "names": [
+        "NotifyChangeEventLog"
+      ],
+      "target": "advapi32.NotifyChangeEventLog"
+    },
+    {
+      "ordinal": 1519,
+      "names": [
+        "NotifyServiceStatusChange"
+      ],
+      "target": "advapi32.NotifyServiceStatusChange"
+    },
+    {
+      "ordinal": 1520,
+      "names": [
+        "NotifyServiceStatusChangeA"
+      ],
+      "target": "advapi32.NotifyServiceStatusChangeA"
+    },
+    {
+      "ordinal": 1521,
+      "names": [
+        "NotifyServiceStatusChangeW"
+      ],
+      "target": "advapi32.NotifyServiceStatusChangeW"
+    },
+    {
+      "ordinal": 1522,
+      "names": [
+        "NpGetUserName"
+      ],
+      "target": "advapi32.NpGetUserName"
+    },
+    {
+      "ordinal": 1523,
+      "names": [
+        "ObjectCloseAuditAlarmA"
+      ],
+      "target": "advapi32.ObjectCloseAuditAlarmA"
+    },
+    {
+      "ordinal": 1524,
+      "names": [
+        "ObjectCloseAuditAlarmW"
+      ],
+      "target": "advapi32.ObjectCloseAuditAlarmW"
+    },
+    {
+      "ordinal": 1525,
+      "names": [
+        "ObjectDeleteAuditAlarmA"
+      ],
+      "target": "advapi32.ObjectDeleteAuditAlarmA"
+    },
+    {
+      "ordinal": 1526,
+      "names": [
+        "ObjectDeleteAuditAlarmW"
+      ],
+      "target": "advapi32.ObjectDeleteAuditAlarmW"
+    },
+    {
+      "ordinal": 1527,
+      "names": [
+        "ObjectOpenAuditAlarmA"
+      ],
+      "target": "advapi32.ObjectOpenAuditAlarmA"
+    },
+    {
+      "ordinal": 1528,
+      "names": [
+        "ObjectOpenAuditAlarmW"
+      ],
+      "target": "advapi32.ObjectOpenAuditAlarmW"
+    },
+    {
+      "ordinal": 1529,
+      "names": [
+        "ObjectPrivilegeAuditAlarmA"
+      ],
+      "target": "advapi32.ObjectPrivilegeAuditAlarmA"
+    },
+    {
+      "ordinal": 1530,
+      "names": [
+        "ObjectPrivilegeAuditAlarmW"
+      ],
+      "target": "advapi32.ObjectPrivilegeAuditAlarmW"
+    },
+    {
+      "ordinal": 1531,
+      "names": [
+        "OpenBackupEventLogA"
+      ],
+      "target": "advapi32.OpenBackupEventLogA"
+    },
+    {
+      "ordinal": 1532,
+      "names": [
+        "OpenBackupEventLogW"
+      ],
+      "target": "advapi32.OpenBackupEventLogW"
+    },
+    {
+      "ordinal": 1533,
+      "names": [
+        "OpenEncryptedFileRawA"
+      ],
+      "target": "advapi32.OpenEncryptedFileRawA"
+    },
+    {
+      "ordinal": 1534,
+      "names": [
+        "OpenEncryptedFileRawW"
+      ],
+      "target": "advapi32.OpenEncryptedFileRawW"
+    },
+    {
+      "ordinal": 1535,
+      "names": [
+        "OpenEventLogA"
+      ],
+      "target": "advapi32.OpenEventLogA"
+    },
+    {
+      "ordinal": 1536,
+      "names": [
+        "OpenEventLogW"
+      ],
+      "target": "advapi32.OpenEventLogW"
+    },
+    {
+      "ordinal": 1537,
+      "names": [
+        "OpenProcessToken"
+      ],
+      "target": "advapi32.OpenProcessToken"
+    },
+    {
+      "ordinal": 1538,
+      "names": [
+        "OpenSCManagerA"
+      ],
+      "target": "advapi32.OpenSCManagerA"
+    },
+    {
+      "ordinal": 1539,
+      "names": [
+        "OpenSCManagerW"
+      ],
+      "target": "advapi32.OpenSCManagerW"
+    },
+    {
+      "ordinal": 1540,
+      "names": [
+        "OpenServiceA"
+      ],
+      "target": "advapi32.OpenServiceA"
+    },
+    {
+      "ordinal": 1541,
+      "names": [
+        "OpenServiceW"
+      ],
+      "target": "advapi32.OpenServiceW"
+    },
+    {
+      "ordinal": 1542,
+      "names": [
+        "OpenThreadToken"
+      ],
+      "target": "advapi32.OpenThreadToken"
+    },
+    {
+      "ordinal": 1543,
+      "names": [
+        "OpenThreadWaitChainSession"
+      ],
+      "target": "advapi32.OpenThreadWaitChainSession"
+    },
+    {
+      "ordinal": 1544,
+      "names": [
+        "OpenTraceA"
+      ],
+      "target": "advapi32.OpenTraceA"
+    },
+    {
+      "ordinal": 1545,
+      "names": [
+        "OpenTraceW"
+      ],
+      "target": "advapi32.OpenTraceW"
+    },
+    {
+      "ordinal": 1546,
+      "names": [
+        "OperationEnd"
+      ],
+      "target": "advapi32.OperationEnd"
+    },
+    {
+      "ordinal": 1547,
+      "names": [
+        "OperationStart"
+      ],
+      "target": "advapi32.OperationStart"
+    },
+    {
+      "ordinal": 1548,
+      "names": [
+        "PerfAddCounters"
+      ],
+      "target": "advapi32.PerfAddCounters"
+    },
+    {
+      "ordinal": 1549,
+      "names": [
+        "PerfCloseQueryHandle"
+      ],
+      "target": "advapi32.PerfCloseQueryHandle"
+    },
+    {
+      "ordinal": 1550,
+      "names": [
+        "PerfCreateInstance"
+      ],
+      "target": "advapi32.PerfCreateInstance"
+    },
+    {
+      "ordinal": 1551,
+      "names": [
+        "PerfDecrementULongCounterValue"
+      ],
+      "target": "advapi32.PerfDecrementULongCounterValue"
+    },
+    {
+      "ordinal": 1552,
+      "names": [
+        "PerfDecrementULongLongCounterValue"
+      ],
+      "target": "advapi32.PerfDecrementULongLongCounterValue"
+    },
+    {
+      "ordinal": 1553,
+      "names": [
+        "PerfDeleteCounters"
+      ],
+      "target": "advapi32.PerfDeleteCounters"
+    },
+    {
+      "ordinal": 1554,
+      "names": [
+        "PerfDeleteInstance"
+      ],
+      "target": "advapi32.PerfDeleteInstance"
+    },
+    {
+      "ordinal": 1555,
+      "names": [
+        "PerfEnumerateCounterSet"
+      ],
+      "target": "advapi32.PerfEnumerateCounterSet"
+    },
+    {
+      "ordinal": 1556,
+      "names": [
+        "PerfEnumerateCounterSetInstances"
+      ],
+      "target": "advapi32.PerfEnumerateCounterSetInstances"
+    },
+    {
+      "ordinal": 1557,
+      "names": [
+        "PerfIncrementULongCounterValue"
+      ],
+      "target": "advapi32.PerfIncrementULongCounterValue"
+    },
+    {
+      "ordinal": 1558,
+      "names": [
+        "PerfIncrementULongLongCounterValue"
+      ],
+      "target": "advapi32.PerfIncrementULongLongCounterValue"
+    },
+    {
+      "ordinal": 1559,
+      "names": [
+        "PerfOpenQueryHandle"
+      ],
+      "target": "advapi32.PerfOpenQueryHandle"
+    },
+    {
+      "ordinal": 1560,
+      "names": [
+        "PerfQueryCounterData"
+      ],
+      "target": "advapi32.PerfQueryCounterData"
+    },
+    {
+      "ordinal": 1561,
+      "names": [
+        "PerfQueryCounterInfo"
+      ],
+      "target": "advapi32.PerfQueryCounterInfo"
+    },
+    {
+      "ordinal": 1562,
+      "names": [
+        "PerfQueryCounterSetRegistrationInfo"
+      ],
+      "target": "advapi32.PerfQueryCounterSetRegistrationInfo"
+    },
+    {
+      "ordinal": 1563,
+      "names": [
+        "PerfQueryInstance"
+      ],
+      "target": "advapi32.PerfQueryInstance"
+    },
+    {
+      "ordinal": 1564,
+      "names": [
+        "PerfRegCloseKey"
+      ],
+      "target": "advapi32.PerfRegCloseKey"
+    },
+    {
+      "ordinal": 1565,
+      "names": [
+        "PerfRegEnumKey"
+      ],
+      "target": "advapi32.PerfRegEnumKey"
+    },
+    {
+      "ordinal": 1566,
+      "names": [
+        "PerfRegEnumValue"
+      ],
+      "target": "advapi32.PerfRegEnumValue"
+    },
+    {
+      "ordinal": 1567,
+      "names": [
+        "PerfRegQueryInfoKey"
+      ],
+      "target": "advapi32.PerfRegQueryInfoKey"
+    },
+    {
+      "ordinal": 1568,
+      "names": [
+        "PerfRegQueryValue"
+      ],
+      "target": "advapi32.PerfRegQueryValue"
+    },
+    {
+      "ordinal": 1569,
+      "names": [
+        "PerfRegSetValue"
+      ],
+      "target": "advapi32.PerfRegSetValue"
+    },
+    {
+      "ordinal": 1570,
+      "names": [
+        "PerfSetCounterRefValue"
+      ],
+      "target": "advapi32.PerfSetCounterRefValue"
+    },
+    {
+      "ordinal": 1571,
+      "names": [
+        "PerfSetCounterSetInfo"
+      ],
+      "target": "advapi32.PerfSetCounterSetInfo"
+    },
+    {
+      "ordinal": 1572,
+      "names": [
+        "PerfSetULongCounterValue"
+      ],
+      "target": "advapi32.PerfSetULongCounterValue"
+    },
+    {
+      "ordinal": 1573,
+      "names": [
+        "PerfSetULongLongCounterValue"
+      ],
+      "target": "advapi32.PerfSetULongLongCounterValue"
+    },
+    {
+      "ordinal": 1574,
+      "names": [
+        "PerfStartProvider"
+      ],
+      "target": "advapi32.PerfStartProvider"
+    },
+    {
+      "ordinal": 1575,
+      "names": [
+        "PerfStartProviderEx"
+      ],
+      "target": "advapi32.PerfStartProviderEx"
+    },
+    {
+      "ordinal": 1576,
+      "names": [
+        "PerfStopProvider"
+      ],
+      "target": "advapi32.PerfStopProvider"
+    },
+    {
+      "ordinal": 1577,
+      "names": [
+        "PrivilegeCheck"
+      ],
+      "target": "advapi32.PrivilegeCheck"
+    },
+    {
+      "ordinal": 1578,
+      "names": [
+        "PrivilegedServiceAuditAlarmA"
+      ],
+      "target": "advapi32.PrivilegedServiceAuditAlarmA"
+    },
+    {
+      "ordinal": 1579,
+      "names": [
+        "PrivilegedServiceAuditAlarmW"
+      ],
+      "target": "advapi32.PrivilegedServiceAuditAlarmW"
+    },
+    {
+      "ordinal": 1580,
+      "names": [
+        "ProcessIdleTasks"
+      ],
+      "target": "advapi32.ProcessIdleTasks"
+    },
+    {
+      "ordinal": 1581,
+      "names": [
+        "ProcessIdleTasksW"
+      ],
+      "target": "advapi32.ProcessIdleTasksW"
+    },
+    {
+      "ordinal": 1582,
+      "names": [
+        "ProcessTrace"
+      ],
+      "target": "advapi32.ProcessTrace"
+    },
+    {
+      "ordinal": 1583,
+      "names": [
+        "QueryAllTracesA"
+      ],
+      "target": "advapi32.QueryAllTracesA"
+    },
+    {
+      "ordinal": 1584,
+      "names": [
+        "QueryAllTracesW"
+      ],
+      "target": "advapi32.QueryAllTracesW"
+    },
+    {
+      "ordinal": 1585,
+      "names": [
+        "QueryLocalUserServiceName"
+      ],
+      "target": "advapi32.QueryLocalUserServiceName"
+    },
+    {
+      "ordinal": 1586,
+      "names": [
+        "QueryRecoveryAgentsOnEncryptedFile"
+      ],
+      "target": "advapi32.QueryRecoveryAgentsOnEncryptedFile"
+    },
+    {
+      "ordinal": 1587,
+      "names": [
+        "QuerySecurityAccessMask"
+      ],
+      "target": "advapi32.QuerySecurityAccessMask"
+    },
+    {
+      "ordinal": 1588,
+      "names": [
+        "QueryServiceConfig2A"
+      ],
+      "target": "advapi32.QueryServiceConfig2A"
+    },
+    {
+      "ordinal": 1589,
+      "names": [
+        "QueryServiceConfig2W"
+      ],
+      "target": "advapi32.QueryServiceConfig2W"
+    },
+    {
+      "ordinal": 1590,
+      "names": [
+        "QueryServiceConfigA"
+      ],
+      "target": "advapi32.QueryServiceConfigA"
+    },
+    {
+      "ordinal": 1591,
+      "names": [
+        "QueryServiceConfigW"
+      ],
+      "target": "advapi32.QueryServiceConfigW"
+    },
+    {
+      "ordinal": 1592,
+      "names": [
+        "QueryServiceDynamicInformation"
+      ],
+      "target": "advapi32.QueryServiceDynamicInformation"
+    },
+    {
+      "ordinal": 1593,
+      "names": [
+        "QueryServiceLockStatusA"
+      ],
+      "target": "advapi32.QueryServiceLockStatusA"
+    },
+    {
+      "ordinal": 1594,
+      "names": [
+        "QueryServiceLockStatusW"
+      ],
+      "target": "advapi32.QueryServiceLockStatusW"
+    },
+    {
+      "ordinal": 1595,
+      "names": [
+        "QueryServiceObjectSecurity"
+      ],
+      "target": "advapi32.QueryServiceObjectSecurity"
+    },
+    {
+      "ordinal": 1596,
+      "names": [
+        "QueryServiceStatus"
+      ],
+      "target": "advapi32.QueryServiceStatus"
+    },
+    {
+      "ordinal": 1597,
+      "names": [
+        "QueryServiceStatusEx"
+      ],
+      "target": "advapi32.QueryServiceStatusEx"
+    },
+    {
+      "ordinal": 1598,
+      "names": [
+        "QueryTraceA"
+      ],
+      "target": "advapi32.QueryTraceA"
+    },
+    {
+      "ordinal": 1599,
+      "names": [
+        "QueryTraceProcessingHandle"
+      ],
+      "target": "advapi32.QueryTraceProcessingHandle"
+    },
+    {
+      "ordinal": 1600,
+      "names": [
+        "QueryTraceW"
+      ],
+      "target": "advapi32.QueryTraceW"
+    },
+    {
+      "ordinal": 1601,
+      "names": [
+        "QueryUserServiceName"
+      ],
+      "target": "advapi32.QueryUserServiceName"
+    },
+    {
+      "ordinal": 1602,
+      "names": [
+        "QueryUserServiceNameForContext"
+      ],
+      "target": "advapi32.QueryUserServiceNameForContext"
+    },
+    {
+      "ordinal": 1603,
+      "names": [
+        "QueryUsersOnEncryptedFile"
+      ],
+      "target": "advapi32.QueryUsersOnEncryptedFile"
+    },
+    {
+      "ordinal": 1604,
+      "names": [
+        "ReadEncryptedFileRaw"
+      ],
+      "target": "advapi32.ReadEncryptedFileRaw"
+    },
+    {
+      "ordinal": 1605,
+      "names": [
+        "ReadEventLogA"
+      ],
+      "target": "advapi32.ReadEventLogA"
+    },
+    {
+      "ordinal": 1606,
+      "names": [
+        "ReadEventLogW"
+      ],
+      "target": "advapi32.ReadEventLogW"
+    },
+    {
+      "ordinal": 1607,
+      "names": [
+        "RegCloseKey"
+      ],
+      "target": "advapi32.RegCloseKey"
+    },
+    {
+      "ordinal": 1608,
+      "names": [
+        "RegConnectRegistryA"
+      ],
+      "target": "advapi32.RegConnectRegistryA"
+    },
+    {
+      "ordinal": 1609,
+      "names": [
+        "RegConnectRegistryExA"
+      ],
+      "target": "advapi32.RegConnectRegistryExA"
+    },
+    {
+      "ordinal": 1610,
+      "names": [
+        "RegConnectRegistryExW"
+      ],
+      "target": "advapi32.RegConnectRegistryExW"
+    },
+    {
+      "ordinal": 1611,
+      "names": [
+        "RegConnectRegistryW"
+      ],
+      "target": "advapi32.RegConnectRegistryW"
+    },
+    {
+      "ordinal": 1612,
+      "names": [
+        "RegCopyTreeA"
+      ],
+      "target": "advapi32.RegCopyTreeA"
+    },
+    {
+      "ordinal": 1613,
+      "names": [
+        "RegCopyTreeW"
+      ],
+      "target": "advapi32.RegCopyTreeW"
+    },
+    {
+      "ordinal": 1614,
+      "names": [
+        "RegCreateKeyA"
+      ],
+      "target": "advapi32.RegCreateKeyA"
+    },
+    {
+      "ordinal": 1615,
+      "names": [
+        "RegCreateKeyExA"
+      ],
+      "target": "advapi32.RegCreateKeyExA"
+    },
+    {
+      "ordinal": 1616,
+      "names": [
+        "RegCreateKeyExW"
+      ],
+      "target": "advapi32.RegCreateKeyExW"
+    },
+    {
+      "ordinal": 1617,
+      "names": [
+        "RegCreateKeyTransactedA"
+      ],
+      "target": "advapi32.RegCreateKeyTransactedA"
+    },
+    {
+      "ordinal": 1618,
+      "names": [
+        "RegCreateKeyTransactedW"
+      ],
+      "target": "advapi32.RegCreateKeyTransactedW"
+    },
+    {
+      "ordinal": 1619,
+      "names": [
+        "RegCreateKeyW"
+      ],
+      "target": "advapi32.RegCreateKeyW"
+    },
+    {
+      "ordinal": 1620,
+      "names": [
+        "RegDeleteKeyA"
+      ],
+      "target": "advapi32.RegDeleteKeyA"
+    },
+    {
+      "ordinal": 1621,
+      "names": [
+        "RegDeleteKeyExA"
+      ],
+      "target": "advapi32.RegDeleteKeyExA"
+    },
+    {
+      "ordinal": 1622,
+      "names": [
+        "RegDeleteKeyExW"
+      ],
+      "target": "advapi32.RegDeleteKeyExW"
+    },
+    {
+      "ordinal": 1623,
+      "names": [
+        "RegDeleteKeyTransactedA"
+      ],
+      "target": "advapi32.RegDeleteKeyTransactedA"
+    },
+    {
+      "ordinal": 1624,
+      "names": [
+        "RegDeleteKeyTransactedW"
+      ],
+      "target": "advapi32.RegDeleteKeyTransactedW"
+    },
+    {
+      "ordinal": 1625,
+      "names": [
+        "RegDeleteKeyValueA"
+      ],
+      "target": "advapi32.RegDeleteKeyValueA"
+    },
+    {
+      "ordinal": 1626,
+      "names": [
+        "RegDeleteKeyValueW"
+      ],
+      "target": "advapi32.RegDeleteKeyValueW"
+    },
+    {
+      "ordinal": 1627,
+      "names": [
+        "RegDeleteKeyW"
+      ],
+      "target": "advapi32.RegDeleteKeyW"
+    },
+    {
+      "ordinal": 1628,
+      "names": [
+        "RegDeleteTreeA"
+      ],
+      "target": "advapi32.RegDeleteTreeA"
+    },
+    {
+      "ordinal": 1629,
+      "names": [
+        "RegDeleteTreeW"
+      ],
+      "target": "advapi32.RegDeleteTreeW"
+    },
+    {
+      "ordinal": 1630,
+      "names": [
+        "RegDeleteValueA"
+      ],
+      "target": "advapi32.RegDeleteValueA"
+    },
+    {
+      "ordinal": 1631,
+      "names": [
+        "RegDeleteValueW"
+      ],
+      "target": "advapi32.RegDeleteValueW"
+    },
+    {
+      "ordinal": 1632,
+      "names": [
+        "RegDisablePredefinedCache"
+      ],
+      "target": "advapi32.RegDisablePredefinedCache"
+    },
+    {
+      "ordinal": 1633,
+      "names": [
+        "RegDisablePredefinedCacheEx"
+      ],
+      "target": "advapi32.RegDisablePredefinedCacheEx"
+    },
+    {
+      "ordinal": 1634,
+      "names": [
+        "RegDisableReflectionKey"
+      ],
+      "target": "advapi32.RegDisableReflectionKey"
+    },
+    {
+      "ordinal": 1635,
+      "names": [
+        "RegEnableReflectionKey"
+      ],
+      "target": "advapi32.RegEnableReflectionKey"
+    },
+    {
+      "ordinal": 1636,
+      "names": [
+        "RegEnumKeyA"
+      ],
+      "target": "advapi32.RegEnumKeyA"
+    },
+    {
+      "ordinal": 1637,
+      "names": [
+        "RegEnumKeyExA"
+      ],
+      "target": "advapi32.RegEnumKeyExA"
+    },
+    {
+      "ordinal": 1638,
+      "names": [
+        "RegEnumKeyExW"
+      ],
+      "target": "advapi32.RegEnumKeyExW"
+    },
+    {
+      "ordinal": 1639,
+      "names": [
+        "RegEnumKeyW"
+      ],
+      "target": "advapi32.RegEnumKeyW"
+    },
+    {
+      "ordinal": 1640,
+      "names": [
+        "RegEnumValueA"
+      ],
+      "target": "advapi32.RegEnumValueA"
+    },
+    {
+      "ordinal": 1641,
+      "names": [
+        "RegEnumValueW"
+      ],
+      "target": "advapi32.RegEnumValueW"
+    },
+    {
+      "ordinal": 1642,
+      "names": [
+        "RegFlushKey"
+      ],
+      "target": "advapi32.RegFlushKey"
+    },
+    {
+      "ordinal": 1643,
+      "names": [
+        "RegGetKeySecurity"
+      ],
+      "target": "advapi32.RegGetKeySecurity"
+    },
+    {
+      "ordinal": 1644,
+      "names": [
+        "RegGetValueA"
+      ],
+      "target": "_IE9RegGetValueA@28"
+    },
+    {
+      "ordinal": 1645,
+      "names": [
+        "RegGetValueW"
+      ],
+      "target": "_IE9RegGetValueW@28"
+    },
+    {
+      "ordinal": 1646,
+      "names": [
+        "RegLoadAppKeyA"
+      ],
+      "target": "advapi32.RegLoadAppKeyA"
+    },
+    {
+      "ordinal": 1647,
+      "names": [
+        "RegLoadAppKeyW"
+      ],
+      "target": "advapi32.RegLoadAppKeyW"
+    },
+    {
+      "ordinal": 1648,
+      "names": [
+        "RegLoadKeyA"
+      ],
+      "target": "advapi32.RegLoadKeyA"
+    },
+    {
+      "ordinal": 1649,
+      "names": [
+        "RegLoadKeyW"
+      ],
+      "target": "advapi32.RegLoadKeyW"
+    },
+    {
+      "ordinal": 1650,
+      "names": [
+        "RegLoadMUIStringA"
+      ],
+      "target": "advapi32.RegLoadMUIStringA"
+    },
+    {
+      "ordinal": 1651,
+      "names": [
+        "RegLoadMUIStringW"
+      ],
+      "target": "advapi32.RegLoadMUIStringW"
+    },
+    {
+      "ordinal": 1652,
+      "names": [
+        "RegNotifyChangeKeyValue"
+      ],
+      "target": "advapi32.RegNotifyChangeKeyValue"
+    },
+    {
+      "ordinal": 1653,
+      "names": [
+        "RegOpenCurrentUser"
+      ],
+      "target": "advapi32.RegOpenCurrentUser"
+    },
+    {
+      "ordinal": 1654,
+      "names": [
+        "RegOpenKeyA"
+      ],
+      "target": "advapi32.RegOpenKeyA"
+    },
+    {
+      "ordinal": 1655,
+      "names": [
+        "RegOpenKeyExA"
+      ],
+      "target": "advapi32.RegOpenKeyExA"
+    },
+    {
+      "ordinal": 1656,
+      "names": [
+        "RegOpenKeyExW"
+      ],
+      "target": "advapi32.RegOpenKeyExW"
+    },
+    {
+      "ordinal": 1657,
+      "names": [
+        "RegOpenKeyTransactedA"
+      ],
+      "target": "advapi32.RegOpenKeyTransactedA"
+    },
+    {
+      "ordinal": 1658,
+      "names": [
+        "RegOpenKeyTransactedW"
+      ],
+      "target": "advapi32.RegOpenKeyTransactedW"
+    },
+    {
+      "ordinal": 1659,
+      "names": [
+        "RegOpenKeyW"
+      ],
+      "target": "advapi32.RegOpenKeyW"
+    },
+    {
+      "ordinal": 1660,
+      "names": [
+        "RegOpenUserClassesRoot"
+      ],
+      "target": "advapi32.RegOpenUserClassesRoot"
+    },
+    {
+      "ordinal": 1661,
+      "names": [
+        "RegOverridePredefKey"
+      ],
+      "target": "advapi32.RegOverridePredefKey"
+    },
+    {
+      "ordinal": 1662,
+      "names": [
+        "RegQueryInfoKeyA"
+      ],
+      "target": "advapi32.RegQueryInfoKeyA"
+    },
+    {
+      "ordinal": 1663,
+      "names": [
+        "RegQueryInfoKeyW"
+      ],
+      "target": "advapi32.RegQueryInfoKeyW"
+    },
+    {
+      "ordinal": 1664,
+      "names": [
+        "RegQueryMultipleValuesA"
+      ],
+      "target": "advapi32.RegQueryMultipleValuesA"
+    },
+    {
+      "ordinal": 1665,
+      "names": [
+        "RegQueryMultipleValuesW"
+      ],
+      "target": "advapi32.RegQueryMultipleValuesW"
+    },
+    {
+      "ordinal": 1666,
+      "names": [
+        "RegQueryReflectionKey"
+      ],
+      "target": "advapi32.RegQueryReflectionKey"
+    },
+    {
+      "ordinal": 1667,
+      "names": [
+        "RegQueryValueA"
+      ],
+      "target": "advapi32.RegQueryValueA"
+    },
+    {
+      "ordinal": 1668,
+      "names": [
+        "RegQueryValueExA"
+      ],
+      "target": "_IE9RegQueryValueExA@24"
+    },
+    {
+      "ordinal": 1669,
+      "names": [
+        "RegQueryValueExW"
+      ],
+      "target": "_IE9RegQueryValueExW@24"
+    },
+    {
+      "ordinal": 1670,
+      "names": [
+        "RegQueryValueW"
+      ],
+      "target": "advapi32.RegQueryValueW"
+    },
+    {
+      "ordinal": 1671,
+      "names": [
+        "RegRenameKey"
+      ],
+      "target": "advapi32.RegRenameKey"
+    },
+    {
+      "ordinal": 1672,
+      "names": [
+        "RegReplaceKeyA"
+      ],
+      "target": "advapi32.RegReplaceKeyA"
+    },
+    {
+      "ordinal": 1673,
+      "names": [
+        "RegReplaceKeyW"
+      ],
+      "target": "advapi32.RegReplaceKeyW"
+    },
+    {
+      "ordinal": 1674,
+      "names": [
+        "RegRestoreKeyA"
+      ],
+      "target": "advapi32.RegRestoreKeyA"
+    },
+    {
+      "ordinal": 1675,
+      "names": [
+        "RegRestoreKeyW"
+      ],
+      "target": "advapi32.RegRestoreKeyW"
+    },
+    {
+      "ordinal": 1676,
+      "names": [
+        "RegSaveKeyA"
+      ],
+      "target": "advapi32.RegSaveKeyA"
+    },
+    {
+      "ordinal": 1677,
+      "names": [
+        "RegSaveKeyExA"
+      ],
+      "target": "advapi32.RegSaveKeyExA"
+    },
+    {
+      "ordinal": 1678,
+      "names": [
+        "RegSaveKeyExW"
+      ],
+      "target": "advapi32.RegSaveKeyExW"
+    },
+    {
+      "ordinal": 1679,
+      "names": [
+        "RegSaveKeyW"
+      ],
+      "target": "advapi32.RegSaveKeyW"
+    },
+    {
+      "ordinal": 1680,
+      "names": [
+        "RegSetKeySecurity"
+      ],
+      "target": "advapi32.RegSetKeySecurity"
+    },
+    {
+      "ordinal": 1681,
+      "names": [
+        "RegSetKeyValueA"
+      ],
+      "target": "advapi32.RegSetKeyValueA"
+    },
+    {
+      "ordinal": 1682,
+      "names": [
+        "RegSetKeyValueW"
+      ],
+      "target": "advapi32.RegSetKeyValueW"
+    },
+    {
+      "ordinal": 1683,
+      "names": [
+        "RegSetValueA"
+      ],
+      "target": "advapi32.RegSetValueA"
+    },
+    {
+      "ordinal": 1684,
+      "names": [
+        "RegSetValueExA"
+      ],
+      "target": "advapi32.RegSetValueExA"
+    },
+    {
+      "ordinal": 1685,
+      "names": [
+        "RegSetValueExW"
+      ],
+      "target": "advapi32.RegSetValueExW"
+    },
+    {
+      "ordinal": 1686,
+      "names": [
+        "RegSetValueW"
+      ],
+      "target": "advapi32.RegSetValueW"
+    },
+    {
+      "ordinal": 1687,
+      "names": [
+        "RegUnLoadKeyA"
+      ],
+      "target": "advapi32.RegUnLoadKeyA"
+    },
+    {
+      "ordinal": 1688,
+      "names": [
+        "RegUnLoadKeyW"
+      ],
+      "target": "advapi32.RegUnLoadKeyW"
+    },
+    {
+      "ordinal": 1689,
+      "names": [
+        "RegisterEventSourceA"
+      ],
+      "target": "advapi32.RegisterEventSourceA"
+    },
+    {
+      "ordinal": 1690,
+      "names": [
+        "RegisterEventSourceW"
+      ],
+      "target": "advapi32.RegisterEventSourceW"
+    },
+    {
+      "ordinal": 1691,
+      "names": [
+        "RegisterIdleTask"
+      ],
+      "target": "advapi32.RegisterIdleTask"
+    },
+    {
+      "ordinal": 1692,
+      "names": [
+        "RegisterServiceCtrlHandlerA"
+      ],
+      "target": "advapi32.RegisterServiceCtrlHandlerA"
+    },
+    {
+      "ordinal": 1693,
+      "names": [
+        "RegisterServiceCtrlHandlerExA"
+      ],
+      "target": "advapi32.RegisterServiceCtrlHandlerExA"
+    },
+    {
+      "ordinal": 1694,
+      "names": [
+        "RegisterServiceCtrlHandlerExW"
+      ],
+      "target": "advapi32.RegisterServiceCtrlHandlerExW"
+    },
+    {
+      "ordinal": 1695,
+      "names": [
+        "RegisterServiceCtrlHandlerW"
+      ],
+      "target": "advapi32.RegisterServiceCtrlHandlerW"
+    },
+    {
+      "ordinal": 1696,
+      "names": [
+        "RegisterTraceGuidsA"
+      ],
+      "target": "advapi32.RegisterTraceGuidsA"
+    },
+    {
+      "ordinal": 1697,
+      "names": [
+        "RegisterTraceGuidsW"
+      ],
+      "target": "advapi32.RegisterTraceGuidsW"
+    },
+    {
+      "ordinal": 1698,
+      "names": [
+        "RegisterWaitChainCOMCallback"
+      ],
+      "target": "advapi32.RegisterWaitChainCOMCallback"
+    },
+    {
+      "ordinal": 1699,
+      "names": [
+        "RemoteRegEnumKeyWrapper"
+      ],
+      "target": "advapi32.RemoteRegEnumKeyWrapper"
+    },
+    {
+      "ordinal": 1700,
+      "names": [
+        "RemoteRegEnumValueWrapper"
+      ],
+      "target": "advapi32.RemoteRegEnumValueWrapper"
+    },
+    {
+      "ordinal": 1701,
+      "names": [
+        "RemoteRegQueryInfoKeyWrapper"
+      ],
+      "target": "advapi32.RemoteRegQueryInfoKeyWrapper"
+    },
+    {
+      "ordinal": 1702,
+      "names": [
+        "RemoteRegQueryMultipleValues2Wrapper"
+      ],
+      "target": "advapi32.RemoteRegQueryMultipleValues2Wrapper"
+    },
+    {
+      "ordinal": 1703,
+      "names": [
+        "RemoteRegQueryMultipleValuesWrapper"
+      ],
+      "target": "advapi32.RemoteRegQueryMultipleValuesWrapper"
+    },
+    {
+      "ordinal": 1704,
+      "names": [
+        "RemoteRegQueryValueWrapper"
+      ],
+      "target": "advapi32.RemoteRegQueryValueWrapper"
+    },
+    {
+      "ordinal": 1705,
+      "names": [
+        "RemoveTraceCallback"
+      ],
+      "target": "advapi32.RemoveTraceCallback"
+    },
+    {
+      "ordinal": 1706,
+      "names": [
+        "RemoveUsersFromEncryptedFile"
+      ],
+      "target": "advapi32.RemoveUsersFromEncryptedFile"
+    },
+    {
+      "ordinal": 1707,
+      "names": [
+        "ReportEventA"
+      ],
+      "target": "advapi32.ReportEventA"
+    },
+    {
+      "ordinal": 1708,
+      "names": [
+        "ReportEventW"
+      ],
+      "target": "advapi32.ReportEventW"
+    },
+    {
+      "ordinal": 1709,
+      "names": [
+        "RevertToSelf"
+      ],
+      "target": "advapi32.RevertToSelf"
+    },
+    {
+      "ordinal": 1710,
+      "names": [
+        "SafeBaseRegGetKeySecurity"
+      ],
+      "target": "advapi32.SafeBaseRegGetKeySecurity"
+    },
+    {
+      "ordinal": 1711,
+      "names": [
+        "SaferCloseLevel"
+      ],
+      "target": "advapi32.SaferCloseLevel"
+    },
+    {
+      "ordinal": 1712,
+      "names": [
+        "SaferComputeTokenFromLevel"
+      ],
+      "target": "advapi32.SaferComputeTokenFromLevel"
+    },
+    {
+      "ordinal": 1713,
+      "names": [
+        "SaferCreateLevel"
+      ],
+      "target": "advapi32.SaferCreateLevel"
+    },
+    {
+      "ordinal": 1714,
+      "names": [
+        "SaferGetLevelInformation"
+      ],
+      "target": "advapi32.SaferGetLevelInformation"
+    },
+    {
+      "ordinal": 1715,
+      "names": [
+        "SaferGetPolicyInformation"
+      ],
+      "target": "advapi32.SaferGetPolicyInformation"
+    },
+    {
+      "ordinal": 1716,
+      "names": [
+        "SaferIdentifyLevel"
+      ],
+      "target": "advapi32.SaferIdentifyLevel"
+    },
+    {
+      "ordinal": 1717,
+      "names": [
+        "SaferRecordEventLogEntry"
+      ],
+      "target": "advapi32.SaferRecordEventLogEntry"
+    },
+    {
+      "ordinal": 1718,
+      "names": [
+        "SaferSetLevelInformation"
+      ],
+      "target": "advapi32.SaferSetLevelInformation"
+    },
+    {
+      "ordinal": 1719,
+      "names": [
+        "SaferSetPolicyInformation"
+      ],
+      "target": "advapi32.SaferSetPolicyInformation"
+    },
+    {
+      "ordinal": 1720,
+      "names": [
+        "SaferiChangeRegistryScope"
+      ],
+      "target": "advapi32.SaferiChangeRegistryScope"
+    },
+    {
+      "ordinal": 1721,
+      "names": [
+        "SaferiCompareTokenLevels"
+      ],
+      "target": "advapi32.SaferiCompareTokenLevels"
+    },
+    {
+      "ordinal": 1722,
+      "names": [
+        "SaferiIsDllAllowed"
+      ],
+      "target": "advapi32.SaferiIsDllAllowed"
+    },
+    {
+      "ordinal": 1723,
+      "names": [
+        "SaferiIsExecutableFileType"
+      ],
+      "target": "advapi32.SaferiIsExecutableFileType"
+    },
+    {
+      "ordinal": 1724,
+      "names": [
+        "SaferiPopulateDefaultsInRegistry"
+      ],
+      "target": "advapi32.SaferiPopulateDefaultsInRegistry"
+    },
+    {
+      "ordinal": 1725,
+      "names": [
+        "SaferiRecordEventLogEntry"
+      ],
+      "target": "advapi32.SaferiRecordEventLogEntry"
+    },
+    {
+      "ordinal": 1726,
+      "names": [
+        "SaferiSearchMatchingHashRules"
+      ],
+      "target": "advapi32.SaferiSearchMatchingHashRules"
+    },
+    {
+      "ordinal": 1727,
+      "names": [
+        "SetAclInformation"
+      ],
+      "target": "advapi32.SetAclInformation"
+    },
+    {
+      "ordinal": 1728,
+      "names": [
+        "SetEncryptedFileMetadata"
+      ],
+      "target": "advapi32.SetEncryptedFileMetadata"
+    },
+    {
+      "ordinal": 1729,
+      "names": [
+        "SetEntriesInAccessListA"
+      ],
+      "target": "advapi32.SetEntriesInAccessListA"
+    },
+    {
+      "ordinal": 1730,
+      "names": [
+        "SetEntriesInAccessListW"
+      ],
+      "target": "advapi32.SetEntriesInAccessListW"
+    },
+    {
+      "ordinal": 1731,
+      "names": [
+        "SetEntriesInAclA"
+      ],
+      "target": "advapi32.SetEntriesInAclA"
+    },
+    {
+      "ordinal": 1732,
+      "names": [
+        "SetEntriesInAclW"
+      ],
+      "target": "advapi32.SetEntriesInAclW"
+    },
+    {
+      "ordinal": 1733,
+      "names": [
+        "SetEntriesInAuditListA"
+      ],
+      "target": "advapi32.SetEntriesInAuditListA"
+    },
+    {
+      "ordinal": 1734,
+      "names": [
+        "SetEntriesInAuditListW"
+      ],
+      "target": "advapi32.SetEntriesInAuditListW"
+    },
+    {
+      "ordinal": 1735,
+      "names": [
+        "SetFileSecurityA"
+      ],
+      "target": "advapi32.SetFileSecurityA"
+    },
+    {
+      "ordinal": 1736,
+      "names": [
+        "SetFileSecurityW"
+      ],
+      "target": "advapi32.SetFileSecurityW"
+    },
+    {
+      "ordinal": 1737,
+      "names": [
+        "SetInformationCodeAuthzLevelW"
+      ],
+      "target": "advapi32.SetInformationCodeAuthzLevelW"
+    },
+    {
+      "ordinal": 1738,
+      "names": [
+        "SetInformationCodeAuthzPolicyW"
+      ],
+      "target": "advapi32.SetInformationCodeAuthzPolicyW"
+    },
+    {
+      "ordinal": 1739,
+      "names": [
+        "SetKernelObjectSecurity"
+      ],
+      "target": "advapi32.SetKernelObjectSecurity"
+    },
+    {
+      "ordinal": 1740,
+      "names": [
+        "SetNamedSecurityInfoA"
+      ],
+      "target": "advapi32.SetNamedSecurityInfoA"
+    },
+    {
+      "ordinal": 1741,
+      "names": [
+        "SetNamedSecurityInfoExA"
+      ],
+      "target": "advapi32.SetNamedSecurityInfoExA"
+    },
+    {
+      "ordinal": 1742,
+      "names": [
+        "SetNamedSecurityInfoExW"
+      ],
+      "target": "advapi32.SetNamedSecurityInfoExW"
+    },
+    {
+      "ordinal": 1743,
+      "names": [
+        "SetNamedSecurityInfoW"
+      ],
+      "target": "advapi32.SetNamedSecurityInfoW"
+    },
+    {
+      "ordinal": 1744,
+      "names": [
+        "SetPrivateObjectSecurity"
+      ],
+      "target": "advapi32.SetPrivateObjectSecurity"
+    },
+    {
+      "ordinal": 1745,
+      "names": [
+        "SetPrivateObjectSecurityEx"
+      ],
+      "target": "advapi32.SetPrivateObjectSecurityEx"
+    },
+    {
+      "ordinal": 1746,
+      "names": [
+        "SetSecurityAccessMask"
+      ],
+      "target": "advapi32.SetSecurityAccessMask"
+    },
+    {
+      "ordinal": 1747,
+      "names": [
+        "SetSecurityDescriptorControl"
+      ],
+      "target": "advapi32.SetSecurityDescriptorControl"
+    },
+    {
+      "ordinal": 1748,
+      "names": [
+        "SetSecurityDescriptorDacl"
+      ],
+      "target": "advapi32.SetSecurityDescriptorDacl"
+    },
+    {
+      "ordinal": 1749,
+      "names": [
+        "SetSecurityDescriptorGroup"
+      ],
+      "target": "advapi32.SetSecurityDescriptorGroup"
+    },
+    {
+      "ordinal": 1750,
+      "names": [
+        "SetSecurityDescriptorOwner"
+      ],
+      "target": "advapi32.SetSecurityDescriptorOwner"
+    },
+    {
+      "ordinal": 1751,
+      "names": [
+        "SetSecurityDescriptorRMControl"
+      ],
+      "target": "advapi32.SetSecurityDescriptorRMControl"
+    },
+    {
+      "ordinal": 1752,
+      "names": [
+        "SetSecurityDescriptorSacl"
+      ],
+      "target": "advapi32.SetSecurityDescriptorSacl"
+    },
+    {
+      "ordinal": 1753,
+      "names": [
+        "SetSecurityInfo"
+      ],
+      "target": "advapi32.SetSecurityInfo"
+    },
+    {
+      "ordinal": 1754,
+      "names": [
+        "SetSecurityInfoExA"
+      ],
+      "target": "advapi32.SetSecurityInfoExA"
+    },
+    {
+      "ordinal": 1755,
+      "names": [
+        "SetSecurityInfoExW"
+      ],
+      "target": "advapi32.SetSecurityInfoExW"
+    },
+    {
+      "ordinal": 1756,
+      "names": [
+        "SetServiceBits"
+      ],
+      "target": "advapi32.SetServiceBits"
+    },
+    {
+      "ordinal": 1757,
+      "names": [
+        "SetServiceObjectSecurity"
+      ],
+      "target": "advapi32.SetServiceObjectSecurity"
+    },
+    {
+      "ordinal": 1758,
+      "names": [
+        "SetServiceStatus"
+      ],
+      "target": "advapi32.SetServiceStatus"
+    },
+    {
+      "ordinal": 1759,
+      "names": [
+        "SetThreadToken"
+      ],
+      "target": "advapi32.SetThreadToken"
+    },
+    {
+      "ordinal": 1760,
+      "names": [
+        "SetTokenInformation"
+      ],
+      "target": "advapi32.SetTokenInformation"
+    },
+    {
+      "ordinal": 1761,
+      "names": [
+        "SetTraceCallback"
+      ],
+      "target": "advapi32.SetTraceCallback"
+    },
+    {
+      "ordinal": 1762,
+      "names": [
+        "SetUserFileEncryptionKey"
+      ],
+      "target": "advapi32.SetUserFileEncryptionKey"
+    },
+    {
+      "ordinal": 1763,
+      "names": [
+        "SetUserFileEncryptionKeyEx"
+      ],
+      "target": "advapi32.SetUserFileEncryptionKeyEx"
+    },
+    {
+      "ordinal": 1764,
+      "names": [
+        "StartServiceA"
+      ],
+      "target": "advapi32.StartServiceA"
+    },
+    {
+      "ordinal": 1765,
+      "names": [
+        "StartServiceCtrlDispatcherA"
+      ],
+      "target": "advapi32.StartServiceCtrlDispatcherA"
+    },
+    {
+      "ordinal": 1766,
+      "names": [
+        "StartServiceCtrlDispatcherW"
+      ],
+      "target": "advapi32.StartServiceCtrlDispatcherW"
+    },
+    {
+      "ordinal": 1767,
+      "names": [
+        "StartServiceW"
+      ],
+      "target": "advapi32.StartServiceW"
+    },
+    {
+      "ordinal": 1768,
+      "names": [
+        "StartTraceA"
+      ],
+      "target": "advapi32.StartTraceA"
+    },
+    {
+      "ordinal": 1769,
+      "names": [
+        "StartTraceW"
+      ],
+      "target": "advapi32.StartTraceW"
+    },
+    {
+      "ordinal": 1770,
+      "names": [
+        "StopTraceA"
+      ],
+      "target": "advapi32.StopTraceA"
+    },
+    {
+      "ordinal": 1771,
+      "names": [
+        "StopTraceW"
+      ],
+      "target": "advapi32.StopTraceW"
+    },
+    {
+      "ordinal": 1772,
+      "names": [
+        "SystemFunction001"
+      ],
+      "target": "advapi32.SystemFunction001"
+    },
+    {
+      "ordinal": 1773,
+      "names": [
+        "SystemFunction002"
+      ],
+      "target": "advapi32.SystemFunction002"
+    },
+    {
+      "ordinal": 1774,
+      "names": [
+        "SystemFunction003"
+      ],
+      "target": "advapi32.SystemFunction003"
+    },
+    {
+      "ordinal": 1775,
+      "names": [
+        "SystemFunction004"
+      ],
+      "target": "advapi32.SystemFunction004"
+    },
+    {
+      "ordinal": 1776,
+      "names": [
+        "SystemFunction005"
+      ],
+      "target": "advapi32.SystemFunction005"
+    },
+    {
+      "ordinal": 1777,
+      "names": [
+        "SystemFunction006"
+      ],
+      "target": "advapi32.SystemFunction006"
+    },
+    {
+      "ordinal": 1778,
+      "names": [
+        "SystemFunction007"
+      ],
+      "target": "advapi32.SystemFunction007"
+    },
+    {
+      "ordinal": 1779,
+      "names": [
+        "SystemFunction008"
+      ],
+      "target": "advapi32.SystemFunction008"
+    },
+    {
+      "ordinal": 1780,
+      "names": [
+        "SystemFunction009"
+      ],
+      "target": "advapi32.SystemFunction009"
+    },
+    {
+      "ordinal": 1781,
+      "names": [
+        "SystemFunction010"
+      ],
+      "target": "advapi32.SystemFunction010"
+    },
+    {
+      "ordinal": 1782,
+      "names": [
+        "SystemFunction011"
+      ],
+      "target": "advapi32.SystemFunction011"
+    },
+    {
+      "ordinal": 1783,
+      "names": [
+        "SystemFunction012"
+      ],
+      "target": "advapi32.SystemFunction012"
+    },
+    {
+      "ordinal": 1784,
+      "names": [
+        "SystemFunction013"
+      ],
+      "target": "advapi32.SystemFunction013"
+    },
+    {
+      "ordinal": 1785,
+      "names": [
+        "SystemFunction014"
+      ],
+      "target": "advapi32.SystemFunction014"
+    },
+    {
+      "ordinal": 1786,
+      "names": [
+        "SystemFunction015"
+      ],
+      "target": "advapi32.SystemFunction015"
+    },
+    {
+      "ordinal": 1787,
+      "names": [
+        "SystemFunction016"
+      ],
+      "target": "advapi32.SystemFunction016"
+    },
+    {
+      "ordinal": 1788,
+      "names": [
+        "SystemFunction017"
+      ],
+      "target": "advapi32.SystemFunction017"
+    },
+    {
+      "ordinal": 1789,
+      "names": [
+        "SystemFunction018"
+      ],
+      "target": "advapi32.SystemFunction018"
+    },
+    {
+      "ordinal": 1790,
+      "names": [
+        "SystemFunction019"
+      ],
+      "target": "advapi32.SystemFunction019"
+    },
+    {
+      "ordinal": 1791,
+      "names": [
+        "SystemFunction020"
+      ],
+      "target": "advapi32.SystemFunction020"
+    },
+    {
+      "ordinal": 1792,
+      "names": [
+        "SystemFunction021"
+      ],
+      "target": "advapi32.SystemFunction021"
+    },
+    {
+      "ordinal": 1793,
+      "names": [
+        "SystemFunction022"
+      ],
+      "target": "advapi32.SystemFunction022"
+    },
+    {
+      "ordinal": 1794,
+      "names": [
+        "SystemFunction023"
+      ],
+      "target": "advapi32.SystemFunction023"
+    },
+    {
+      "ordinal": 1795,
+      "names": [
+        "SystemFunction024"
+      ],
+      "target": "advapi32.SystemFunction024"
+    },
+    {
+      "ordinal": 1796,
+      "names": [
+        "SystemFunction025"
+      ],
+      "target": "advapi32.SystemFunction025"
+    },
+    {
+      "ordinal": 1797,
+      "names": [
+        "SystemFunction026"
+      ],
+      "target": "advapi32.SystemFunction026"
+    },
+    {
+      "ordinal": 1798,
+      "names": [
+        "SystemFunction027"
+      ],
+      "target": "advapi32.SystemFunction027"
+    },
+    {
+      "ordinal": 1799,
+      "names": [
+        "SystemFunction028"
+      ],
+      "target": "advapi32.SystemFunction028"
+    },
+    {
+      "ordinal": 1800,
+      "names": [
+        "SystemFunction029"
+      ],
+      "target": "advapi32.SystemFunction029"
+    },
+    {
+      "ordinal": 1801,
+      "names": [
+        "SystemFunction030"
+      ],
+      "target": "advapi32.SystemFunction030"
+    },
+    {
+      "ordinal": 1802,
+      "names": [
+        "SystemFunction031"
+      ],
+      "target": "advapi32.SystemFunction031"
+    },
+    {
+      "ordinal": 1803,
+      "names": [
+        "SystemFunction032"
+      ],
+      "target": "advapi32.SystemFunction032"
+    },
+    {
+      "ordinal": 1804,
+      "names": [
+        "SystemFunction033"
+      ],
+      "target": "advapi32.SystemFunction033"
+    },
+    {
+      "ordinal": 1805,
+      "names": [
+        "SystemFunction034"
+      ],
+      "target": "advapi32.SystemFunction034"
+    },
+    {
+      "ordinal": 1806,
+      "names": [
+        "SystemFunction035"
+      ],
+      "target": "advapi32.SystemFunction035"
+    },
+    {
+      "ordinal": 1807,
+      "names": [
+        "SystemFunction036"
+      ],
+      "target": "advapi32.SystemFunction036"
+    },
+    {
+      "ordinal": 1808,
+      "names": [
+        "SystemFunction040"
+      ],
+      "target": "advapi32.SystemFunction040"
+    },
+    {
+      "ordinal": 1809,
+      "names": [
+        "SystemFunction041"
+      ],
+      "target": "advapi32.SystemFunction041"
+    },
+    {
+      "ordinal": 1810,
+      "names": [
+        "TraceEvent"
+      ],
+      "target": "advapi32.TraceEvent"
+    },
+    {
+      "ordinal": 1811,
+      "names": [
+        "TraceEventInstance"
+      ],
+      "target": "advapi32.TraceEventInstance"
+    },
+    {
+      "ordinal": 1812,
+      "names": [
+        "TraceMessage"
+      ],
+      "target": "advapi32.TraceMessage"
+    },
+    {
+      "ordinal": 1813,
+      "names": [
+        "TraceMessageVa"
+      ],
+      "target": "advapi32.TraceMessageVa"
+    },
+    {
+      "ordinal": 1814,
+      "names": [
+        "TraceQueryInformation"
+      ],
+      "target": "advapi32.TraceQueryInformation"
+    },
+    {
+      "ordinal": 1815,
+      "names": [
+        "TraceSetInformation"
+      ],
+      "target": "advapi32.TraceSetInformation"
+    },
+    {
+      "ordinal": 1816,
+      "names": [
+        "TreeResetNamedSecurityInfoA"
+      ],
+      "target": "advapi32.TreeResetNamedSecurityInfoA"
+    },
+    {
+      "ordinal": 1817,
+      "names": [
+        "TreeResetNamedSecurityInfoW"
+      ],
+      "target": "advapi32.TreeResetNamedSecurityInfoW"
+    },
+    {
+      "ordinal": 1818,
+      "names": [
+        "TreeSetNamedSecurityInfoA"
+      ],
+      "target": "advapi32.TreeSetNamedSecurityInfoA"
+    },
+    {
+      "ordinal": 1819,
+      "names": [
+        "TreeSetNamedSecurityInfoW"
+      ],
+      "target": "advapi32.TreeSetNamedSecurityInfoW"
+    },
+    {
+      "ordinal": 1820,
+      "names": [
+        "TrusteeAccessToObjectA"
+      ],
+      "target": "advapi32.TrusteeAccessToObjectA"
+    },
+    {
+      "ordinal": 1821,
+      "names": [
+        "TrusteeAccessToObjectW"
+      ],
+      "target": "advapi32.TrusteeAccessToObjectW"
+    },
+    {
+      "ordinal": 1822,
+      "names": [
+        "UninstallApplication"
+      ],
+      "target": "advapi32.UninstallApplication"
+    },
+    {
+      "ordinal": 1823,
+      "names": [
+        "UnlockServiceDatabase"
+      ],
+      "target": "advapi32.UnlockServiceDatabase"
+    },
+    {
+      "ordinal": 1824,
+      "names": [
+        "UnregisterIdleTask"
+      ],
+      "target": "advapi32.UnregisterIdleTask"
+    },
+    {
+      "ordinal": 1825,
+      "names": [
+        "UnregisterTraceGuids"
+      ],
+      "target": "advapi32.UnregisterTraceGuids"
+    },
+    {
+      "ordinal": 1826,
+      "names": [
+        "UpdateTraceA"
+      ],
+      "target": "advapi32.UpdateTraceA"
+    },
+    {
+      "ordinal": 1827,
+      "names": [
+        "UpdateTraceW"
+      ],
+      "target": "advapi32.UpdateTraceW"
+    },
+    {
+      "ordinal": 1828,
+      "names": [
+        "UsePinForEncryptedFilesA"
+      ],
+      "target": "advapi32.UsePinForEncryptedFilesA"
+    },
+    {
+      "ordinal": 1829,
+      "names": [
+        "UsePinForEncryptedFilesW"
+      ],
+      "target": "advapi32.UsePinForEncryptedFilesW"
+    },
+    {
+      "ordinal": 1830,
+      "names": [
+        "WaitServiceState"
+      ],
+      "target": "advapi32.WaitServiceState"
+    },
+    {
+      "ordinal": 1831,
+      "names": [
+        "WmiCloseBlock"
+      ],
+      "target": "advapi32.WmiCloseBlock"
+    },
+    {
+      "ordinal": 1832,
+      "names": [
+        "WmiDevInstToInstanceNameA"
+      ],
+      "target": "advapi32.WmiDevInstToInstanceNameA"
+    },
+    {
+      "ordinal": 1833,
+      "names": [
+        "WmiDevInstToInstanceNameW"
+      ],
+      "target": "advapi32.WmiDevInstToInstanceNameW"
+    },
+    {
+      "ordinal": 1834,
+      "names": [
+        "WmiEnumerateGuids"
+      ],
+      "target": "advapi32.WmiEnumerateGuids"
+    },
+    {
+      "ordinal": 1835,
+      "names": [
+        "WmiExecuteMethodA"
+      ],
+      "target": "advapi32.WmiExecuteMethodA"
+    },
+    {
+      "ordinal": 1836,
+      "names": [
+        "WmiExecuteMethodW"
+      ],
+      "target": "advapi32.WmiExecuteMethodW"
+    },
+    {
+      "ordinal": 1837,
+      "names": [
+        "WmiFileHandleToInstanceNameA"
+      ],
+      "target": "advapi32.WmiFileHandleToInstanceNameA"
+    },
+    {
+      "ordinal": 1838,
+      "names": [
+        "WmiFileHandleToInstanceNameW"
+      ],
+      "target": "advapi32.WmiFileHandleToInstanceNameW"
+    },
+    {
+      "ordinal": 1839,
+      "names": [
+        "WmiFreeBuffer"
+      ],
+      "target": "advapi32.WmiFreeBuffer"
+    },
+    {
+      "ordinal": 1840,
+      "names": [
+        "WmiMofEnumerateResourcesA"
+      ],
+      "target": "advapi32.WmiMofEnumerateResourcesA"
+    },
+    {
+      "ordinal": 1841,
+      "names": [
+        "WmiMofEnumerateResourcesW"
+      ],
+      "target": "advapi32.WmiMofEnumerateResourcesW"
+    },
+    {
+      "ordinal": 1842,
+      "names": [
+        "WmiNotificationRegistrationA"
+      ],
+      "target": "advapi32.WmiNotificationRegistrationA"
+    },
+    {
+      "ordinal": 1843,
+      "names": [
+        "WmiNotificationRegistrationW"
+      ],
+      "target": "advapi32.WmiNotificationRegistrationW"
+    },
+    {
+      "ordinal": 1844,
+      "names": [
+        "WmiOpenBlock"
+      ],
+      "target": "advapi32.WmiOpenBlock"
+    },
+    {
+      "ordinal": 1845,
+      "names": [
+        "WmiQueryAllDataA"
+      ],
+      "target": "advapi32.WmiQueryAllDataA"
+    },
+    {
+      "ordinal": 1846,
+      "names": [
+        "WmiQueryAllDataMultipleA"
+      ],
+      "target": "advapi32.WmiQueryAllDataMultipleA"
+    },
+    {
+      "ordinal": 1847,
+      "names": [
+        "WmiQueryAllDataMultipleW"
+      ],
+      "target": "advapi32.WmiQueryAllDataMultipleW"
+    },
+    {
+      "ordinal": 1848,
+      "names": [
+        "WmiQueryAllDataW"
+      ],
+      "target": "advapi32.WmiQueryAllDataW"
+    },
+    {
+      "ordinal": 1849,
+      "names": [
+        "WmiQueryGuidInformation"
+      ],
+      "target": "advapi32.WmiQueryGuidInformation"
+    },
+    {
+      "ordinal": 1850,
+      "names": [
+        "WmiQuerySingleInstanceA"
+      ],
+      "target": "advapi32.WmiQuerySingleInstanceA"
+    },
+    {
+      "ordinal": 1851,
+      "names": [
+        "WmiQuerySingleInstanceMultipleA"
+      ],
+      "target": "advapi32.WmiQuerySingleInstanceMultipleA"
+    },
+    {
+      "ordinal": 1852,
+      "names": [
+        "WmiQuerySingleInstanceMultipleW"
+      ],
+      "target": "advapi32.WmiQuerySingleInstanceMultipleW"
+    },
+    {
+      "ordinal": 1853,
+      "names": [
+        "WmiQuerySingleInstanceW"
+      ],
+      "target": "advapi32.WmiQuerySingleInstanceW"
+    },
+    {
+      "ordinal": 1854,
+      "names": [
+        "WmiReceiveNotificationsA"
+      ],
+      "target": "advapi32.WmiReceiveNotificationsA"
+    },
+    {
+      "ordinal": 1855,
+      "names": [
+        "WmiReceiveNotificationsW"
+      ],
+      "target": "advapi32.WmiReceiveNotificationsW"
+    },
+    {
+      "ordinal": 1856,
+      "names": [
+        "WmiSetSingleInstanceA"
+      ],
+      "target": "advapi32.WmiSetSingleInstanceA"
+    },
+    {
+      "ordinal": 1857,
+      "names": [
+        "WmiSetSingleInstanceW"
+      ],
+      "target": "advapi32.WmiSetSingleInstanceW"
+    },
+    {
+      "ordinal": 1858,
+      "names": [
+        "WmiSetSingleItemA"
+      ],
+      "target": "advapi32.WmiSetSingleItemA"
+    },
+    {
+      "ordinal": 1859,
+      "names": [
+        "WmiSetSingleItemW"
+      ],
+      "target": "advapi32.WmiSetSingleItemW"
+    },
+    {
+      "ordinal": 1860,
+      "names": [
+        "WriteEncryptedFileRaw"
+      ],
+      "target": "advapi32.WriteEncryptedFileRaw"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+IE8 LOCAL FUNCTIONAL TESTS AND VISTA PACKAGE — 29 November 2026
+============================================================
+
+Current result
+--------------
+Native IE8 navigation, multiple tabs, refresh stability, download cancellation
+and continued navigation after cancellation pass the local tests. A subsequent
+user-assisted foreground Save passed an exact 65,536-byte fixture comparison.
+See VISTA-SAVE-FIX.txt for current evidence and Vista UI changes. Historical
+inactive-desktop Save failures below remain diagnostic evidence, not a current
+claim that foreground saving fails. Comprehensive downloads remain unverified.
+No browser engine or original browser interface was replaced or patched.
+
+Navigation checks
+-----------------
+PASS: original DOM link from A to B, Back to A, Forward to B.
+PASS: Navigate2 through an HTTP 302 redirect to the expected document.
+PASS: a custom HTTP 404 document with complete HTML/JavaScript markers.
+PASS: original HTML form submission, with value=FORM_SUBMITTED in the URL.
+The new cross-process harness initially passed NULL optional VARIANT pointers
+to Navigate2 and got 0x800706f4 (RPC null-reference-pointer error). Supplying
+separate VT_EMPTY variants fixes that harness call contract. The original
+browser navigation code needed no change.
+
+Multiple-tab checks
+-------------------
+PASS: open a foreground tab and a background tab using the original browser's
+Navigate2 flags; inspect three separate original document windows and markers.
+PASS: navigate the first tab independently while both other pages remain loaded.
+PASS: close the second tab through its original IWebBrowser2 object; exactly
+two document windows remain and their independent D/C page markers still pass.
+The screenshots show the original tab strip and browser controls.
+
+Refresh checks
+--------------
+PASS: 30 initial and 200 extended alternating normal/complete refreshes against
+the local Python fixture server. The 200-refresh run made 201 top-page requests
+and 201 child-frame requests.
+PASS: another 200 refreshes against the portable native loopback server using
+the actual packaged IE8 runtime/harness. Every refresh waits for a higher
+server-generated LOAD_SEQUENCE plus complete document and JavaScript markers.
+Fixtures exercise timed DOM replacement, a table/input/image and an iframe.
+This is bounded stress coverage, not a guarantee of indefinite stability.
+
+Download checks and earlier inactive-desktop Save investigation
+-------------------------------------------------------------
+PASS: the original download UI appears for a rendered link to inert binary data.
+PASS: cancellation of a slow transfer, with the original download dialog gone.
+PASS: navigation to B and its HTML/JavaScript markers after cancellation.
+PASS: the native server's download endpoint returns the exact expected 65,536
+bytes, verified independently by the development-host QA tool.
+
+EARLIER RESULT (superseded by foreground verification): the inactive-desktop Save action
+does not complete. A standard DbgHelp process dump and Microsoft DbgEng analysis
+with the matching public IEFRAME PDB locate the waiting original Safe Open
+dialog and CDialogActivateGuard::AllowDialogCommand. Read-only inspection finds
+activation timestamp 0 and a 500ms delay; Save remains refused. The browser
+process stays alive. Windhawk mods are present in the host's call stacks.
+Evidence does not yet separate the inactive desktop/third-party hooks from a
+foreground compatibility defect. A real foreground Save test is still needed.
+
+Scripted DOM clicks also legitimately encounter IE's original download
+information bar. The final ordinary download test uses the original rendered
+link instead. No global or per-zone security policy was disabled, no guard
+memory was changed, and no executable download was opened.
+
+An experimental activation-notification compatibility wrapper did not resolve
+the failure. It was removed completely from src/compat.cpp and is NOT included
+in the working runtimes or portable build. A research copy remains under
+ie8-functional/compat-safeopen-experiment.cpp, outside CMake. The failure reports
+and minidumps are retained. Saved downloads are explicitly manual/pending in
+the package instructions and are not counted among passing automated tests.
+
+Implementation and test evidence
+--------------------------------
+src/functional_test.cpp: separate native IEFunctionalTest executable. It owns
+its child job and inactive desktop, uses original document/browser COM objects
+and native controls, logs HRESULTs and original module paths, captures final
+windows, and writes a standard process dump on failure. It requires a loopback
+base URL. The original launcher and compatibility implementation are unchanged.
+
+tools/test_ie8_functional.py + tests/ie8-functional.html: controlled loopback
+fixtures, request counters, strict document/script markers, download bytes,
+owned server lifecycle and separate report folders that reject overwriting.
+
+src/local_server.cpp: optional x86/static-runtime native fixture server, bound
+only to 127.0.0.1. It serves local files, dynamic page sequences, redirects,
+404 and binary/slow-transfer fixtures. The Vista target needs no Python.
+
+Key reports:
+  ie8-functional/activation-no-paint-16/navigation.txt and tabs.txt
+  ie8-functional/extended-refresh-09/refresh.txt and request-counts.json
+  ie8-functional/download-hang-07/thread-analysis.txt and activation-guard.txt
+  ie8-functional/cancel-recovery-final/download-cancel.txt
+  vista-portable-qa-20261129/summary.json and native-server.txt
+
+Portable package validation
+---------------------------
+dist/IENative-Vista-Test-20261129.zip contains a portable folder with IENative,
+the preserved IE6/IE7/IE8 private runtimes, native local server, diagnostic
+harnesses, local pages, CMD helpers and READ-ME-FIRST.txt.
+
+All ten exact-folder QA checks passed: three strict local-page checks, three
+actual-launcher checks (IE7/8 include layout/paint/search/icon assertions), IE8
+navigation, tabs, 200 refreshes and cancellation. The final cancellation addition
+also verifies subsequent navigation, using the packaged final harness.
+The native server's pages, placeholder replacement, 404 and binary payload were
+independently checked. Release files are hash-listed; ZIP CRCs were verified.
+202 packaged EXE/DLL files pass x86 and OS/subsystem <=6.0 PE-header checks.
+This is not a full Vista import-availability audit or Vista runtime result.
+
+Preservation and limits
+-----------------------
+662 original-payload/IE7/IE8 runtime files match the initial recovery hashes.
+The installed IE6 recalculation fix, its staged executable, and src/compat.cpp
+match the previous post-fix checkpoint. Existing interactive browsers were not
+closed, and the original full recovery checkpoint was retained.
+See ie8-functional/preservation.json.
+
+Build: MSVC v141, Win32 Release, static CRT, Windows API target 0x0600 and
+subsystem 6.0. Both new helpers use Vista-era APIs. Actual runtime testing here
+was Windows 10 x64 19044. Vista SP2 remains untested; the package is intended
+to obtain that result. Other OSes, modern TLS, broad website compatibility and
+comprehensive download behavior remain unverified.
+
+Reproduce
+---------
+After a normal build, choose a NEW name to preserve existing evidence:
+  python tools/test_ie8_functional.py new-ie8-run --scenarios navigation tabs refresh download-cancel --cycles 200
+To verify Save with real foreground user interaction:
+  python tools/test_ie8_functional.py new-save-run --scenarios download-save --manual-save
+Inactive-desktop Save diagnostics require --diagnose-background-save and do
+not substitute for the foreground test.
+To test on Vista without developer tools, extract the ZIP and follow
+READ-ME-FIRST.txt. Saved downloads must be tested manually in the visible
+original IE8 window; preserve reports/ and any Windows error details.

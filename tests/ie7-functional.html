@@ -1,0 +1,18 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head><title>IE7 local functional page @PAGE@</title>
+<meta http-equiv="X-UA-Compatible" content="IE=7">
+<style type="text/css">body {font:14px Tahoma;margin:32px;color:#18324b} h1 {color:#00599e} #dynamic {border:1px solid #bacbd8;padding:12px}</style>
+</head><body><h1>Original Internet Explorer 7</h1>
+<p>LOCAL_PAGE_MARKER_7_5730 PAGE_@PAGE@</p><p id="sequence">LOAD_SEQUENCE_@SEQUENCE@</p>
+<p id="script">SCRIPT_PENDING</p><div id="dynamic"></div>
+<a id="next" href="/page-b.html">Navigate to B</a>
+<a id="download" href="/download/payload.bin">Download local inert data</a>
+<a id="slow-download" href="/download/slow.bin">Download slowly</a>
+<form action="/form.html" method="get" id="local-form"><input name="value" value="FORM_SUBMITTED"><input id="submit" type="submit" value="Submit"></form>
+<iframe src="/child.html" title="Local child frame"></iframe>
+<script type="text/javascript">
+var cycle=0;
+function mutate(){document.getElementById('dynamic').innerHTML='<table><tr><td>DOM cycle '+(++cycle)+'</td></tr></table><input value="native control"><img src="/refresh-image.gif">';
+ if(cycle<4)setTimeout(mutate,15);else document.getElementById('script').innerText='SCRIPT_MARKER_PASSED: 42';}
+mutate();window.onbeforeunload=function(){document.getElementById('dynamic').innerHTML='Unloading original document';};
+</script></body></html>

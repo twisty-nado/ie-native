@@ -1,0 +1,7791 @@
+{
+  "library": "u6er32",
+  "exports": [
+    {
+      "ordinal": 1502,
+      "names": [],
+      "target": "user32.#1502"
+    },
+    {
+      "ordinal": 1503,
+      "names": [
+        "GetPointerFrameArrivalTimes"
+      ],
+      "target": "user32.GetPointerFrameArrivalTimes"
+    },
+    {
+      "ordinal": 1504,
+      "names": [
+        "Wow64Transition"
+      ],
+      "target": "user32.Wow64Transition"
+    },
+    {
+      "ordinal": 1505,
+      "names": [
+        "ActivateKeyboardLayout"
+      ],
+      "target": "user32.ActivateKeyboardLayout"
+    },
+    {
+      "ordinal": 1506,
+      "names": [
+        "AddClipboardFormatListener"
+      ],
+      "target": "user32.AddClipboardFormatListener"
+    },
+    {
+      "ordinal": 1507,
+      "names": [
+        "AddVisualIdentifier"
+      ],
+      "target": "user32.AddVisualIdentifier"
+    },
+    {
+      "ordinal": 1508,
+      "names": [
+        "AdjustWindowRect"
+      ],
+      "target": "user32.AdjustWindowRect"
+    },
+    {
+      "ordinal": 1509,
+      "names": [
+        "AdjustWindowRectEx"
+      ],
+      "target": "user32.AdjustWindowRectEx"
+    },
+    {
+      "ordinal": 1510,
+      "names": [
+        "AdjustWindowRectExForDpi"
+      ],
+      "target": "user32.AdjustWindowRectExForDpi"
+    },
+    {
+      "ordinal": 1511,
+      "names": [
+        "AlignRects"
+      ],
+      "target": "user32.AlignRects"
+    },
+    {
+      "ordinal": 1512,
+      "names": [
+        "AllowForegroundActivation"
+      ],
+      "target": "user32.AllowForegroundActivation"
+    },
+    {
+      "ordinal": 1513,
+      "names": [
+        "AllowSetForegroundWindow"
+      ],
+      "target": "user32.AllowSetForegroundWindow"
+    },
+    {
+      "ordinal": 1514,
+      "names": [
+        "AnimateWindow"
+      ],
+      "target": "user32.AnimateWindow"
+    },
+    {
+      "ordinal": 1515,
+      "names": [
+        "AnyPopup"
+      ],
+      "target": "user32.AnyPopup"
+    },
+    {
+      "ordinal": 1516,
+      "names": [
+        "AppendMenuA"
+      ],
+      "target": "user32.AppendMenuA"
+    },
+    {
+      "ordinal": 1517,
+      "names": [
+        "AppendMenuW"
+      ],
+      "target": "user32.AppendMenuW"
+    },
+    {
+      "ordinal": 1518,
+      "names": [
+        "AreDpiAwarenessContextsEqual"
+      ],
+      "target": "user32.AreDpiAwarenessContextsEqual"
+    },
+    {
+      "ordinal": 1519,
+      "names": [
+        "ArrangeIconicWindows"
+      ],
+      "target": "user32.ArrangeIconicWindows"
+    },
+    {
+      "ordinal": 1520,
+      "names": [
+        "AttachThreadInput"
+      ],
+      "target": "user32.AttachThreadInput"
+    },
+    {
+      "ordinal": 1521,
+      "names": [
+        "BeginDeferWindowPos"
+      ],
+      "target": "user32.BeginDeferWindowPos"
+    },
+    {
+      "ordinal": 1522,
+      "names": [
+        "BeginPaint"
+      ],
+      "target": "user32.BeginPaint"
+    },
+    {
+      "ordinal": 1523,
+      "names": [
+        "BlockInput"
+      ],
+      "target": "user32.BlockInput"
+    },
+    {
+      "ordinal": 1524,
+      "names": [
+        "BringWindowToTop"
+      ],
+      "target": "user32.BringWindowToTop"
+    },
+    {
+      "ordinal": 1525,
+      "names": [
+        "BroadcastSystemMessage"
+      ],
+      "target": "user32.BroadcastSystemMessage"
+    },
+    {
+      "ordinal": 1526,
+      "names": [
+        "BroadcastSystemMessageA"
+      ],
+      "target": "user32.BroadcastSystemMessageA"
+    },
+    {
+      "ordinal": 1527,
+      "names": [
+        "BroadcastSystemMessageExA"
+      ],
+      "target": "user32.BroadcastSystemMessageExA"
+    },
+    {
+      "ordinal": 1528,
+      "names": [
+        "BroadcastSystemMessageExW"
+      ],
+      "target": "user32.BroadcastSystemMessageExW"
+    },
+    {
+      "ordinal": 1529,
+      "names": [
+        "BroadcastSystemMessageW"
+      ],
+      "target": "user32.BroadcastSystemMessageW"
+    },
+    {
+      "ordinal": 1530,
+      "names": [
+        "BuildReasonArray"
+      ],
+      "target": "user32.BuildReasonArray"
+    },
+    {
+      "ordinal": 1531,
+      "names": [
+        "CalcMenuBar"
+      ],
+      "target": "user32.CalcMenuBar"
+    },
+    {
+      "ordinal": 1532,
+      "names": [
+        "CalculatePopupWindowPosition"
+      ],
+      "target": "user32.CalculatePopupWindowPosition"
+    },
+    {
+      "ordinal": 1533,
+      "names": [
+        "CallMsgFilter"
+      ],
+      "target": "user32.CallMsgFilter"
+    },
+    {
+      "ordinal": 1534,
+      "names": [
+        "CallMsgFilterA"
+      ],
+      "target": "user32.CallMsgFilterA"
+    },
+    {
+      "ordinal": 1535,
+      "names": [
+        "CallMsgFilterW"
+      ],
+      "target": "user32.CallMsgFilterW"
+    },
+    {
+      "ordinal": 1536,
+      "names": [
+        "CallNextHookEx"
+      ],
+      "target": "user32.CallNextHookEx"
+    },
+    {
+      "ordinal": 1537,
+      "names": [
+        "CallWindowProcA"
+      ],
+      "target": "user32.CallWindowProcA"
+    },
+    {
+      "ordinal": 1538,
+      "names": [
+        "CallWindowProcW"
+      ],
+      "target": "user32.CallWindowProcW"
+    },
+    {
+      "ordinal": 1539,
+      "names": [
+        "CancelShutdown"
+      ],
+      "target": "user32.CancelShutdown"
+    },
+    {
+      "ordinal": 1540,
+      "names": [
+        "CascadeChildWindows"
+      ],
+      "target": "user32.CascadeChildWindows"
+    },
+    {
+      "ordinal": 1541,
+      "names": [
+        "CascadeWindows"
+      ],
+      "target": "user32.CascadeWindows"
+    },
+    {
+      "ordinal": 1542,
+      "names": [
+        "ChangeClipboardChain"
+      ],
+      "target": "user32.ChangeClipboardChain"
+    },
+    {
+      "ordinal": 1543,
+      "names": [
+        "ChangeDisplaySettingsA"
+      ],
+      "target": "user32.ChangeDisplaySettingsA"
+    },
+    {
+      "ordinal": 1544,
+      "names": [
+        "ChangeDisplaySettingsExA"
+      ],
+      "target": "user32.ChangeDisplaySettingsExA"
+    },
+    {
+      "ordinal": 1545,
+      "names": [
+        "ChangeDisplaySettingsExW"
+      ],
+      "target": "user32.ChangeDisplaySettingsExW"
+    },
+    {
+      "ordinal": 1546,
+      "names": [
+        "ChangeDisplaySettingsW"
+      ],
+      "target": "user32.ChangeDisplaySettingsW"
+    },
+    {
+      "ordinal": 1547,
+      "names": [
+        "ChangeMenuA"
+      ],
+      "target": "user32.ChangeMenuA"
+    },
+    {
+      "ordinal": 1548,
+      "names": [
+        "ChangeMenuW"
+      ],
+      "target": "user32.ChangeMenuW"
+    },
+    {
+      "ordinal": 1549,
+      "names": [
+        "ChangeWindowMessageFilter"
+      ],
+      "target": "user32.ChangeWindowMessageFilter"
+    },
+    {
+      "ordinal": 1550,
+      "names": [],
+      "target": "user32.#1550"
+    },
+    {
+      "ordinal": 1551,
+      "names": [],
+      "target": "user32.#1551"
+    },
+    {
+      "ordinal": 1552,
+      "names": [],
+      "target": "user32.#1552"
+    },
+    {
+      "ordinal": 1553,
+      "names": [
+        "DwmGetDxRgn"
+      ],
+      "target": "user32.DwmGetDxRgn"
+    },
+    {
+      "ordinal": 1554,
+      "names": [],
+      "target": "user32.#1554"
+    },
+    {
+      "ordinal": 1555,
+      "names": [
+        "ChangeWindowMessageFilterEx"
+      ],
+      "target": "user32.ChangeWindowMessageFilterEx"
+    },
+    {
+      "ordinal": 1556,
+      "names": [
+        "CharLowerA"
+      ],
+      "target": "user32.CharLowerA"
+    },
+    {
+      "ordinal": 1557,
+      "names": [
+        "CharLowerBuffA"
+      ],
+      "target": "user32.CharLowerBuffA"
+    },
+    {
+      "ordinal": 1558,
+      "names": [
+        "CharLowerBuffW"
+      ],
+      "target": "user32.CharLowerBuffW"
+    },
+    {
+      "ordinal": 1559,
+      "names": [
+        "CharLowerW"
+      ],
+      "target": "user32.CharLowerW"
+    },
+    {
+      "ordinal": 1560,
+      "names": [
+        "CharNextA"
+      ],
+      "target": "user32.CharNextA"
+    },
+    {
+      "ordinal": 1561,
+      "names": [
+        "CharNextExA"
+      ],
+      "target": "user32.CharNextExA"
+    },
+    {
+      "ordinal": 1562,
+      "names": [
+        "CharNextW"
+      ],
+      "target": "user32.CharNextW"
+    },
+    {
+      "ordinal": 1563,
+      "names": [
+        "CharPrevA"
+      ],
+      "target": "user32.CharPrevA"
+    },
+    {
+      "ordinal": 1564,
+      "names": [
+        "CharPrevExA"
+      ],
+      "target": "user32.CharPrevExA"
+    },
+    {
+      "ordinal": 1565,
+      "names": [
+        "CharPrevW"
+      ],
+      "target": "user32.CharPrevW"
+    },
+    {
+      "ordinal": 1566,
+      "names": [
+        "CharToOemA"
+      ],
+      "target": "user32.CharToOemA"
+    },
+    {
+      "ordinal": 1567,
+      "names": [
+        "CharToOemBuffA"
+      ],
+      "target": "user32.CharToOemBuffA"
+    },
+    {
+      "ordinal": 1568,
+      "names": [
+        "CharToOemBuffW"
+      ],
+      "target": "user32.CharToOemBuffW"
+    },
+    {
+      "ordinal": 1569,
+      "names": [
+        "CharToOemW"
+      ],
+      "target": "user32.CharToOemW"
+    },
+    {
+      "ordinal": 1570,
+      "names": [
+        "CharUpperA"
+      ],
+      "target": "user32.CharUpperA"
+    },
+    {
+      "ordinal": 1571,
+      "names": [
+        "CharUpperBuffA"
+      ],
+      "target": "user32.CharUpperBuffA"
+    },
+    {
+      "ordinal": 1572,
+      "names": [
+        "CharUpperBuffW"
+      ],
+      "target": "user32.CharUpperBuffW"
+    },
+    {
+      "ordinal": 1573,
+      "names": [
+        "CharUpperW"
+      ],
+      "target": "user32.CharUpperW"
+    },
+    {
+      "ordinal": 1574,
+      "names": [
+        "CheckBannedOneCoreTransformApi"
+      ],
+      "target": "user32.CheckBannedOneCoreTransformApi"
+    },
+    {
+      "ordinal": 1575,
+      "names": [
+        "CheckDBCSEnabledExt"
+      ],
+      "target": "user32.CheckDBCSEnabledExt"
+    },
+    {
+      "ordinal": 1576,
+      "names": [
+        "CheckDlgButton"
+      ],
+      "target": "user32.CheckDlgButton"
+    },
+    {
+      "ordinal": 1577,
+      "names": [
+        "CheckMenuItem"
+      ],
+      "target": "user32.CheckMenuItem"
+    },
+    {
+      "ordinal": 1578,
+      "names": [
+        "CheckMenuRadioItem"
+      ],
+      "target": "user32.CheckMenuRadioItem"
+    },
+    {
+      "ordinal": 1579,
+      "names": [
+        "CheckProcessForClipboardAccess"
+      ],
+      "target": "user32.CheckProcessForClipboardAccess"
+    },
+    {
+      "ordinal": 1580,
+      "names": [
+        "CheckProcessSession"
+      ],
+      "target": "user32.CheckProcessSession"
+    },
+    {
+      "ordinal": 1581,
+      "names": [
+        "CheckRadioButton"
+      ],
+      "target": "user32.CheckRadioButton"
+    },
+    {
+      "ordinal": 1582,
+      "names": [
+        "CheckWindowThreadDesktop"
+      ],
+      "target": "user32.CheckWindowThreadDesktop"
+    },
+    {
+      "ordinal": 1583,
+      "names": [
+        "ChildWindowFromPoint"
+      ],
+      "target": "user32.ChildWindowFromPoint"
+    },
+    {
+      "ordinal": 1584,
+      "names": [
+        "ChildWindowFromPointEx"
+      ],
+      "target": "user32.ChildWindowFromPointEx"
+    },
+    {
+      "ordinal": 1585,
+      "names": [
+        "CliImmSetHotKey"
+      ],
+      "target": "user32.CliImmSetHotKey"
+    },
+    {
+      "ordinal": 1586,
+      "names": [
+        "ClientThreadSetup"
+      ],
+      "target": "user32.ClientThreadSetup"
+    },
+    {
+      "ordinal": 1587,
+      "names": [
+        "ClientToScreen"
+      ],
+      "target": "user32.ClientToScreen"
+    },
+    {
+      "ordinal": 1588,
+      "names": [
+        "ClipCursor"
+      ],
+      "target": "user32.ClipCursor"
+    },
+    {
+      "ordinal": 1589,
+      "names": [
+        "CloseClipboard"
+      ],
+      "target": "user32.CloseClipboard"
+    },
+    {
+      "ordinal": 1590,
+      "names": [
+        "CloseDesktop"
+      ],
+      "target": "user32.CloseDesktop"
+    },
+    {
+      "ordinal": 1591,
+      "names": [
+        "CloseGestureInfoHandle"
+      ],
+      "target": "user32.CloseGestureInfoHandle"
+    },
+    {
+      "ordinal": 1592,
+      "names": [
+        "CloseTouchInputHandle"
+      ],
+      "target": "user32.CloseTouchInputHandle"
+    },
+    {
+      "ordinal": 1593,
+      "names": [
+        "CloseWindow"
+      ],
+      "target": "user32.CloseWindow"
+    },
+    {
+      "ordinal": 1594,
+      "names": [
+        "CloseWindowStation"
+      ],
+      "target": "user32.CloseWindowStation"
+    },
+    {
+      "ordinal": 1595,
+      "names": [
+        "ConsoleControl"
+      ],
+      "target": "user32.ConsoleControl"
+    },
+    {
+      "ordinal": 1596,
+      "names": [
+        "ControlMagnification"
+      ],
+      "target": "user32.ControlMagnification"
+    },
+    {
+      "ordinal": 1597,
+      "names": [
+        "CopyAcceleratorTableA"
+      ],
+      "target": "user32.CopyAcceleratorTableA"
+    },
+    {
+      "ordinal": 1598,
+      "names": [
+        "CopyAcceleratorTableW"
+      ],
+      "target": "user32.CopyAcceleratorTableW"
+    },
+    {
+      "ordinal": 1599,
+      "names": [
+        "CopyIcon"
+      ],
+      "target": "user32.CopyIcon"
+    },
+    {
+      "ordinal": 1600,
+      "names": [
+        "CopyImage"
+      ],
+      "target": "user32.CopyImage"
+    },
+    {
+      "ordinal": 1601,
+      "names": [
+        "CopyRect"
+      ],
+      "target": "user32.CopyRect"
+    },
+    {
+      "ordinal": 1602,
+      "names": [
+        "CountClipboardFormats"
+      ],
+      "target": "user32.CountClipboardFormats"
+    },
+    {
+      "ordinal": 1603,
+      "names": [
+        "CreateAcceleratorTableA"
+      ],
+      "target": "user32.CreateAcceleratorTableA"
+    },
+    {
+      "ordinal": 1604,
+      "names": [
+        "CreateAcceleratorTableW"
+      ],
+      "target": "user32.CreateAcceleratorTableW"
+    },
+    {
+      "ordinal": 1605,
+      "names": [
+        "CreateCaret"
+      ],
+      "target": "user32.CreateCaret"
+    },
+    {
+      "ordinal": 1606,
+      "names": [
+        "CreateCursor"
+      ],
+      "target": "user32.CreateCursor"
+    },
+    {
+      "ordinal": 1607,
+      "names": [
+        "CreateDCompositionHwndTarget"
+      ],
+      "target": "user32.CreateDCompositionHwndTarget"
+    },
+    {
+      "ordinal": 1608,
+      "names": [
+        "CreateDesktopA"
+      ],
+      "target": "user32.CreateDesktopA"
+    },
+    {
+      "ordinal": 1609,
+      "names": [
+        "CreateDesktopExA"
+      ],
+      "target": "user32.CreateDesktopExA"
+    },
+    {
+      "ordinal": 1610,
+      "names": [
+        "CreateDesktopExW"
+      ],
+      "target": "user32.CreateDesktopExW"
+    },
+    {
+      "ordinal": 1611,
+      "names": [
+        "CreateDesktopW"
+      ],
+      "target": "user32.CreateDesktopW"
+    },
+    {
+      "ordinal": 1612,
+      "names": [
+        "CreateDialogIndirectParamA"
+      ],
+      "target": "user32.CreateDialogIndirectParamA"
+    },
+    {
+      "ordinal": 1613,
+      "names": [
+        "CreateDialogIndirectParamAorW"
+      ],
+      "target": "user32.CreateDialogIndirectParamAorW"
+    },
+    {
+      "ordinal": 1614,
+      "names": [
+        "CreateDialogIndirectParamW"
+      ],
+      "target": "user32.CreateDialogIndirectParamW"
+    },
+    {
+      "ordinal": 1615,
+      "names": [
+        "CreateDialogParamA"
+      ],
+      "target": "user32.CreateDialogParamA"
+    },
+    {
+      "ordinal": 1616,
+      "names": [
+        "CreateDialogParamW"
+      ],
+      "target": "user32.CreateDialogParamW"
+    },
+    {
+      "ordinal": 1617,
+      "names": [
+        "CreateIcon"
+      ],
+      "target": "user32.CreateIcon"
+    },
+    {
+      "ordinal": 1618,
+      "names": [
+        "CreateIconFromResource"
+      ],
+      "target": "user32.CreateIconFromResource"
+    },
+    {
+      "ordinal": 1619,
+      "names": [
+        "CreateIconFromResourceEx"
+      ],
+      "target": "user32.CreateIconFromResourceEx"
+    },
+    {
+      "ordinal": 1620,
+      "names": [
+        "CreateIconIndirect"
+      ],
+      "target": "user32.CreateIconIndirect"
+    },
+    {
+      "ordinal": 1621,
+      "names": [
+        "CreateMDIWindowA"
+      ],
+      "target": "user32.CreateMDIWindowA"
+    },
+    {
+      "ordinal": 1622,
+      "names": [
+        "CreateMDIWindowW"
+      ],
+      "target": "user32.CreateMDIWindowW"
+    },
+    {
+      "ordinal": 1623,
+      "names": [
+        "CreateMenu"
+      ],
+      "target": "user32.CreateMenu"
+    },
+    {
+      "ordinal": 1624,
+      "names": [
+        "CreatePopupMenu"
+      ],
+      "target": "user32.CreatePopupMenu"
+    },
+    {
+      "ordinal": 1625,
+      "names": [
+        "CreateSyntheticPointerDevice"
+      ],
+      "target": "user32.CreateSyntheticPointerDevice"
+    },
+    {
+      "ordinal": 1626,
+      "names": [
+        "CreateSystemThreads"
+      ],
+      "target": "user32.CreateSystemThreads"
+    },
+    {
+      "ordinal": 1627,
+      "names": [
+        "CreateWindowExA"
+      ],
+      "target": "_CompatCreateWindowExA@48"
+    },
+    {
+      "ordinal": 1628,
+      "names": [
+        "CreateWindowExW"
+      ],
+      "target": "_CompatCreateWindowExW@48"
+    },
+    {
+      "ordinal": 1629,
+      "names": [
+        "CreateWindowInBand"
+      ],
+      "target": "user32.CreateWindowInBand"
+    },
+    {
+      "ordinal": 1630,
+      "names": [
+        "CreateWindowInBandEx"
+      ],
+      "target": "user32.CreateWindowInBandEx"
+    },
+    {
+      "ordinal": 1631,
+      "names": [
+        "CreateWindowIndirect"
+      ],
+      "target": "user32.CreateWindowIndirect"
+    },
+    {
+      "ordinal": 1632,
+      "names": [
+        "CreateWindowStationA"
+      ],
+      "target": "user32.CreateWindowStationA"
+    },
+    {
+      "ordinal": 1633,
+      "names": [
+        "CreateWindowStationW"
+      ],
+      "target": "user32.CreateWindowStationW"
+    },
+    {
+      "ordinal": 1634,
+      "names": [
+        "CsrBroadcastSystemMessageExW"
+      ],
+      "target": "user32.CsrBroadcastSystemMessageExW"
+    },
+    {
+      "ordinal": 1635,
+      "names": [
+        "CtxInitUser32"
+      ],
+      "target": "user32.CtxInitUser32"
+    },
+    {
+      "ordinal": 1636,
+      "names": [
+        "DdeAbandonTransaction"
+      ],
+      "target": "user32.DdeAbandonTransaction"
+    },
+    {
+      "ordinal": 1637,
+      "names": [
+        "DdeAccessData"
+      ],
+      "target": "user32.DdeAccessData"
+    },
+    {
+      "ordinal": 1638,
+      "names": [
+        "DdeAddData"
+      ],
+      "target": "user32.DdeAddData"
+    },
+    {
+      "ordinal": 1639,
+      "names": [
+        "DdeClientTransaction"
+      ],
+      "target": "user32.DdeClientTransaction"
+    },
+    {
+      "ordinal": 1640,
+      "names": [
+        "DdeCmpStringHandles"
+      ],
+      "target": "user32.DdeCmpStringHandles"
+    },
+    {
+      "ordinal": 1641,
+      "names": [
+        "DdeConnect"
+      ],
+      "target": "user32.DdeConnect"
+    },
+    {
+      "ordinal": 1642,
+      "names": [
+        "DdeConnectList"
+      ],
+      "target": "user32.DdeConnectList"
+    },
+    {
+      "ordinal": 1643,
+      "names": [
+        "DdeCreateDataHandle"
+      ],
+      "target": "user32.DdeCreateDataHandle"
+    },
+    {
+      "ordinal": 1644,
+      "names": [
+        "DdeCreateStringHandleA"
+      ],
+      "target": "user32.DdeCreateStringHandleA"
+    },
+    {
+      "ordinal": 1645,
+      "names": [
+        "DdeCreateStringHandleW"
+      ],
+      "target": "user32.DdeCreateStringHandleW"
+    },
+    {
+      "ordinal": 1646,
+      "names": [
+        "DdeDisconnect"
+      ],
+      "target": "user32.DdeDisconnect"
+    },
+    {
+      "ordinal": 1647,
+      "names": [
+        "DdeDisconnectList"
+      ],
+      "target": "user32.DdeDisconnectList"
+    },
+    {
+      "ordinal": 1648,
+      "names": [
+        "DdeEnableCallback"
+      ],
+      "target": "user32.DdeEnableCallback"
+    },
+    {
+      "ordinal": 1649,
+      "names": [
+        "DdeFreeDataHandle"
+      ],
+      "target": "user32.DdeFreeDataHandle"
+    },
+    {
+      "ordinal": 1650,
+      "names": [
+        "DdeFreeStringHandle"
+      ],
+      "target": "user32.DdeFreeStringHandle"
+    },
+    {
+      "ordinal": 1651,
+      "names": [
+        "DdeGetData"
+      ],
+      "target": "user32.DdeGetData"
+    },
+    {
+      "ordinal": 1652,
+      "names": [
+        "DdeGetLastError"
+      ],
+      "target": "user32.DdeGetLastError"
+    },
+    {
+      "ordinal": 1653,
+      "names": [
+        "DdeGetQualityOfService"
+      ],
+      "target": "user32.DdeGetQualityOfService"
+    },
+    {
+      "ordinal": 1654,
+      "names": [
+        "DdeImpersonateClient"
+      ],
+      "target": "user32.DdeImpersonateClient"
+    },
+    {
+      "ordinal": 1655,
+      "names": [
+        "DdeInitializeA"
+      ],
+      "target": "user32.DdeInitializeA"
+    },
+    {
+      "ordinal": 1656,
+      "names": [
+        "DdeInitializeW"
+      ],
+      "target": "user32.DdeInitializeW"
+    },
+    {
+      "ordinal": 1657,
+      "names": [
+        "DdeKeepStringHandle"
+      ],
+      "target": "user32.DdeKeepStringHandle"
+    },
+    {
+      "ordinal": 1658,
+      "names": [
+        "DdeNameService"
+      ],
+      "target": "user32.DdeNameService"
+    },
+    {
+      "ordinal": 1659,
+      "names": [
+        "DdePostAdvise"
+      ],
+      "target": "user32.DdePostAdvise"
+    },
+    {
+      "ordinal": 1660,
+      "names": [
+        "DdeQueryConvInfo"
+      ],
+      "target": "user32.DdeQueryConvInfo"
+    },
+    {
+      "ordinal": 1661,
+      "names": [
+        "DdeQueryNextServer"
+      ],
+      "target": "user32.DdeQueryNextServer"
+    },
+    {
+      "ordinal": 1662,
+      "names": [
+        "DdeQueryStringA"
+      ],
+      "target": "user32.DdeQueryStringA"
+    },
+    {
+      "ordinal": 1663,
+      "names": [
+        "DdeQueryStringW"
+      ],
+      "target": "user32.DdeQueryStringW"
+    },
+    {
+      "ordinal": 1664,
+      "names": [
+        "DdeReconnect"
+      ],
+      "target": "user32.DdeReconnect"
+    },
+    {
+      "ordinal": 1665,
+      "names": [
+        "DdeSetQualityOfService"
+      ],
+      "target": "user32.DdeSetQualityOfService"
+    },
+    {
+      "ordinal": 1666,
+      "names": [
+        "DdeSetUserHandle"
+      ],
+      "target": "user32.DdeSetUserHandle"
+    },
+    {
+      "ordinal": 1667,
+      "names": [
+        "DdeUnaccessData"
+      ],
+      "target": "user32.DdeUnaccessData"
+    },
+    {
+      "ordinal": 1668,
+      "names": [
+        "DdeUninitialize"
+      ],
+      "target": "user32.DdeUninitialize"
+    },
+    {
+      "ordinal": 1669,
+      "names": [
+        "DefDlgProcA"
+      ],
+      "target": "user32.DefDlgProcA"
+    },
+    {
+      "ordinal": 1670,
+      "names": [
+        "DefDlgProcW"
+      ],
+      "target": "user32.DefDlgProcW"
+    },
+    {
+      "ordinal": 1671,
+      "names": [
+        "DefFrameProcA"
+      ],
+      "target": "user32.DefFrameProcA"
+    },
+    {
+      "ordinal": 1672,
+      "names": [
+        "DefFrameProcW"
+      ],
+      "target": "user32.DefFrameProcW"
+    },
+    {
+      "ordinal": 1673,
+      "names": [
+        "DefMDIChildProcA"
+      ],
+      "target": "user32.DefMDIChildProcA"
+    },
+    {
+      "ordinal": 1674,
+      "names": [
+        "DefMDIChildProcW"
+      ],
+      "target": "user32.DefMDIChildProcW"
+    },
+    {
+      "ordinal": 1675,
+      "names": [
+        "DefRawInputProc"
+      ],
+      "target": "user32.DefRawInputProc"
+    },
+    {
+      "ordinal": 1676,
+      "names": [
+        "DefWindowProcA"
+      ],
+      "target": "user32.DefWindowProcA"
+    },
+    {
+      "ordinal": 1677,
+      "names": [
+        "DefWindowProcW"
+      ],
+      "target": "user32.DefWindowProcW"
+    },
+    {
+      "ordinal": 1678,
+      "names": [
+        "DeferWindowPos"
+      ],
+      "target": "user32.DeferWindowPos"
+    },
+    {
+      "ordinal": 1679,
+      "names": [
+        "DeferWindowPosAndBand"
+      ],
+      "target": "user32.DeferWindowPosAndBand"
+    },
+    {
+      "ordinal": 1680,
+      "names": [
+        "DeleteMenu"
+      ],
+      "target": "user32.DeleteMenu"
+    },
+    {
+      "ordinal": 1681,
+      "names": [
+        "DeregisterShellHookWindow"
+      ],
+      "target": "user32.DeregisterShellHookWindow"
+    },
+    {
+      "ordinal": 1682,
+      "names": [
+        "DestroyAcceleratorTable"
+      ],
+      "target": "user32.DestroyAcceleratorTable"
+    },
+    {
+      "ordinal": 1683,
+      "names": [
+        "DestroyCaret"
+      ],
+      "target": "user32.DestroyCaret"
+    },
+    {
+      "ordinal": 1684,
+      "names": [
+        "DestroyCursor"
+      ],
+      "target": "user32.DestroyCursor"
+    },
+    {
+      "ordinal": 1685,
+      "names": [
+        "DestroyDCompositionHwndTarget"
+      ],
+      "target": "user32.DestroyDCompositionHwndTarget"
+    },
+    {
+      "ordinal": 1686,
+      "names": [
+        "DestroyIcon"
+      ],
+      "target": "user32.DestroyIcon"
+    },
+    {
+      "ordinal": 1687,
+      "names": [
+        "DestroyMenu"
+      ],
+      "target": "user32.DestroyMenu"
+    },
+    {
+      "ordinal": 1688,
+      "names": [
+        "DestroyReasons"
+      ],
+      "target": "user32.DestroyReasons"
+    },
+    {
+      "ordinal": 1689,
+      "names": [
+        "DestroySyntheticPointerDevice"
+      ],
+      "target": "user32.DestroySyntheticPointerDevice"
+    },
+    {
+      "ordinal": 1690,
+      "names": [
+        "DestroyWindow"
+      ],
+      "target": "user32.DestroyWindow"
+    },
+    {
+      "ordinal": 1691,
+      "names": [
+        "DialogBoxIndirectParamA"
+      ],
+      "target": "user32.DialogBoxIndirectParamA"
+    },
+    {
+      "ordinal": 1692,
+      "names": [
+        "DialogBoxIndirectParamAorW"
+      ],
+      "target": "user32.DialogBoxIndirectParamAorW"
+    },
+    {
+      "ordinal": 1693,
+      "names": [
+        "DialogBoxIndirectParamW"
+      ],
+      "target": "user32.DialogBoxIndirectParamW"
+    },
+    {
+      "ordinal": 1694,
+      "names": [
+        "DialogBoxParamA"
+      ],
+      "target": "user32.DialogBoxParamA"
+    },
+    {
+      "ordinal": 1695,
+      "names": [
+        "DialogBoxParamW"
+      ],
+      "target": "_CompatDialogBoxParamW@20"
+    },
+    {
+      "ordinal": 1696,
+      "names": [
+        "DisableProcessWindowsGhosting"
+      ],
+      "target": "user32.DisableProcessWindowsGhosting"
+    },
+    {
+      "ordinal": 1697,
+      "names": [
+        "DispatchMessageA"
+      ],
+      "target": "user32.DispatchMessageA"
+    },
+    {
+      "ordinal": 1698,
+      "names": [
+        "DispatchMessageW"
+      ],
+      "target": "user32.DispatchMessageW"
+    },
+    {
+      "ordinal": 1699,
+      "names": [
+        "DisplayConfigGetDeviceInfo"
+      ],
+      "target": "user32.DisplayConfigGetDeviceInfo"
+    },
+    {
+      "ordinal": 1700,
+      "names": [
+        "DisplayConfigSetDeviceInfo"
+      ],
+      "target": "user32.DisplayConfigSetDeviceInfo"
+    },
+    {
+      "ordinal": 1701,
+      "names": [
+        "DisplayExitWindowsWarnings"
+      ],
+      "target": "user32.DisplayExitWindowsWarnings"
+    },
+    {
+      "ordinal": 1702,
+      "names": [
+        "DlgDirListA"
+      ],
+      "target": "user32.DlgDirListA"
+    },
+    {
+      "ordinal": 1703,
+      "names": [
+        "DlgDirListComboBoxA"
+      ],
+      "target": "user32.DlgDirListComboBoxA"
+    },
+    {
+      "ordinal": 1704,
+      "names": [
+        "DlgDirListComboBoxW"
+      ],
+      "target": "user32.DlgDirListComboBoxW"
+    },
+    {
+      "ordinal": 1705,
+      "names": [
+        "DlgDirListW"
+      ],
+      "target": "user32.DlgDirListW"
+    },
+    {
+      "ordinal": 1706,
+      "names": [
+        "DlgDirSelectComboBoxExA"
+      ],
+      "target": "user32.DlgDirSelectComboBoxExA"
+    },
+    {
+      "ordinal": 1707,
+      "names": [
+        "DlgDirSelectComboBoxExW"
+      ],
+      "target": "user32.DlgDirSelectComboBoxExW"
+    },
+    {
+      "ordinal": 1708,
+      "names": [
+        "DlgDirSelectExA"
+      ],
+      "target": "user32.DlgDirSelectExA"
+    },
+    {
+      "ordinal": 1709,
+      "names": [
+        "DlgDirSelectExW"
+      ],
+      "target": "user32.DlgDirSelectExW"
+    },
+    {
+      "ordinal": 1710,
+      "names": [
+        "DoSoundConnect"
+      ],
+      "target": "user32.DoSoundConnect"
+    },
+    {
+      "ordinal": 1711,
+      "names": [
+        "DoSoundDisconnect"
+      ],
+      "target": "user32.DoSoundDisconnect"
+    },
+    {
+      "ordinal": 1712,
+      "names": [
+        "DragDetect"
+      ],
+      "target": "user32.DragDetect"
+    },
+    {
+      "ordinal": 1713,
+      "names": [
+        "DragObject"
+      ],
+      "target": "user32.DragObject"
+    },
+    {
+      "ordinal": 1714,
+      "names": [
+        "DrawAnimatedRects"
+      ],
+      "target": "user32.DrawAnimatedRects"
+    },
+    {
+      "ordinal": 1715,
+      "names": [
+        "DrawCaption"
+      ],
+      "target": "user32.DrawCaption"
+    },
+    {
+      "ordinal": 1716,
+      "names": [
+        "DrawCaptionTempA"
+      ],
+      "target": "user32.DrawCaptionTempA"
+    },
+    {
+      "ordinal": 1717,
+      "names": [
+        "DrawCaptionTempW"
+      ],
+      "target": "user32.DrawCaptionTempW"
+    },
+    {
+      "ordinal": 1718,
+      "names": [
+        "DrawEdge"
+      ],
+      "target": "user32.DrawEdge"
+    },
+    {
+      "ordinal": 1719,
+      "names": [
+        "DrawFocusRect"
+      ],
+      "target": "user32.DrawFocusRect"
+    },
+    {
+      "ordinal": 1720,
+      "names": [
+        "DrawFrame"
+      ],
+      "target": "user32.DrawFrame"
+    },
+    {
+      "ordinal": 1721,
+      "names": [
+        "DrawFrameControl"
+      ],
+      "target": "user32.DrawFrameControl"
+    },
+    {
+      "ordinal": 1722,
+      "names": [
+        "DrawIcon"
+      ],
+      "target": "user32.DrawIcon"
+    },
+    {
+      "ordinal": 1723,
+      "names": [
+        "DrawIconEx"
+      ],
+      "target": "user32.DrawIconEx"
+    },
+    {
+      "ordinal": 1724,
+      "names": [
+        "DrawMenuBar"
+      ],
+      "target": "user32.DrawMenuBar"
+    },
+    {
+      "ordinal": 1725,
+      "names": [
+        "DrawMenuBarTemp"
+      ],
+      "target": "user32.DrawMenuBarTemp"
+    },
+    {
+      "ordinal": 1726,
+      "names": [
+        "DrawStateA"
+      ],
+      "target": "user32.DrawStateA"
+    },
+    {
+      "ordinal": 1727,
+      "names": [
+        "DrawStateW"
+      ],
+      "target": "user32.DrawStateW"
+    },
+    {
+      "ordinal": 1728,
+      "names": [
+        "DrawTextA"
+      ],
+      "target": "user32.DrawTextA"
+    },
+    {
+      "ordinal": 1729,
+      "names": [
+        "DrawTextExA"
+      ],
+      "target": "user32.DrawTextExA"
+    },
+    {
+      "ordinal": 1730,
+      "names": [
+        "DrawTextExW"
+      ],
+      "target": "user32.DrawTextExW"
+    },
+    {
+      "ordinal": 1731,
+      "names": [
+        "DrawTextW"
+      ],
+      "target": "user32.DrawTextW"
+    },
+    {
+      "ordinal": 1732,
+      "names": [
+        "DwmGetDxSharedSurface"
+      ],
+      "target": "user32.DwmGetDxSharedSurface"
+    },
+    {
+      "ordinal": 1733,
+      "names": [
+        "DwmGetRemoteSessionOcclusionEvent"
+      ],
+      "target": "user32.DwmGetRemoteSessionOcclusionEvent"
+    },
+    {
+      "ordinal": 1734,
+      "names": [
+        "DwmGetRemoteSessionOcclusionState"
+      ],
+      "target": "user32.DwmGetRemoteSessionOcclusionState"
+    },
+    {
+      "ordinal": 1735,
+      "names": [
+        "DwmKernelShutdown"
+      ],
+      "target": "user32.DwmKernelShutdown"
+    },
+    {
+      "ordinal": 1736,
+      "names": [
+        "DwmKernelStartup"
+      ],
+      "target": "user32.DwmKernelStartup"
+    },
+    {
+      "ordinal": 1737,
+      "names": [
+        "DwmLockScreenUpdates"
+      ],
+      "target": "user32.DwmLockScreenUpdates"
+    },
+    {
+      "ordinal": 1738,
+      "names": [
+        "DwmValidateWindow"
+      ],
+      "target": "user32.DwmValidateWindow"
+    },
+    {
+      "ordinal": 1739,
+      "names": [
+        "EditWndProc"
+      ],
+      "target": "user32.EditWndProc"
+    },
+    {
+      "ordinal": 1740,
+      "names": [
+        "EmptyClipboard"
+      ],
+      "target": "user32.EmptyClipboard"
+    },
+    {
+      "ordinal": 1741,
+      "names": [
+        "EnableMenuItem"
+      ],
+      "target": "user32.EnableMenuItem"
+    },
+    {
+      "ordinal": 1742,
+      "names": [
+        "EnableMouseInPointer"
+      ],
+      "target": "user32.EnableMouseInPointer"
+    },
+    {
+      "ordinal": 1743,
+      "names": [
+        "EnableNonClientDpiScaling"
+      ],
+      "target": "user32.EnableNonClientDpiScaling"
+    },
+    {
+      "ordinal": 1744,
+      "names": [
+        "EnableOneCoreTransformMode"
+      ],
+      "target": "user32.EnableOneCoreTransformMode"
+    },
+    {
+      "ordinal": 1745,
+      "names": [
+        "EnableScrollBar"
+      ],
+      "target": "user32.EnableScrollBar"
+    },
+    {
+      "ordinal": 1746,
+      "names": [
+        "EnableSessionForMMCSS"
+      ],
+      "target": "user32.EnableSessionForMMCSS"
+    },
+    {
+      "ordinal": 1747,
+      "names": [
+        "EnableWindow"
+      ],
+      "target": "user32.EnableWindow"
+    },
+    {
+      "ordinal": 1748,
+      "names": [
+        "EndDeferWindowPos"
+      ],
+      "target": "user32.EndDeferWindowPos"
+    },
+    {
+      "ordinal": 1749,
+      "names": [
+        "EndDeferWindowPosEx"
+      ],
+      "target": "user32.EndDeferWindowPosEx"
+    },
+    {
+      "ordinal": 1750,
+      "names": [
+        "EndDialog"
+      ],
+      "target": "user32.EndDialog"
+    },
+    {
+      "ordinal": 1751,
+      "names": [
+        "EndMenu"
+      ],
+      "target": "user32.EndMenu"
+    },
+    {
+      "ordinal": 1752,
+      "names": [
+        "EndPaint"
+      ],
+      "target": "user32.EndPaint"
+    },
+    {
+      "ordinal": 1753,
+      "names": [
+        "EndTask"
+      ],
+      "target": "user32.EndTask"
+    },
+    {
+      "ordinal": 1754,
+      "names": [
+        "EnterReaderModeHelper"
+      ],
+      "target": "user32.EnterReaderModeHelper"
+    },
+    {
+      "ordinal": 1755,
+      "names": [
+        "EnumChildWindows"
+      ],
+      "target": "user32.EnumChildWindows"
+    },
+    {
+      "ordinal": 1756,
+      "names": [
+        "EnumClipboardFormats"
+      ],
+      "target": "user32.EnumClipboardFormats"
+    },
+    {
+      "ordinal": 1757,
+      "names": [
+        "EnumDesktopWindows"
+      ],
+      "target": "user32.EnumDesktopWindows"
+    },
+    {
+      "ordinal": 1758,
+      "names": [
+        "EnumDesktopsA"
+      ],
+      "target": "user32.EnumDesktopsA"
+    },
+    {
+      "ordinal": 1759,
+      "names": [
+        "EnumDesktopsW"
+      ],
+      "target": "user32.EnumDesktopsW"
+    },
+    {
+      "ordinal": 1760,
+      "names": [
+        "EnumDisplayDevicesA"
+      ],
+      "target": "user32.EnumDisplayDevicesA"
+    },
+    {
+      "ordinal": 1761,
+      "names": [
+        "EnumDisplayDevicesW"
+      ],
+      "target": "user32.EnumDisplayDevicesW"
+    },
+    {
+      "ordinal": 1762,
+      "names": [
+        "EnumDisplayMonitors"
+      ],
+      "target": "user32.EnumDisplayMonitors"
+    },
+    {
+      "ordinal": 1763,
+      "names": [
+        "EnumDisplaySettingsA"
+      ],
+      "target": "user32.EnumDisplaySettingsA"
+    },
+    {
+      "ordinal": 1764,
+      "names": [
+        "EnumDisplaySettingsExA"
+      ],
+      "target": "user32.EnumDisplaySettingsExA"
+    },
+    {
+      "ordinal": 1765,
+      "names": [
+        "EnumDisplaySettingsExW"
+      ],
+      "target": "user32.EnumDisplaySettingsExW"
+    },
+    {
+      "ordinal": 1766,
+      "names": [
+        "EnumDisplaySettingsW"
+      ],
+      "target": "user32.EnumDisplaySettingsW"
+    },
+    {
+      "ordinal": 1767,
+      "names": [
+        "EnumPropsA"
+      ],
+      "target": "user32.EnumPropsA"
+    },
+    {
+      "ordinal": 1768,
+      "names": [
+        "EnumPropsExA"
+      ],
+      "target": "user32.EnumPropsExA"
+    },
+    {
+      "ordinal": 1769,
+      "names": [
+        "EnumPropsExW"
+      ],
+      "target": "user32.EnumPropsExW"
+    },
+    {
+      "ordinal": 1770,
+      "names": [
+        "EnumPropsW"
+      ],
+      "target": "user32.EnumPropsW"
+    },
+    {
+      "ordinal": 1771,
+      "names": [
+        "EnumThreadWindows"
+      ],
+      "target": "user32.EnumThreadWindows"
+    },
+    {
+      "ordinal": 1772,
+      "names": [
+        "EnumWindowStationsA"
+      ],
+      "target": "user32.EnumWindowStationsA"
+    },
+    {
+      "ordinal": 1773,
+      "names": [
+        "EnumWindowStationsW"
+      ],
+      "target": "user32.EnumWindowStationsW"
+    },
+    {
+      "ordinal": 1774,
+      "names": [
+        "EnumWindows"
+      ],
+      "target": "user32.EnumWindows"
+    },
+    {
+      "ordinal": 1775,
+      "names": [
+        "EqualRect"
+      ],
+      "target": "user32.EqualRect"
+    },
+    {
+      "ordinal": 1776,
+      "names": [
+        "EvaluateProximityToPolygon"
+      ],
+      "target": "user32.EvaluateProximityToPolygon"
+    },
+    {
+      "ordinal": 1777,
+      "names": [
+        "EvaluateProximityToRect"
+      ],
+      "target": "user32.EvaluateProximityToRect"
+    },
+    {
+      "ordinal": 1778,
+      "names": [
+        "ExcludeUpdateRgn"
+      ],
+      "target": "user32.ExcludeUpdateRgn"
+    },
+    {
+      "ordinal": 1779,
+      "names": [
+        "ExitWindowsEx"
+      ],
+      "target": "user32.ExitWindowsEx"
+    },
+    {
+      "ordinal": 1780,
+      "names": [
+        "FillRect"
+      ],
+      "target": "user32.FillRect"
+    },
+    {
+      "ordinal": 1781,
+      "names": [
+        "FindWindowA"
+      ],
+      "target": "user32.FindWindowA"
+    },
+    {
+      "ordinal": 1782,
+      "names": [
+        "FindWindowExA"
+      ],
+      "target": "user32.FindWindowExA"
+    },
+    {
+      "ordinal": 1783,
+      "names": [
+        "FindWindowExW"
+      ],
+      "target": "user32.FindWindowExW"
+    },
+    {
+      "ordinal": 1784,
+      "names": [
+        "FindWindowW"
+      ],
+      "target": "user32.FindWindowW"
+    },
+    {
+      "ordinal": 1785,
+      "names": [
+        "FlashWindow"
+      ],
+      "target": "user32.FlashWindow"
+    },
+    {
+      "ordinal": 1786,
+      "names": [
+        "FlashWindowEx"
+      ],
+      "target": "user32.FlashWindowEx"
+    },
+    {
+      "ordinal": 1787,
+      "names": [
+        "FrameRect"
+      ],
+      "target": "user32.FrameRect"
+    },
+    {
+      "ordinal": 1788,
+      "names": [
+        "FreeDDElParam"
+      ],
+      "target": "user32.FreeDDElParam"
+    },
+    {
+      "ordinal": 1789,
+      "names": [
+        "FrostCrashedWindow"
+      ],
+      "target": "user32.FrostCrashedWindow"
+    },
+    {
+      "ordinal": 1790,
+      "names": [
+        "GetActiveWindow"
+      ],
+      "target": "user32.GetActiveWindow"
+    },
+    {
+      "ordinal": 1791,
+      "names": [
+        "GetAltTabInfo"
+      ],
+      "target": "user32.GetAltTabInfo"
+    },
+    {
+      "ordinal": 1792,
+      "names": [
+        "GetAltTabInfoA"
+      ],
+      "target": "user32.GetAltTabInfoA"
+    },
+    {
+      "ordinal": 1793,
+      "names": [
+        "GetAltTabInfoW"
+      ],
+      "target": "user32.GetAltTabInfoW"
+    },
+    {
+      "ordinal": 1794,
+      "names": [
+        "GetAncestor"
+      ],
+      "target": "user32.GetAncestor"
+    },
+    {
+      "ordinal": 1795,
+      "names": [
+        "GetAppCompatFlags2"
+      ],
+      "target": "user32.GetAppCompatFlags2"
+    },
+    {
+      "ordinal": 1796,
+      "names": [
+        "GetAppCompatFlags"
+      ],
+      "target": "user32.GetAppCompatFlags"
+    },
+    {
+      "ordinal": 1797,
+      "names": [
+        "GetAsyncKeyState"
+      ],
+      "target": "user32.GetAsyncKeyState"
+    },
+    {
+      "ordinal": 1798,
+      "names": [
+        "GetAutoRotationState"
+      ],
+      "target": "user32.GetAutoRotationState"
+    },
+    {
+      "ordinal": 1799,
+      "names": [
+        "GetAwarenessFromDpiAwarenessContext"
+      ],
+      "target": "user32.GetAwarenessFromDpiAwarenessContext"
+    },
+    {
+      "ordinal": 1800,
+      "names": [
+        "GetCIMSSM"
+      ],
+      "target": "user32.GetCIMSSM"
+    },
+    {
+      "ordinal": 1801,
+      "names": [
+        "GetCapture"
+      ],
+      "target": "user32.GetCapture"
+    },
+    {
+      "ordinal": 1802,
+      "names": [
+        "GetCaretBlinkTime"
+      ],
+      "target": "user32.GetCaretBlinkTime"
+    },
+    {
+      "ordinal": 1803,
+      "names": [
+        "GetCaretPos"
+      ],
+      "target": "user32.GetCaretPos"
+    },
+    {
+      "ordinal": 1804,
+      "names": [
+        "GetClassInfoA"
+      ],
+      "target": "user32.GetClassInfoA"
+    },
+    {
+      "ordinal": 1805,
+      "names": [
+        "GetClassInfoExA"
+      ],
+      "target": "user32.GetClassInfoExA"
+    },
+    {
+      "ordinal": 1806,
+      "names": [
+        "GetClassInfoExW"
+      ],
+      "target": "user32.GetClassInfoExW"
+    },
+    {
+      "ordinal": 1807,
+      "names": [
+        "GetClassInfoW"
+      ],
+      "target": "user32.GetClassInfoW"
+    },
+    {
+      "ordinal": 1808,
+      "names": [
+        "GetClassLongA"
+      ],
+      "target": "user32.GetClassLongA"
+    },
+    {
+      "ordinal": 1809,
+      "names": [
+        "GetClassLongW"
+      ],
+      "target": "user32.GetClassLongW"
+    },
+    {
+      "ordinal": 1810,
+      "names": [
+        "GetClassNameA"
+      ],
+      "target": "user32.GetClassNameA"
+    },
+    {
+      "ordinal": 1811,
+      "names": [
+        "GetClassNameW"
+      ],
+      "target": "user32.GetClassNameW"
+    },
+    {
+      "ordinal": 1812,
+      "names": [
+        "GetClassWord"
+      ],
+      "target": "user32.GetClassWord"
+    },
+    {
+      "ordinal": 1813,
+      "names": [
+        "GetClientRect"
+      ],
+      "target": "user32.GetClientRect"
+    },
+    {
+      "ordinal": 1814,
+      "names": [
+        "GetClipCursor"
+      ],
+      "target": "user32.GetClipCursor"
+    },
+    {
+      "ordinal": 1815,
+      "names": [
+        "GetClipboardAccessToken"
+      ],
+      "target": "user32.GetClipboardAccessToken"
+    },
+    {
+      "ordinal": 1816,
+      "names": [
+        "GetClipboardData"
+      ],
+      "target": "user32.GetClipboardData"
+    },
+    {
+      "ordinal": 1817,
+      "names": [
+        "GetClipboardFormatNameA"
+      ],
+      "target": "user32.GetClipboardFormatNameA"
+    },
+    {
+      "ordinal": 1818,
+      "names": [
+        "GetClipboardFormatNameW"
+      ],
+      "target": "user32.GetClipboardFormatNameW"
+    },
+    {
+      "ordinal": 1819,
+      "names": [
+        "GetClipboardOwner"
+      ],
+      "target": "user32.GetClipboardOwner"
+    },
+    {
+      "ordinal": 1820,
+      "names": [
+        "GetClipboardSequenceNumber"
+      ],
+      "target": "user32.GetClipboardSequenceNumber"
+    },
+    {
+      "ordinal": 1821,
+      "names": [
+        "GetClipboardViewer"
+      ],
+      "target": "user32.GetClipboardViewer"
+    },
+    {
+      "ordinal": 1822,
+      "names": [
+        "GetComboBoxInfo"
+      ],
+      "target": "user32.GetComboBoxInfo"
+    },
+    {
+      "ordinal": 1823,
+      "names": [
+        "GetCurrentInputMessageSource"
+      ],
+      "target": "user32.GetCurrentInputMessageSource"
+    },
+    {
+      "ordinal": 1824,
+      "names": [
+        "GetCursor"
+      ],
+      "target": "user32.GetCursor"
+    },
+    {
+      "ordinal": 1825,
+      "names": [
+        "GetCursorFrameInfo"
+      ],
+      "target": "user32.GetCursorFrameInfo"
+    },
+    {
+      "ordinal": 1826,
+      "names": [
+        "GetCursorInfo"
+      ],
+      "target": "user32.GetCursorInfo"
+    },
+    {
+      "ordinal": 1827,
+      "names": [
+        "GetCursorPos"
+      ],
+      "target": "user32.GetCursorPos"
+    },
+    {
+      "ordinal": 1828,
+      "names": [
+        "GetDC"
+      ],
+      "target": "user32.GetDC"
+    },
+    {
+      "ordinal": 1829,
+      "names": [
+        "GetDCEx"
+      ],
+      "target": "user32.GetDCEx"
+    },
+    {
+      "ordinal": 1830,
+      "names": [
+        "GetDesktopID"
+      ],
+      "target": "user32.GetDesktopID"
+    },
+    {
+      "ordinal": 1831,
+      "names": [
+        "GetDesktopWindow"
+      ],
+      "target": "user32.GetDesktopWindow"
+    },
+    {
+      "ordinal": 1832,
+      "names": [
+        "GetDialogBaseUnits"
+      ],
+      "target": "user32.GetDialogBaseUnits"
+    },
+    {
+      "ordinal": 1833,
+      "names": [
+        "GetDialogControlDpiChangeBehavior"
+      ],
+      "target": "user32.GetDialogControlDpiChangeBehavior"
+    },
+    {
+      "ordinal": 1834,
+      "names": [
+        "GetDialogDpiChangeBehavior"
+      ],
+      "target": "user32.GetDialogDpiChangeBehavior"
+    },
+    {
+      "ordinal": 1835,
+      "names": [
+        "GetDisplayAutoRotationPreferences"
+      ],
+      "target": "user32.GetDisplayAutoRotationPreferences"
+    },
+    {
+      "ordinal": 1836,
+      "names": [
+        "GetDisplayConfigBufferSizes"
+      ],
+      "target": "user32.GetDisplayConfigBufferSizes"
+    },
+    {
+      "ordinal": 1837,
+      "names": [
+        "GetDlgCtrlID"
+      ],
+      "target": "user32.GetDlgCtrlID"
+    },
+    {
+      "ordinal": 1838,
+      "names": [
+        "GetDlgItem"
+      ],
+      "target": "user32.GetDlgItem"
+    },
+    {
+      "ordinal": 1839,
+      "names": [
+        "GetDlgItemInt"
+      ],
+      "target": "user32.GetDlgItemInt"
+    },
+    {
+      "ordinal": 1840,
+      "names": [
+        "GetDlgItemTextA"
+      ],
+      "target": "user32.GetDlgItemTextA"
+    },
+    {
+      "ordinal": 1841,
+      "names": [
+        "GetDlgItemTextW"
+      ],
+      "target": "user32.GetDlgItemTextW"
+    },
+    {
+      "ordinal": 1842,
+      "names": [
+        "GetDoubleClickTime"
+      ],
+      "target": "user32.GetDoubleClickTime"
+    },
+    {
+      "ordinal": 1843,
+      "names": [
+        "GetDpiAwarenessContextForProcess"
+      ],
+      "target": "user32.GetDpiAwarenessContextForProcess"
+    },
+    {
+      "ordinal": 1844,
+      "names": [
+        "GetDpiForMonitorInternal"
+      ],
+      "target": "user32.GetDpiForMonitorInternal"
+    },
+    {
+      "ordinal": 1845,
+      "names": [
+        "GetDpiForSystem"
+      ],
+      "target": "user32.GetDpiForSystem"
+    },
+    {
+      "ordinal": 1846,
+      "names": [
+        "GetDpiForWindow"
+      ],
+      "target": "user32.GetDpiForWindow"
+    },
+    {
+      "ordinal": 1847,
+      "names": [
+        "GetDpiFromDpiAwarenessContext"
+      ],
+      "target": "user32.GetDpiFromDpiAwarenessContext"
+    },
+    {
+      "ordinal": 1848,
+      "names": [
+        "GetExtendedPointerDeviceProperty"
+      ],
+      "target": "user32.GetExtendedPointerDeviceProperty"
+    },
+    {
+      "ordinal": 1849,
+      "names": [
+        "GetFocus"
+      ],
+      "target": "user32.GetFocus"
+    },
+    {
+      "ordinal": 1850,
+      "names": [
+        "GetForegroundWindow"
+      ],
+      "target": "user32.GetForegroundWindow"
+    },
+    {
+      "ordinal": 1851,
+      "names": [
+        "GetGUIThreadInfo"
+      ],
+      "target": "user32.GetGUIThreadInfo"
+    },
+    {
+      "ordinal": 1852,
+      "names": [
+        "GetGestureConfig"
+      ],
+      "target": "user32.GetGestureConfig"
+    },
+    {
+      "ordinal": 1853,
+      "names": [
+        "GetGestureExtraArgs"
+      ],
+      "target": "user32.GetGestureExtraArgs"
+    },
+    {
+      "ordinal": 1854,
+      "names": [
+        "GetGestureInfo"
+      ],
+      "target": "user32.GetGestureInfo"
+    },
+    {
+      "ordinal": 1855,
+      "names": [
+        "GetGuiResources"
+      ],
+      "target": "user32.GetGuiResources"
+    },
+    {
+      "ordinal": 1856,
+      "names": [
+        "GetIconInfo"
+      ],
+      "target": "user32.GetIconInfo"
+    },
+    {
+      "ordinal": 1857,
+      "names": [
+        "GetIconInfoExA"
+      ],
+      "target": "user32.GetIconInfoExA"
+    },
+    {
+      "ordinal": 1858,
+      "names": [
+        "GetIconInfoExW"
+      ],
+      "target": "user32.GetIconInfoExW"
+    },
+    {
+      "ordinal": 1859,
+      "names": [
+        "GetInputDesktop"
+      ],
+      "target": "user32.GetInputDesktop"
+    },
+    {
+      "ordinal": 1860,
+      "names": [
+        "GetInputLocaleInfo"
+      ],
+      "target": "user32.GetInputLocaleInfo"
+    },
+    {
+      "ordinal": 1861,
+      "names": [
+        "GetInputState"
+      ],
+      "target": "user32.GetInputState"
+    },
+    {
+      "ordinal": 1862,
+      "names": [
+        "GetInternalWindowPos"
+      ],
+      "target": "user32.GetInternalWindowPos"
+    },
+    {
+      "ordinal": 1863,
+      "names": [
+        "GetKBCodePage"
+      ],
+      "target": "user32.GetKBCodePage"
+    },
+    {
+      "ordinal": 1864,
+      "names": [
+        "GetKeyNameTextA"
+      ],
+      "target": "user32.GetKeyNameTextA"
+    },
+    {
+      "ordinal": 1865,
+      "names": [
+        "GetKeyNameTextW"
+      ],
+      "target": "user32.GetKeyNameTextW"
+    },
+    {
+      "ordinal": 1866,
+      "names": [
+        "GetKeyState"
+      ],
+      "target": "user32.GetKeyState"
+    },
+    {
+      "ordinal": 1867,
+      "names": [
+        "GetKeyboardLayout"
+      ],
+      "target": "user32.GetKeyboardLayout"
+    },
+    {
+      "ordinal": 1868,
+      "names": [
+        "GetKeyboardLayoutList"
+      ],
+      "target": "user32.GetKeyboardLayoutList"
+    },
+    {
+      "ordinal": 1869,
+      "names": [
+        "GetKeyboardLayoutNameA"
+      ],
+      "target": "user32.GetKeyboardLayoutNameA"
+    },
+    {
+      "ordinal": 1870,
+      "names": [
+        "GetKeyboardLayoutNameW"
+      ],
+      "target": "user32.GetKeyboardLayoutNameW"
+    },
+    {
+      "ordinal": 1871,
+      "names": [
+        "GetKeyboardState"
+      ],
+      "target": "user32.GetKeyboardState"
+    },
+    {
+      "ordinal": 1872,
+      "names": [
+        "GetKeyboardType"
+      ],
+      "target": "user32.GetKeyboardType"
+    },
+    {
+      "ordinal": 1873,
+      "names": [
+        "GetLastActivePopup"
+      ],
+      "target": "user32.GetLastActivePopup"
+    },
+    {
+      "ordinal": 1874,
+      "names": [
+        "GetLastInputInfo"
+      ],
+      "target": "user32.GetLastInputInfo"
+    },
+    {
+      "ordinal": 1875,
+      "names": [
+        "GetLayeredWindowAttributes"
+      ],
+      "target": "user32.GetLayeredWindowAttributes"
+    },
+    {
+      "ordinal": 1876,
+      "names": [
+        "GetListBoxInfo"
+      ],
+      "target": "user32.GetListBoxInfo"
+    },
+    {
+      "ordinal": 1877,
+      "names": [
+        "GetMagnificationDesktopColorEffect"
+      ],
+      "target": "user32.GetMagnificationDesktopColorEffect"
+    },
+    {
+      "ordinal": 1878,
+      "names": [
+        "GetMagnificationDesktopMagnification"
+      ],
+      "target": "user32.GetMagnificationDesktopMagnification"
+    },
+    {
+      "ordinal": 1879,
+      "names": [
+        "GetMagnificationDesktopSamplingMode"
+      ],
+      "target": "user32.GetMagnificationDesktopSamplingMode"
+    },
+    {
+      "ordinal": 1880,
+      "names": [
+        "GetMagnificationLensCtxInformation"
+      ],
+      "target": "user32.GetMagnificationLensCtxInformation"
+    },
+    {
+      "ordinal": 1881,
+      "names": [
+        "GetMenu"
+      ],
+      "target": "user32.GetMenu"
+    },
+    {
+      "ordinal": 1882,
+      "names": [
+        "GetMenuBarInfo"
+      ],
+      "target": "user32.GetMenuBarInfo"
+    },
+    {
+      "ordinal": 1883,
+      "names": [
+        "GetMenuCheckMarkDimensions"
+      ],
+      "target": "user32.GetMenuCheckMarkDimensions"
+    },
+    {
+      "ordinal": 1884,
+      "names": [
+        "GetMenuContextHelpId"
+      ],
+      "target": "user32.GetMenuContextHelpId"
+    },
+    {
+      "ordinal": 1885,
+      "names": [
+        "GetMenuDefaultItem"
+      ],
+      "target": "user32.GetMenuDefaultItem"
+    },
+    {
+      "ordinal": 1886,
+      "names": [
+        "GetMenuInfo"
+      ],
+      "target": "user32.GetMenuInfo"
+    },
+    {
+      "ordinal": 1887,
+      "names": [
+        "GetMenuItemCount"
+      ],
+      "target": "user32.GetMenuItemCount"
+    },
+    {
+      "ordinal": 1888,
+      "names": [
+        "GetMenuItemID"
+      ],
+      "target": "user32.GetMenuItemID"
+    },
+    {
+      "ordinal": 1889,
+      "names": [
+        "GetMenuItemInfoA"
+      ],
+      "target": "user32.GetMenuItemInfoA"
+    },
+    {
+      "ordinal": 1890,
+      "names": [
+        "GetMenuItemInfoW"
+      ],
+      "target": "user32.GetMenuItemInfoW"
+    },
+    {
+      "ordinal": 1891,
+      "names": [
+        "GetMenuItemRect"
+      ],
+      "target": "user32.GetMenuItemRect"
+    },
+    {
+      "ordinal": 1892,
+      "names": [
+        "GetMenuState"
+      ],
+      "target": "user32.GetMenuState"
+    },
+    {
+      "ordinal": 1893,
+      "names": [
+        "GetMenuStringA"
+      ],
+      "target": "user32.GetMenuStringA"
+    },
+    {
+      "ordinal": 1894,
+      "names": [
+        "GetMenuStringW"
+      ],
+      "target": "user32.GetMenuStringW"
+    },
+    {
+      "ordinal": 1895,
+      "names": [
+        "GetMessageA"
+      ],
+      "target": "user32.GetMessageA"
+    },
+    {
+      "ordinal": 1896,
+      "names": [
+        "GetMessageExtraInfo"
+      ],
+      "target": "user32.GetMessageExtraInfo"
+    },
+    {
+      "ordinal": 1897,
+      "names": [
+        "GetMessagePos"
+      ],
+      "target": "user32.GetMessagePos"
+    },
+    {
+      "ordinal": 1898,
+      "names": [
+        "GetMessageTime"
+      ],
+      "target": "user32.GetMessageTime"
+    },
+    {
+      "ordinal": 1899,
+      "names": [
+        "GetMessageW"
+      ],
+      "target": "user32.GetMessageW"
+    },
+    {
+      "ordinal": 1900,
+      "names": [
+        "GetMonitorInfoA"
+      ],
+      "target": "user32.GetMonitorInfoA"
+    },
+    {
+      "ordinal": 1901,
+      "names": [
+        "GetMonitorInfoW"
+      ],
+      "target": "user32.GetMonitorInfoW"
+    },
+    {
+      "ordinal": 1902,
+      "names": [
+        "GetMouseMovePointsEx"
+      ],
+      "target": "user32.GetMouseMovePointsEx"
+    },
+    {
+      "ordinal": 1903,
+      "names": [
+        "GetNextDlgGroupItem"
+      ],
+      "target": "user32.GetNextDlgGroupItem"
+    },
+    {
+      "ordinal": 1904,
+      "names": [
+        "GetNextDlgTabItem"
+      ],
+      "target": "user32.GetNextDlgTabItem"
+    },
+    {
+      "ordinal": 1905,
+      "names": [
+        "GetOpenClipboardWindow"
+      ],
+      "target": "user32.GetOpenClipboardWindow"
+    },
+    {
+      "ordinal": 1906,
+      "names": [
+        "GetParent"
+      ],
+      "target": "user32.GetParent"
+    },
+    {
+      "ordinal": 1907,
+      "names": [
+        "GetPhysicalCursorPos"
+      ],
+      "target": "user32.GetPhysicalCursorPos"
+    },
+    {
+      "ordinal": 1908,
+      "names": [
+        "GetPointerCursorId"
+      ],
+      "target": "user32.GetPointerCursorId"
+    },
+    {
+      "ordinal": 1909,
+      "names": [
+        "GetPointerDevice"
+      ],
+      "target": "user32.GetPointerDevice"
+    },
+    {
+      "ordinal": 1910,
+      "names": [
+        "GetPointerDeviceCursors"
+      ],
+      "target": "user32.GetPointerDeviceCursors"
+    },
+    {
+      "ordinal": 1911,
+      "names": [
+        "GetPointerDeviceInputSpace"
+      ],
+      "target": "user32.GetPointerDeviceInputSpace"
+    },
+    {
+      "ordinal": 1912,
+      "names": [
+        "GetPointerDeviceOrientation"
+      ],
+      "target": "user32.GetPointerDeviceOrientation"
+    },
+    {
+      "ordinal": 1913,
+      "names": [
+        "GetPointerDeviceProperties"
+      ],
+      "target": "user32.GetPointerDeviceProperties"
+    },
+    {
+      "ordinal": 1914,
+      "names": [
+        "GetPointerDeviceRects"
+      ],
+      "target": "user32.GetPointerDeviceRects"
+    },
+    {
+      "ordinal": 1915,
+      "names": [
+        "GetPointerDevices"
+      ],
+      "target": "user32.GetPointerDevices"
+    },
+    {
+      "ordinal": 1916,
+      "names": [
+        "GetPointerFrameInfo"
+      ],
+      "target": "user32.GetPointerFrameInfo"
+    },
+    {
+      "ordinal": 1917,
+      "names": [
+        "GetPointerFrameInfoHistory"
+      ],
+      "target": "user32.GetPointerFrameInfoHistory"
+    },
+    {
+      "ordinal": 1918,
+      "names": [
+        "GetPointerFramePenInfo"
+      ],
+      "target": "user32.GetPointerFramePenInfo"
+    },
+    {
+      "ordinal": 1919,
+      "names": [
+        "GetPointerFramePenInfoHistory"
+      ],
+      "target": "user32.GetPointerFramePenInfoHistory"
+    },
+    {
+      "ordinal": 1920,
+      "names": [
+        "GetPointerFrameTimes"
+      ],
+      "target": "user32.GetPointerFrameTimes"
+    },
+    {
+      "ordinal": 1921,
+      "names": [
+        "GetPointerFrameTouchInfo"
+      ],
+      "target": "user32.GetPointerFrameTouchInfo"
+    },
+    {
+      "ordinal": 1922,
+      "names": [
+        "GetPointerFrameTouchInfoHistory"
+      ],
+      "target": "user32.GetPointerFrameTouchInfoHistory"
+    },
+    {
+      "ordinal": 1923,
+      "names": [
+        "GetPointerInfo"
+      ],
+      "target": "user32.GetPointerInfo"
+    },
+    {
+      "ordinal": 1924,
+      "names": [
+        "GetPointerInfoHistory"
+      ],
+      "target": "user32.GetPointerInfoHistory"
+    },
+    {
+      "ordinal": 1925,
+      "names": [
+        "GetPointerInputTransform"
+      ],
+      "target": "user32.GetPointerInputTransform"
+    },
+    {
+      "ordinal": 1926,
+      "names": [
+        "GetPointerPenInfo"
+      ],
+      "target": "user32.GetPointerPenInfo"
+    },
+    {
+      "ordinal": 1927,
+      "names": [
+        "GetPointerPenInfoHistory"
+      ],
+      "target": "user32.GetPointerPenInfoHistory"
+    },
+    {
+      "ordinal": 1928,
+      "names": [
+        "GetPointerTouchInfo"
+      ],
+      "target": "user32.GetPointerTouchInfo"
+    },
+    {
+      "ordinal": 1929,
+      "names": [
+        "GetPointerTouchInfoHistory"
+      ],
+      "target": "user32.GetPointerTouchInfoHistory"
+    },
+    {
+      "ordinal": 1930,
+      "names": [
+        "GetPointerType"
+      ],
+      "target": "user32.GetPointerType"
+    },
+    {
+      "ordinal": 1931,
+      "names": [
+        "GetPriorityClipboardFormat"
+      ],
+      "target": "user32.GetPriorityClipboardFormat"
+    },
+    {
+      "ordinal": 1932,
+      "names": [
+        "GetProcessDefaultLayout"
+      ],
+      "target": "user32.GetProcessDefaultLayout"
+    },
+    {
+      "ordinal": 1933,
+      "names": [
+        "GetProcessDpiAwarenessInternal"
+      ],
+      "target": "user32.GetProcessDpiAwarenessInternal"
+    },
+    {
+      "ordinal": 1934,
+      "names": [
+        "GetProcessWindowStation"
+      ],
+      "target": "user32.GetProcessWindowStation"
+    },
+    {
+      "ordinal": 1935,
+      "names": [
+        "GetProgmanWindow"
+      ],
+      "target": "user32.GetProgmanWindow"
+    },
+    {
+      "ordinal": 1936,
+      "names": [
+        "GetPropA"
+      ],
+      "target": "user32.GetPropA"
+    },
+    {
+      "ordinal": 1937,
+      "names": [
+        "GetPropW"
+      ],
+      "target": "user32.GetPropW"
+    },
+    {
+      "ordinal": 1938,
+      "names": [
+        "GetQueueStatus"
+      ],
+      "target": "user32.GetQueueStatus"
+    },
+    {
+      "ordinal": 1939,
+      "names": [
+        "GetRawInputBuffer"
+      ],
+      "target": "user32.GetRawInputBuffer"
+    },
+    {
+      "ordinal": 1940,
+      "names": [
+        "GetRawInputData"
+      ],
+      "target": "user32.GetRawInputData"
+    },
+    {
+      "ordinal": 1941,
+      "names": [
+        "GetRawInputDeviceInfoA"
+      ],
+      "target": "user32.GetRawInputDeviceInfoA"
+    },
+    {
+      "ordinal": 1942,
+      "names": [
+        "GetRawInputDeviceInfoW"
+      ],
+      "target": "user32.GetRawInputDeviceInfoW"
+    },
+    {
+      "ordinal": 1943,
+      "names": [
+        "GetRawInputDeviceList"
+      ],
+      "target": "user32.GetRawInputDeviceList"
+    },
+    {
+      "ordinal": 1944,
+      "names": [
+        "GetRawPointerDeviceData"
+      ],
+      "target": "user32.GetRawPointerDeviceData"
+    },
+    {
+      "ordinal": 1945,
+      "names": [
+        "GetReasonTitleFromReasonCode"
+      ],
+      "target": "user32.GetReasonTitleFromReasonCode"
+    },
+    {
+      "ordinal": 1946,
+      "names": [
+        "GetRegisteredRawInputDevices"
+      ],
+      "target": "user32.GetRegisteredRawInputDevices"
+    },
+    {
+      "ordinal": 1947,
+      "names": [
+        "GetScrollBarInfo"
+      ],
+      "target": "user32.GetScrollBarInfo"
+    },
+    {
+      "ordinal": 1948,
+      "names": [
+        "GetScrollInfo"
+      ],
+      "target": "user32.GetScrollInfo"
+    },
+    {
+      "ordinal": 1949,
+      "names": [
+        "GetScrollPos"
+      ],
+      "target": "user32.GetScrollPos"
+    },
+    {
+      "ordinal": 1950,
+      "names": [
+        "GetScrollRange"
+      ],
+      "target": "user32.GetScrollRange"
+    },
+    {
+      "ordinal": 1951,
+      "names": [
+        "GetSendMessageReceiver"
+      ],
+      "target": "user32.GetSendMessageReceiver"
+    },
+    {
+      "ordinal": 1952,
+      "names": [
+        "GetShellChangeNotifyWindow"
+      ],
+      "target": "user32.GetShellChangeNotifyWindow"
+    },
+    {
+      "ordinal": 1953,
+      "names": [
+        "GetShellWindow"
+      ],
+      "target": "user32.GetShellWindow"
+    },
+    {
+      "ordinal": 1954,
+      "names": [
+        "GetSubMenu"
+      ],
+      "target": "user32.GetSubMenu"
+    },
+    {
+      "ordinal": 1955,
+      "names": [
+        "GetSysColor"
+      ],
+      "target": "user32.GetSysColor"
+    },
+    {
+      "ordinal": 1956,
+      "names": [
+        "GetSysColorBrush"
+      ],
+      "target": "user32.GetSysColorBrush"
+    },
+    {
+      "ordinal": 1957,
+      "names": [
+        "GetSystemDpiForProcess"
+      ],
+      "target": "user32.GetSystemDpiForProcess"
+    },
+    {
+      "ordinal": 1958,
+      "names": [
+        "GetSystemMenu"
+      ],
+      "target": "user32.GetSystemMenu"
+    },
+    {
+      "ordinal": 1959,
+      "names": [
+        "GetSystemMetrics"
+      ],
+      "target": "user32.GetSystemMetrics"
+    },
+    {
+      "ordinal": 1960,
+      "names": [
+        "GetSystemMetricsForDpi"
+      ],
+      "target": "user32.GetSystemMetricsForDpi"
+    },
+    {
+      "ordinal": 1961,
+      "names": [
+        "GetTabbedTextExtentA"
+      ],
+      "target": "user32.GetTabbedTextExtentA"
+    },
+    {
+      "ordinal": 1962,
+      "names": [
+        "GetTabbedTextExtentW"
+      ],
+      "target": "user32.GetTabbedTextExtentW"
+    },
+    {
+      "ordinal": 1963,
+      "names": [
+        "GetTaskmanWindow"
+      ],
+      "target": "user32.GetTaskmanWindow"
+    },
+    {
+      "ordinal": 1964,
+      "names": [
+        "GetThreadDesktop"
+      ],
+      "target": "user32.GetThreadDesktop"
+    },
+    {
+      "ordinal": 1965,
+      "names": [
+        "GetThreadDpiAwarenessContext"
+      ],
+      "target": "user32.GetThreadDpiAwarenessContext"
+    },
+    {
+      "ordinal": 1966,
+      "names": [
+        "GetThreadDpiHostingBehavior"
+      ],
+      "target": "user32.GetThreadDpiHostingBehavior"
+    },
+    {
+      "ordinal": 1967,
+      "names": [
+        "GetTitleBarInfo"
+      ],
+      "target": "user32.GetTitleBarInfo"
+    },
+    {
+      "ordinal": 1968,
+      "names": [
+        "GetTopLevelWindow"
+      ],
+      "target": "user32.GetTopLevelWindow"
+    },
+    {
+      "ordinal": 1969,
+      "names": [
+        "GetTopWindow"
+      ],
+      "target": "user32.GetTopWindow"
+    },
+    {
+      "ordinal": 1970,
+      "names": [
+        "GetTouchInputInfo"
+      ],
+      "target": "user32.GetTouchInputInfo"
+    },
+    {
+      "ordinal": 1971,
+      "names": [
+        "GetUnpredictedMessagePos"
+      ],
+      "target": "user32.GetUnpredictedMessagePos"
+    },
+    {
+      "ordinal": 1972,
+      "names": [
+        "GetUpdateRect"
+      ],
+      "target": "user32.GetUpdateRect"
+    },
+    {
+      "ordinal": 1973,
+      "names": [
+        "GetUpdateRgn"
+      ],
+      "target": "user32.GetUpdateRgn"
+    },
+    {
+      "ordinal": 1974,
+      "names": [
+        "GetUpdatedClipboardFormats"
+      ],
+      "target": "user32.GetUpdatedClipboardFormats"
+    },
+    {
+      "ordinal": 1975,
+      "names": [
+        "GetUserObjectInformationA"
+      ],
+      "target": "user32.GetUserObjectInformationA"
+    },
+    {
+      "ordinal": 1976,
+      "names": [
+        "GetUserObjectInformationW"
+      ],
+      "target": "user32.GetUserObjectInformationW"
+    },
+    {
+      "ordinal": 1977,
+      "names": [
+        "GetUserObjectSecurity"
+      ],
+      "target": "user32.GetUserObjectSecurity"
+    },
+    {
+      "ordinal": 1978,
+      "names": [
+        "GetWinStationInfo"
+      ],
+      "target": "user32.GetWinStationInfo"
+    },
+    {
+      "ordinal": 1979,
+      "names": [
+        "GetWindow"
+      ],
+      "target": "user32.GetWindow"
+    },
+    {
+      "ordinal": 1980,
+      "names": [
+        "GetWindowBand"
+      ],
+      "target": "user32.GetWindowBand"
+    },
+    {
+      "ordinal": 1981,
+      "names": [
+        "GetWindowCompositionAttribute"
+      ],
+      "target": "user32.GetWindowCompositionAttribute"
+    },
+    {
+      "ordinal": 1982,
+      "names": [
+        "GetWindowCompositionInfo"
+      ],
+      "target": "user32.GetWindowCompositionInfo"
+    },
+    {
+      "ordinal": 1983,
+      "names": [
+        "GetWindowContextHelpId"
+      ],
+      "target": "user32.GetWindowContextHelpId"
+    },
+    {
+      "ordinal": 1984,
+      "names": [
+        "GetWindowDC"
+      ],
+      "target": "user32.GetWindowDC"
+    },
+    {
+      "ordinal": 1985,
+      "names": [
+        "GetWindowDisplayAffinity"
+      ],
+      "target": "user32.GetWindowDisplayAffinity"
+    },
+    {
+      "ordinal": 1986,
+      "names": [
+        "GetWindowDpiAwarenessContext"
+      ],
+      "target": "user32.GetWindowDpiAwarenessContext"
+    },
+    {
+      "ordinal": 1987,
+      "names": [
+        "GetWindowDpiHostingBehavior"
+      ],
+      "target": "user32.GetWindowDpiHostingBehavior"
+    },
+    {
+      "ordinal": 1988,
+      "names": [
+        "GetWindowFeedbackSetting"
+      ],
+      "target": "user32.GetWindowFeedbackSetting"
+    },
+    {
+      "ordinal": 1989,
+      "names": [
+        "GetWindowInfo"
+      ],
+      "target": "user32.GetWindowInfo"
+    },
+    {
+      "ordinal": 1990,
+      "names": [
+        "GetWindowLongA"
+      ],
+      "target": "user32.GetWindowLongA"
+    },
+    {
+      "ordinal": 1991,
+      "names": [
+        "GetWindowLongW"
+      ],
+      "target": "user32.GetWindowLongW"
+    },
+    {
+      "ordinal": 1992,
+      "names": [
+        "GetWindowMinimizeRect"
+      ],
+      "target": "user32.GetWindowMinimizeRect"
+    },
+    {
+      "ordinal": 1993,
+      "names": [
+        "GetWindowModuleFileName"
+      ],
+      "target": "user32.GetWindowModuleFileName"
+    },
+    {
+      "ordinal": 1994,
+      "names": [
+        "GetWindowModuleFileNameA"
+      ],
+      "target": "user32.GetWindowModuleFileNameA"
+    },
+    {
+      "ordinal": 1995,
+      "names": [
+        "GetWindowModuleFileNameW"
+      ],
+      "target": "user32.GetWindowModuleFileNameW"
+    },
+    {
+      "ordinal": 1996,
+      "names": [
+        "GetWindowPlacement"
+      ],
+      "target": "user32.GetWindowPlacement"
+    },
+    {
+      "ordinal": 1997,
+      "names": [
+        "GetWindowProcessHandle"
+      ],
+      "target": "user32.GetWindowProcessHandle"
+    },
+    {
+      "ordinal": 1998,
+      "names": [
+        "GetWindowRect"
+      ],
+      "target": "user32.GetWindowRect"
+    },
+    {
+      "ordinal": 1999,
+      "names": [
+        "GetWindowRgn"
+      ],
+      "target": "user32.GetWindowRgn"
+    },
+    {
+      "ordinal": 2000,
+      "names": [
+        "GetWindowRgnBox"
+      ],
+      "target": "user32.GetWindowRgnBox"
+    },
+    {
+      "ordinal": 2001,
+      "names": [],
+      "target": "user32.#2001"
+    },
+    {
+      "ordinal": 2002,
+      "names": [],
+      "target": "user32.#2002"
+    },
+    {
+      "ordinal": 2003,
+      "names": [
+        "GetWindowRgnEx"
+      ],
+      "target": "user32.GetWindowRgnEx"
+    },
+    {
+      "ordinal": 2004,
+      "names": [
+        "GetWindowTextA"
+      ],
+      "target": "user32.GetWindowTextA"
+    },
+    {
+      "ordinal": 2005,
+      "names": [],
+      "target": "user32.#2005"
+    },
+    {
+      "ordinal": 2006,
+      "names": [
+        "GetWindowTextLengthA"
+      ],
+      "target": "user32.GetWindowTextLengthA"
+    },
+    {
+      "ordinal": 2007,
+      "names": [
+        "GetWindowTextLengthW"
+      ],
+      "target": "user32.GetWindowTextLengthW"
+    },
+    {
+      "ordinal": 2008,
+      "names": [
+        "GetWindowTextW"
+      ],
+      "target": "user32.GetWindowTextW"
+    },
+    {
+      "ordinal": 2009,
+      "names": [
+        "GetWindowThreadProcessId"
+      ],
+      "target": "user32.GetWindowThreadProcessId"
+    },
+    {
+      "ordinal": 2010,
+      "names": [],
+      "target": "user32.#2010"
+    },
+    {
+      "ordinal": 2011,
+      "names": [
+        "GetWindowWord"
+      ],
+      "target": "user32.GetWindowWord"
+    },
+    {
+      "ordinal": 2012,
+      "names": [
+        "GhostWindowFromHungWindow"
+      ],
+      "target": "user32.GhostWindowFromHungWindow"
+    },
+    {
+      "ordinal": 2013,
+      "names": [
+        "GrayStringA"
+      ],
+      "target": "user32.GrayStringA"
+    },
+    {
+      "ordinal": 2014,
+      "names": [
+        "GrayStringW"
+      ],
+      "target": "user32.GrayStringW"
+    },
+    {
+      "ordinal": 2015,
+      "names": [
+        "HideCaret"
+      ],
+      "target": "user32.HideCaret"
+    },
+    {
+      "ordinal": 2016,
+      "names": [
+        "HiliteMenuItem"
+      ],
+      "target": "user32.HiliteMenuItem"
+    },
+    {
+      "ordinal": 2017,
+      "names": [
+        "HungWindowFromGhostWindow"
+      ],
+      "target": "user32.HungWindowFromGhostWindow"
+    },
+    {
+      "ordinal": 2018,
+      "names": [
+        "IMPGetIMEA"
+      ],
+      "target": "user32.IMPGetIMEA"
+    },
+    {
+      "ordinal": 2019,
+      "names": [
+        "IMPGetIMEW"
+      ],
+      "target": "user32.IMPGetIMEW"
+    },
+    {
+      "ordinal": 2020,
+      "names": [
+        "IMPQueryIMEA"
+      ],
+      "target": "user32.IMPQueryIMEA"
+    },
+    {
+      "ordinal": 2021,
+      "names": [
+        "IMPQueryIMEW"
+      ],
+      "target": "user32.IMPQueryIMEW"
+    },
+    {
+      "ordinal": 2022,
+      "names": [
+        "IMPSetIMEA"
+      ],
+      "target": "user32.IMPSetIMEA"
+    },
+    {
+      "ordinal": 2023,
+      "names": [
+        "IMPSetIMEW"
+      ],
+      "target": "user32.IMPSetIMEW"
+    },
+    {
+      "ordinal": 2024,
+      "names": [
+        "ImpersonateDdeClientWindow"
+      ],
+      "target": "user32.ImpersonateDdeClientWindow"
+    },
+    {
+      "ordinal": 2025,
+      "names": [
+        "InSendMessage"
+      ],
+      "target": "user32.InSendMessage"
+    },
+    {
+      "ordinal": 2026,
+      "names": [
+        "InSendMessageEx"
+      ],
+      "target": "user32.InSendMessageEx"
+    },
+    {
+      "ordinal": 2027,
+      "names": [
+        "InflateRect"
+      ],
+      "target": "user32.InflateRect"
+    },
+    {
+      "ordinal": 2028,
+      "names": [
+        "InheritWindowMonitor"
+      ],
+      "target": "user32.InheritWindowMonitor"
+    },
+    {
+      "ordinal": 2029,
+      "names": [
+        "InitDManipHook"
+      ],
+      "target": "user32.InitDManipHook"
+    },
+    {
+      "ordinal": 2030,
+      "names": [
+        "InitializeGenericHidInjection"
+      ],
+      "target": "user32.InitializeGenericHidInjection"
+    },
+    {
+      "ordinal": 2031,
+      "names": [
+        "InitializeInputDeviceInjection"
+      ],
+      "target": "user32.InitializeInputDeviceInjection"
+    },
+    {
+      "ordinal": 2032,
+      "names": [
+        "InitializeLpkHooks"
+      ],
+      "target": "user32.InitializeLpkHooks"
+    },
+    {
+      "ordinal": 2033,
+      "names": [
+        "InitializePointerDeviceInjection"
+      ],
+      "target": "user32.InitializePointerDeviceInjection"
+    },
+    {
+      "ordinal": 2034,
+      "names": [
+        "InitializePointerDeviceInjectionEx"
+      ],
+      "target": "user32.InitializePointerDeviceInjectionEx"
+    },
+    {
+      "ordinal": 2035,
+      "names": [
+        "InitializeTouchInjection"
+      ],
+      "target": "user32.InitializeTouchInjection"
+    },
+    {
+      "ordinal": 2036,
+      "names": [
+        "InjectDeviceInput"
+      ],
+      "target": "user32.InjectDeviceInput"
+    },
+    {
+      "ordinal": 2037,
+      "names": [
+        "InjectGenericHidInput"
+      ],
+      "target": "user32.InjectGenericHidInput"
+    },
+    {
+      "ordinal": 2038,
+      "names": [
+        "InjectKeyboardInput"
+      ],
+      "target": "user32.InjectKeyboardInput"
+    },
+    {
+      "ordinal": 2039,
+      "names": [
+        "InjectMouseInput"
+      ],
+      "target": "user32.InjectMouseInput"
+    },
+    {
+      "ordinal": 2040,
+      "names": [
+        "InjectPointerInput"
+      ],
+      "target": "user32.InjectPointerInput"
+    },
+    {
+      "ordinal": 2041,
+      "names": [
+        "InjectSyntheticPointerInput"
+      ],
+      "target": "user32.InjectSyntheticPointerInput"
+    },
+    {
+      "ordinal": 2042,
+      "names": [
+        "InjectTouchInput"
+      ],
+      "target": "user32.InjectTouchInput"
+    },
+    {
+      "ordinal": 2043,
+      "names": [
+        "InputSpaceRegionFromPoint"
+      ],
+      "target": "user32.InputSpaceRegionFromPoint"
+    },
+    {
+      "ordinal": 2044,
+      "names": [
+        "InsertMenuA"
+      ],
+      "target": "user32.InsertMenuA"
+    },
+    {
+      "ordinal": 2045,
+      "names": [
+        "InsertMenuItemA"
+      ],
+      "target": "user32.InsertMenuItemA"
+    },
+    {
+      "ordinal": 2046,
+      "names": [
+        "InsertMenuItemW"
+      ],
+      "target": "user32.InsertMenuItemW"
+    },
+    {
+      "ordinal": 2047,
+      "names": [
+        "InsertMenuW"
+      ],
+      "target": "user32.InsertMenuW"
+    },
+    {
+      "ordinal": 2048,
+      "names": [
+        "InternalGetWindowIcon"
+      ],
+      "target": "user32.InternalGetWindowIcon"
+    },
+    {
+      "ordinal": 2049,
+      "names": [
+        "InternalGetWindowText"
+      ],
+      "target": "user32.InternalGetWindowText"
+    },
+    {
+      "ordinal": 2050,
+      "names": [
+        "IntersectRect"
+      ],
+      "target": "user32.IntersectRect"
+    },
+    {
+      "ordinal": 2051,
+      "names": [
+        "InvalidateRect"
+      ],
+      "target": "user32.InvalidateRect"
+    },
+    {
+      "ordinal": 2052,
+      "names": [
+        "InvalidateRgn"
+      ],
+      "target": "user32.InvalidateRgn"
+    },
+    {
+      "ordinal": 2053,
+      "names": [
+        "InvertRect"
+      ],
+      "target": "user32.InvertRect"
+    },
+    {
+      "ordinal": 2054,
+      "names": [
+        "IsCharAlphaA"
+      ],
+      "target": "user32.IsCharAlphaA"
+    },
+    {
+      "ordinal": 2055,
+      "names": [
+        "IsCharAlphaNumericA"
+      ],
+      "target": "user32.IsCharAlphaNumericA"
+    },
+    {
+      "ordinal": 2056,
+      "names": [
+        "IsCharAlphaNumericW"
+      ],
+      "target": "user32.IsCharAlphaNumericW"
+    },
+    {
+      "ordinal": 2057,
+      "names": [
+        "IsCharAlphaW"
+      ],
+      "target": "user32.IsCharAlphaW"
+    },
+    {
+      "ordinal": 2058,
+      "names": [
+        "IsCharLowerA"
+      ],
+      "target": "user32.IsCharLowerA"
+    },
+    {
+      "ordinal": 2059,
+      "names": [
+        "IsCharLowerW"
+      ],
+      "target": "user32.IsCharLowerW"
+    },
+    {
+      "ordinal": 2060,
+      "names": [
+        "IsCharUpperA"
+      ],
+      "target": "user32.IsCharUpperA"
+    },
+    {
+      "ordinal": 2061,
+      "names": [
+        "IsCharUpperW"
+      ],
+      "target": "user32.IsCharUpperW"
+    },
+    {
+      "ordinal": 2062,
+      "names": [
+        "IsChild"
+      ],
+      "target": "user32.IsChild"
+    },
+    {
+      "ordinal": 2063,
+      "names": [
+        "IsClipboardFormatAvailable"
+      ],
+      "target": "user32.IsClipboardFormatAvailable"
+    },
+    {
+      "ordinal": 2064,
+      "names": [
+        "IsDialogMessage"
+      ],
+      "target": "user32.IsDialogMessage"
+    },
+    {
+      "ordinal": 2065,
+      "names": [
+        "IsDialogMessageA"
+      ],
+      "target": "user32.IsDialogMessageA"
+    },
+    {
+      "ordinal": 2066,
+      "names": [
+        "IsDialogMessageW"
+      ],
+      "target": "user32.IsDialogMessageW"
+    },
+    {
+      "ordinal": 2067,
+      "names": [
+        "IsDlgButtonChecked"
+      ],
+      "target": "user32.IsDlgButtonChecked"
+    },
+    {
+      "ordinal": 2068,
+      "names": [
+        "IsGUIThread"
+      ],
+      "target": "user32.IsGUIThread"
+    },
+    {
+      "ordinal": 2069,
+      "names": [
+        "IsHungAppWindow"
+      ],
+      "target": "user32.IsHungAppWindow"
+    },
+    {
+      "ordinal": 2070,
+      "names": [
+        "IsIconic"
+      ],
+      "target": "user32.IsIconic"
+    },
+    {
+      "ordinal": 2071,
+      "names": [
+        "IsImmersiveProcess"
+      ],
+      "target": "user32.IsImmersiveProcess"
+    },
+    {
+      "ordinal": 2072,
+      "names": [
+        "IsInDesktopWindowBand"
+      ],
+      "target": "user32.IsInDesktopWindowBand"
+    },
+    {
+      "ordinal": 2073,
+      "names": [
+        "IsMenu"
+      ],
+      "target": "user32.IsMenu"
+    },
+    {
+      "ordinal": 2074,
+      "names": [
+        "IsMouseInPointerEnabled"
+      ],
+      "target": "user32.IsMouseInPointerEnabled"
+    },
+    {
+      "ordinal": 2075,
+      "names": [
+        "IsOneCoreTransformMode"
+      ],
+      "target": "user32.IsOneCoreTransformMode"
+    },
+    {
+      "ordinal": 2076,
+      "names": [
+        "IsProcessDPIAware"
+      ],
+      "target": "user32.IsProcessDPIAware"
+    },
+    {
+      "ordinal": 2077,
+      "names": [
+        "IsQueueAttached"
+      ],
+      "target": "user32.IsQueueAttached"
+    },
+    {
+      "ordinal": 2078,
+      "names": [
+        "IsRectEmpty"
+      ],
+      "target": "user32.IsRectEmpty"
+    },
+    {
+      "ordinal": 2079,
+      "names": [
+        "IsSETEnabled"
+      ],
+      "target": "user32.IsSETEnabled"
+    },
+    {
+      "ordinal": 2080,
+      "names": [
+        "IsServerSideWindow"
+      ],
+      "target": "user32.IsServerSideWindow"
+    },
+    {
+      "ordinal": 2081,
+      "names": [
+        "IsThreadDesktopComposited"
+      ],
+      "target": "user32.IsThreadDesktopComposited"
+    },
+    {
+      "ordinal": 2082,
+      "names": [
+        "IsThreadTSFEventAware"
+      ],
+      "target": "user32.IsThreadTSFEventAware"
+    },
+    {
+      "ordinal": 2083,
+      "names": [
+        "IsTopLevelWindow"
+      ],
+      "target": "user32.IsTopLevelWindow"
+    },
+    {
+      "ordinal": 2084,
+      "names": [
+        "IsTouchWindow"
+      ],
+      "target": "user32.IsTouchWindow"
+    },
+    {
+      "ordinal": 2085,
+      "names": [
+        "IsValidDpiAwarenessContext"
+      ],
+      "target": "user32.IsValidDpiAwarenessContext"
+    },
+    {
+      "ordinal": 2086,
+      "names": [
+        "IsWinEventHookInstalled"
+      ],
+      "target": "user32.IsWinEventHookInstalled"
+    },
+    {
+      "ordinal": 2087,
+      "names": [
+        "IsWindow"
+      ],
+      "target": "user32.IsWindow"
+    },
+    {
+      "ordinal": 2088,
+      "names": [
+        "IsWindowArranged"
+      ],
+      "target": "user32.IsWindowArranged"
+    },
+    {
+      "ordinal": 2089,
+      "names": [
+        "IsWindowEnabled"
+      ],
+      "target": "user32.IsWindowEnabled"
+    },
+    {
+      "ordinal": 2090,
+      "names": [
+        "IsWindowInDestroy"
+      ],
+      "target": "user32.IsWindowInDestroy"
+    },
+    {
+      "ordinal": 2091,
+      "names": [
+        "IsWindowRedirectedForPrint"
+      ],
+      "target": "user32.IsWindowRedirectedForPrint"
+    },
+    {
+      "ordinal": 2092,
+      "names": [
+        "IsWindowUnicode"
+      ],
+      "target": "user32.IsWindowUnicode"
+    },
+    {
+      "ordinal": 2093,
+      "names": [
+        "IsWindowVisible"
+      ],
+      "target": "user32.IsWindowVisible"
+    },
+    {
+      "ordinal": 2094,
+      "names": [
+        "IsWow64Message"
+      ],
+      "target": "user32.IsWow64Message"
+    },
+    {
+      "ordinal": 2095,
+      "names": [
+        "IsZoomed"
+      ],
+      "target": "user32.IsZoomed"
+    },
+    {
+      "ordinal": 2096,
+      "names": [
+        "KillTimer"
+      ],
+      "target": "user32.KillTimer"
+    },
+    {
+      "ordinal": 2097,
+      "names": [
+        "LoadAcceleratorsA"
+      ],
+      "target": "user32.LoadAcceleratorsA"
+    },
+    {
+      "ordinal": 2098,
+      "names": [
+        "LoadAcceleratorsW"
+      ],
+      "target": "user32.LoadAcceleratorsW"
+    },
+    {
+      "ordinal": 2099,
+      "names": [
+        "LoadBitmapA"
+      ],
+      "target": "_CompatLoadBitmapA@8"
+    },
+    {
+      "ordinal": 2100,
+      "names": [
+        "LoadBitmapW"
+      ],
+      "target": "_CompatLoadBitmapW@8"
+    },
+    {
+      "ordinal": 2101,
+      "names": [
+        "LoadCursorA"
+      ],
+      "target": "user32.LoadCursorA"
+    },
+    {
+      "ordinal": 2102,
+      "names": [
+        "LoadCursorFromFileA"
+      ],
+      "target": "user32.LoadCursorFromFileA"
+    },
+    {
+      "ordinal": 2103,
+      "names": [
+        "LoadCursorFromFileW"
+      ],
+      "target": "user32.LoadCursorFromFileW"
+    },
+    {
+      "ordinal": 2104,
+      "names": [
+        "LoadCursorW"
+      ],
+      "target": "user32.LoadCursorW"
+    },
+    {
+      "ordinal": 2105,
+      "names": [
+        "LoadIconA"
+      ],
+      "target": "user32.LoadIconA"
+    },
+    {
+      "ordinal": 2106,
+      "names": [
+        "LoadIconW"
+      ],
+      "target": "user32.LoadIconW"
+    },
+    {
+      "ordinal": 2107,
+      "names": [
+        "LoadImageA"
+      ],
+      "target": "_CompatLoadImageA@24"
+    },
+    {
+      "ordinal": 2108,
+      "names": [
+        "LoadImageW"
+      ],
+      "target": "_CompatLoadImageW@24"
+    },
+    {
+      "ordinal": 2109,
+      "names": [
+        "LoadKeyboardLayoutA"
+      ],
+      "target": "user32.LoadKeyboardLayoutA"
+    },
+    {
+      "ordinal": 2110,
+      "names": [
+        "LoadKeyboardLayoutEx"
+      ],
+      "target": "user32.LoadKeyboardLayoutEx"
+    },
+    {
+      "ordinal": 2111,
+      "names": [
+        "LoadKeyboardLayoutW"
+      ],
+      "target": "user32.LoadKeyboardLayoutW"
+    },
+    {
+      "ordinal": 2112,
+      "names": [
+        "LoadLocalFonts"
+      ],
+      "target": "user32.LoadLocalFonts"
+    },
+    {
+      "ordinal": 2113,
+      "names": [
+        "LoadMenuA"
+      ],
+      "target": "user32.LoadMenuA"
+    },
+    {
+      "ordinal": 2114,
+      "names": [
+        "LoadMenuIndirectA"
+      ],
+      "target": "user32.LoadMenuIndirectA"
+    },
+    {
+      "ordinal": 2115,
+      "names": [
+        "LoadMenuIndirectW"
+      ],
+      "target": "user32.LoadMenuIndirectW"
+    },
+    {
+      "ordinal": 2116,
+      "names": [
+        "LoadMenuW"
+      ],
+      "target": "user32.LoadMenuW"
+    },
+    {
+      "ordinal": 2117,
+      "names": [
+        "LoadRemoteFonts"
+      ],
+      "target": "user32.LoadRemoteFonts"
+    },
+    {
+      "ordinal": 2118,
+      "names": [
+        "LoadStringA"
+      ],
+      "target": "user32.LoadStringA"
+    },
+    {
+      "ordinal": 2119,
+      "names": [
+        "LoadStringW"
+      ],
+      "target": "user32.LoadStringW"
+    },
+    {
+      "ordinal": 2120,
+      "names": [
+        "LockSetForegroundWindow"
+      ],
+      "target": "user32.LockSetForegroundWindow"
+    },
+    {
+      "ordinal": 2121,
+      "names": [
+        "LockWindowStation"
+      ],
+      "target": "user32.LockWindowStation"
+    },
+    {
+      "ordinal": 2122,
+      "names": [
+        "LockWindowUpdate"
+      ],
+      "target": "user32.LockWindowUpdate"
+    },
+    {
+      "ordinal": 2123,
+      "names": [
+        "LockWorkStation"
+      ],
+      "target": "user32.LockWorkStation"
+    },
+    {
+      "ordinal": 2124,
+      "names": [
+        "LogicalToPhysicalPoint"
+      ],
+      "target": "user32.LogicalToPhysicalPoint"
+    },
+    {
+      "ordinal": 2125,
+      "names": [
+        "LogicalToPhysicalPointForPerMonitorDPI"
+      ],
+      "target": "user32.LogicalToPhysicalPointForPerMonitorDPI"
+    },
+    {
+      "ordinal": 2126,
+      "names": [
+        "LookupIconIdFromDirectory"
+      ],
+      "target": "user32.LookupIconIdFromDirectory"
+    },
+    {
+      "ordinal": 2127,
+      "names": [
+        "LookupIconIdFromDirectoryEx"
+      ],
+      "target": "user32.LookupIconIdFromDirectoryEx"
+    },
+    {
+      "ordinal": 2128,
+      "names": [
+        "MBToWCSEx"
+      ],
+      "target": "user32.MBToWCSEx"
+    },
+    {
+      "ordinal": 2129,
+      "names": [
+        "MBToWCSExt"
+      ],
+      "target": "user32.MBToWCSExt"
+    },
+    {
+      "ordinal": 2130,
+      "names": [
+        "MB_GetString"
+      ],
+      "target": "user32.MB_GetString"
+    },
+    {
+      "ordinal": 2131,
+      "names": [
+        "MITGetCursorUpdateHandle"
+      ],
+      "target": "user32.MITGetCursorUpdateHandle"
+    },
+    {
+      "ordinal": 2132,
+      "names": [
+        "MITSetForegroundRoutingInfo"
+      ],
+      "target": "user32.MITSetForegroundRoutingInfo"
+    },
+    {
+      "ordinal": 2133,
+      "names": [
+        "MITSetInputDelegationMode"
+      ],
+      "target": "user32.MITSetInputDelegationMode"
+    },
+    {
+      "ordinal": 2134,
+      "names": [
+        "MITSetLastInputRecipient"
+      ],
+      "target": "user32.MITSetLastInputRecipient"
+    },
+    {
+      "ordinal": 2135,
+      "names": [
+        "MITSynthesizeTouchInput"
+      ],
+      "target": "user32.MITSynthesizeTouchInput"
+    },
+    {
+      "ordinal": 2136,
+      "names": [
+        "MakeThreadTSFEventAware"
+      ],
+      "target": "user32.MakeThreadTSFEventAware"
+    },
+    {
+      "ordinal": 2137,
+      "names": [
+        "MapDialogRect"
+      ],
+      "target": "user32.MapDialogRect"
+    },
+    {
+      "ordinal": 2138,
+      "names": [
+        "MapPointsByVisualIdentifier"
+      ],
+      "target": "user32.MapPointsByVisualIdentifier"
+    },
+    {
+      "ordinal": 2139,
+      "names": [
+        "MapVirtualKeyA"
+      ],
+      "target": "user32.MapVirtualKeyA"
+    },
+    {
+      "ordinal": 2140,
+      "names": [
+        "MapVirtualKeyExA"
+      ],
+      "target": "user32.MapVirtualKeyExA"
+    },
+    {
+      "ordinal": 2141,
+      "names": [
+        "MapVirtualKeyExW"
+      ],
+      "target": "user32.MapVirtualKeyExW"
+    },
+    {
+      "ordinal": 2142,
+      "names": [
+        "MapVirtualKeyW"
+      ],
+      "target": "user32.MapVirtualKeyW"
+    },
+    {
+      "ordinal": 2143,
+      "names": [
+        "MapVisualRelativePoints"
+      ],
+      "target": "user32.MapVisualRelativePoints"
+    },
+    {
+      "ordinal": 2144,
+      "names": [
+        "MapWindowPoints"
+      ],
+      "target": "user32.MapWindowPoints"
+    },
+    {
+      "ordinal": 2145,
+      "names": [
+        "MenuItemFromPoint"
+      ],
+      "target": "user32.MenuItemFromPoint"
+    },
+    {
+      "ordinal": 2146,
+      "names": [
+        "MenuWindowProcA"
+      ],
+      "target": "user32.MenuWindowProcA"
+    },
+    {
+      "ordinal": 2147,
+      "names": [
+        "MenuWindowProcW"
+      ],
+      "target": "user32.MenuWindowProcW"
+    },
+    {
+      "ordinal": 2148,
+      "names": [
+        "MessageBeep"
+      ],
+      "target": "user32.MessageBeep"
+    },
+    {
+      "ordinal": 2149,
+      "names": [
+        "MessageBoxA"
+      ],
+      "target": "user32.MessageBoxA"
+    },
+    {
+      "ordinal": 2150,
+      "names": [
+        "MessageBoxExA"
+      ],
+      "target": "user32.MessageBoxExA"
+    },
+    {
+      "ordinal": 2151,
+      "names": [
+        "MessageBoxExW"
+      ],
+      "target": "user32.MessageBoxExW"
+    },
+    {
+      "ordinal": 2152,
+      "names": [
+        "MessageBoxIndirectA"
+      ],
+      "target": "user32.MessageBoxIndirectA"
+    },
+    {
+      "ordinal": 2153,
+      "names": [
+        "MessageBoxIndirectW"
+      ],
+      "target": "user32.MessageBoxIndirectW"
+    },
+    {
+      "ordinal": 2154,
+      "names": [
+        "MessageBoxTimeoutA"
+      ],
+      "target": "user32.MessageBoxTimeoutA"
+    },
+    {
+      "ordinal": 2155,
+      "names": [
+        "MessageBoxTimeoutW"
+      ],
+      "target": "user32.MessageBoxTimeoutW"
+    },
+    {
+      "ordinal": 2156,
+      "names": [
+        "MessageBoxW"
+      ],
+      "target": "user32.MessageBoxW"
+    },
+    {
+      "ordinal": 2157,
+      "names": [
+        "ModifyMenuA"
+      ],
+      "target": "user32.ModifyMenuA"
+    },
+    {
+      "ordinal": 2158,
+      "names": [
+        "ModifyMenuW"
+      ],
+      "target": "user32.ModifyMenuW"
+    },
+    {
+      "ordinal": 2159,
+      "names": [
+        "MonitorFromPoint"
+      ],
+      "target": "user32.MonitorFromPoint"
+    },
+    {
+      "ordinal": 2160,
+      "names": [
+        "MonitorFromRect"
+      ],
+      "target": "user32.MonitorFromRect"
+    },
+    {
+      "ordinal": 2161,
+      "names": [
+        "MonitorFromWindow"
+      ],
+      "target": "user32.MonitorFromWindow"
+    },
+    {
+      "ordinal": 2162,
+      "names": [
+        "MoveWindow"
+      ],
+      "target": "user32.MoveWindow"
+    },
+    {
+      "ordinal": 2163,
+      "names": [
+        "MsgWaitForMultipleObjects"
+      ],
+      "target": "user32.MsgWaitForMultipleObjects"
+    },
+    {
+      "ordinal": 2164,
+      "names": [
+        "MsgWaitForMultipleObjectsEx"
+      ],
+      "target": "user32.MsgWaitForMultipleObjectsEx"
+    },
+    {
+      "ordinal": 2165,
+      "names": [
+        "NotifyOverlayWindow"
+      ],
+      "target": "user32.NotifyOverlayWindow"
+    },
+    {
+      "ordinal": 2166,
+      "names": [
+        "NotifyWinEvent"
+      ],
+      "target": "user32.NotifyWinEvent"
+    },
+    {
+      "ordinal": 2167,
+      "names": [
+        "OemKeyScan"
+      ],
+      "target": "user32.OemKeyScan"
+    },
+    {
+      "ordinal": 2168,
+      "names": [
+        "OemToCharA"
+      ],
+      "target": "user32.OemToCharA"
+    },
+    {
+      "ordinal": 2169,
+      "names": [
+        "OemToCharBuffA"
+      ],
+      "target": "user32.OemToCharBuffA"
+    },
+    {
+      "ordinal": 2170,
+      "names": [
+        "OemToCharBuffW"
+      ],
+      "target": "user32.OemToCharBuffW"
+    },
+    {
+      "ordinal": 2171,
+      "names": [
+        "OemToCharW"
+      ],
+      "target": "user32.OemToCharW"
+    },
+    {
+      "ordinal": 2172,
+      "names": [
+        "OffsetRect"
+      ],
+      "target": "user32.OffsetRect"
+    },
+    {
+      "ordinal": 2173,
+      "names": [
+        "OpenClipboard"
+      ],
+      "target": "user32.OpenClipboard"
+    },
+    {
+      "ordinal": 2174,
+      "names": [
+        "OpenDesktopA"
+      ],
+      "target": "user32.OpenDesktopA"
+    },
+    {
+      "ordinal": 2175,
+      "names": [
+        "OpenDesktopW"
+      ],
+      "target": "user32.OpenDesktopW"
+    },
+    {
+      "ordinal": 2176,
+      "names": [
+        "OpenIcon"
+      ],
+      "target": "user32.OpenIcon"
+    },
+    {
+      "ordinal": 2177,
+      "names": [
+        "OpenInputDesktop"
+      ],
+      "target": "user32.OpenInputDesktop"
+    },
+    {
+      "ordinal": 2178,
+      "names": [
+        "OpenThreadDesktop"
+      ],
+      "target": "user32.OpenThreadDesktop"
+    },
+    {
+      "ordinal": 2179,
+      "names": [
+        "OpenWindowStationA"
+      ],
+      "target": "user32.OpenWindowStationA"
+    },
+    {
+      "ordinal": 2180,
+      "names": [
+        "OpenWindowStationW"
+      ],
+      "target": "user32.OpenWindowStationW"
+    },
+    {
+      "ordinal": 2181,
+      "names": [
+        "PackDDElParam"
+      ],
+      "target": "user32.PackDDElParam"
+    },
+    {
+      "ordinal": 2182,
+      "names": [
+        "PackTouchHitTestingProximityEvaluation"
+      ],
+      "target": "user32.PackTouchHitTestingProximityEvaluation"
+    },
+    {
+      "ordinal": 2183,
+      "names": [
+        "PaintDesktop"
+      ],
+      "target": "user32.PaintDesktop"
+    },
+    {
+      "ordinal": 2184,
+      "names": [
+        "PaintMenuBar"
+      ],
+      "target": "user32.PaintMenuBar"
+    },
+    {
+      "ordinal": 2185,
+      "names": [
+        "PaintMonitor"
+      ],
+      "target": "user32.PaintMonitor"
+    },
+    {
+      "ordinal": 2186,
+      "names": [
+        "PeekMessageA"
+      ],
+      "target": "user32.PeekMessageA"
+    },
+    {
+      "ordinal": 2187,
+      "names": [
+        "PeekMessageW"
+      ],
+      "target": "user32.PeekMessageW"
+    },
+    {
+      "ordinal": 2188,
+      "names": [
+        "PhysicalToLogicalPoint"
+      ],
+      "target": "user32.PhysicalToLogicalPoint"
+    },
+    {
+      "ordinal": 2189,
+      "names": [
+        "PhysicalToLogicalPointForPerMonitorDPI"
+      ],
+      "target": "user32.PhysicalToLogicalPointForPerMonitorDPI"
+    },
+    {
+      "ordinal": 2190,
+      "names": [
+        "PostMessageA"
+      ],
+      "target": "user32.PostMessageA"
+    },
+    {
+      "ordinal": 2191,
+      "names": [
+        "PostMessageW"
+      ],
+      "target": "user32.PostMessageW"
+    },
+    {
+      "ordinal": 2192,
+      "names": [
+        "PostQuitMessage"
+      ],
+      "target": "user32.PostQuitMessage"
+    },
+    {
+      "ordinal": 2193,
+      "names": [
+        "PostThreadMessageA"
+      ],
+      "target": "user32.PostThreadMessageA"
+    },
+    {
+      "ordinal": 2194,
+      "names": [
+        "PostThreadMessageW"
+      ],
+      "target": "user32.PostThreadMessageW"
+    },
+    {
+      "ordinal": 2195,
+      "names": [
+        "PrintWindow"
+      ],
+      "target": "user32.PrintWindow"
+    },
+    {
+      "ordinal": 2196,
+      "names": [
+        "PrivateExtractIconExA"
+      ],
+      "target": "user32.PrivateExtractIconExA"
+    },
+    {
+      "ordinal": 2197,
+      "names": [
+        "PrivateExtractIconExW"
+      ],
+      "target": "user32.PrivateExtractIconExW"
+    },
+    {
+      "ordinal": 2198,
+      "names": [
+        "PrivateExtractIconsA"
+      ],
+      "target": "user32.PrivateExtractIconsA"
+    },
+    {
+      "ordinal": 2199,
+      "names": [
+        "PrivateExtractIconsW"
+      ],
+      "target": "user32.PrivateExtractIconsW"
+    },
+    {
+      "ordinal": 2200,
+      "names": [
+        "PrivateRegisterICSProc"
+      ],
+      "target": "user32.PrivateRegisterICSProc"
+    },
+    {
+      "ordinal": 2201,
+      "names": [
+        "PtInRect"
+      ],
+      "target": "user32.PtInRect"
+    },
+    {
+      "ordinal": 2202,
+      "names": [
+        "QueryBSDRWindow"
+      ],
+      "target": "user32.QueryBSDRWindow"
+    },
+    {
+      "ordinal": 2203,
+      "names": [
+        "QueryDisplayConfig"
+      ],
+      "target": "user32.QueryDisplayConfig"
+    },
+    {
+      "ordinal": 2204,
+      "names": [
+        "QuerySendMessage"
+      ],
+      "target": "user32.QuerySendMessage"
+    },
+    {
+      "ordinal": 2205,
+      "names": [
+        "RIMAddInputObserver"
+      ],
+      "target": "user32.RIMAddInputObserver"
+    },
+    {
+      "ordinal": 2206,
+      "names": [
+        "RIMAreSiblingDevices"
+      ],
+      "target": "user32.RIMAreSiblingDevices"
+    },
+    {
+      "ordinal": 2207,
+      "names": [
+        "RIMDeviceIoControl"
+      ],
+      "target": "user32.RIMDeviceIoControl"
+    },
+    {
+      "ordinal": 2208,
+      "names": [
+        "RIMEnableMonitorMappingForDevice"
+      ],
+      "target": "user32.RIMEnableMonitorMappingForDevice"
+    },
+    {
+      "ordinal": 2209,
+      "names": [
+        "RIMFreeInputBuffer"
+      ],
+      "target": "user32.RIMFreeInputBuffer"
+    },
+    {
+      "ordinal": 2210,
+      "names": [
+        "RIMGetDevicePreparsedData"
+      ],
+      "target": "user32.RIMGetDevicePreparsedData"
+    },
+    {
+      "ordinal": 2211,
+      "names": [
+        "RIMGetDevicePreparsedDataLockfree"
+      ],
+      "target": "user32.RIMGetDevicePreparsedDataLockfree"
+    },
+    {
+      "ordinal": 2212,
+      "names": [
+        "RIMGetDeviceProperties"
+      ],
+      "target": "user32.RIMGetDeviceProperties"
+    },
+    {
+      "ordinal": 2213,
+      "names": [
+        "RIMGetDevicePropertiesLockfree"
+      ],
+      "target": "user32.RIMGetDevicePropertiesLockfree"
+    },
+    {
+      "ordinal": 2214,
+      "names": [
+        "RIMGetPhysicalDeviceRect"
+      ],
+      "target": "user32.RIMGetPhysicalDeviceRect"
+    },
+    {
+      "ordinal": 2215,
+      "names": [
+        "RIMGetSourceProcessId"
+      ],
+      "target": "user32.RIMGetSourceProcessId"
+    },
+    {
+      "ordinal": 2216,
+      "names": [
+        "RIMObserveNextInput"
+      ],
+      "target": "user32.RIMObserveNextInput"
+    },
+    {
+      "ordinal": 2217,
+      "names": [
+        "RIMOnPnpNotification"
+      ],
+      "target": "user32.RIMOnPnpNotification"
+    },
+    {
+      "ordinal": 2218,
+      "names": [
+        "RIMOnTimerNotification"
+      ],
+      "target": "user32.RIMOnTimerNotification"
+    },
+    {
+      "ordinal": 2219,
+      "names": [
+        "RIMQueryDevicePath"
+      ],
+      "target": "user32.RIMQueryDevicePath"
+    },
+    {
+      "ordinal": 2220,
+      "names": [
+        "RIMReadInput"
+      ],
+      "target": "user32.RIMReadInput"
+    },
+    {
+      "ordinal": 2221,
+      "names": [
+        "RIMRegisterForInput"
+      ],
+      "target": "user32.RIMRegisterForInput"
+    },
+    {
+      "ordinal": 2222,
+      "names": [
+        "RIMRemoveInputObserver"
+      ],
+      "target": "user32.RIMRemoveInputObserver"
+    },
+    {
+      "ordinal": 2223,
+      "names": [
+        "RIMSetExtendedDeviceProperty"
+      ],
+      "target": "user32.RIMSetExtendedDeviceProperty"
+    },
+    {
+      "ordinal": 2224,
+      "names": [
+        "RIMSetTestModeStatus"
+      ],
+      "target": "user32.RIMSetTestModeStatus"
+    },
+    {
+      "ordinal": 2225,
+      "names": [
+        "RIMUnregisterForInput"
+      ],
+      "target": "user32.RIMUnregisterForInput"
+    },
+    {
+      "ordinal": 2226,
+      "names": [
+        "RIMUpdateInputObserverRegistration"
+      ],
+      "target": "user32.RIMUpdateInputObserverRegistration"
+    },
+    {
+      "ordinal": 2227,
+      "names": [
+        "RealChildWindowFromPoint"
+      ],
+      "target": "user32.RealChildWindowFromPoint"
+    },
+    {
+      "ordinal": 2228,
+      "names": [
+        "RealGetWindowClass"
+      ],
+      "target": "user32.RealGetWindowClass"
+    },
+    {
+      "ordinal": 2229,
+      "names": [
+        "RealGetWindowClassA"
+      ],
+      "target": "user32.RealGetWindowClassA"
+    },
+    {
+      "ordinal": 2230,
+      "names": [
+        "RealGetWindowClassW"
+      ],
+      "target": "user32.RealGetWindowClassW"
+    },
+    {
+      "ordinal": 2231,
+      "names": [
+        "ReasonCodeNeedsBugID"
+      ],
+      "target": "user32.ReasonCodeNeedsBugID"
+    },
+    {
+      "ordinal": 2232,
+      "names": [
+        "ReasonCodeNeedsComment"
+      ],
+      "target": "user32.ReasonCodeNeedsComment"
+    },
+    {
+      "ordinal": 2233,
+      "names": [
+        "RecordShutdownReason"
+      ],
+      "target": "user32.RecordShutdownReason"
+    },
+    {
+      "ordinal": 2234,
+      "names": [
+        "RedrawWindow"
+      ],
+      "target": "user32.RedrawWindow"
+    },
+    {
+      "ordinal": 2235,
+      "names": [
+        "RegisterBSDRWindow"
+      ],
+      "target": "user32.RegisterBSDRWindow"
+    },
+    {
+      "ordinal": 2236,
+      "names": [
+        "RegisterClassA"
+      ],
+      "target": "user32.RegisterClassA"
+    },
+    {
+      "ordinal": 2237,
+      "names": [
+        "RegisterClassExA"
+      ],
+      "target": "user32.RegisterClassExA"
+    },
+    {
+      "ordinal": 2238,
+      "names": [
+        "RegisterClassExW"
+      ],
+      "target": "user32.RegisterClassExW"
+    },
+    {
+      "ordinal": 2239,
+      "names": [
+        "RegisterClassW"
+      ],
+      "target": "user32.RegisterClassW"
+    },
+    {
+      "ordinal": 2240,
+      "names": [
+        "RegisterClipboardFormatA"
+      ],
+      "target": "user32.RegisterClipboardFormatA"
+    },
+    {
+      "ordinal": 2241,
+      "names": [
+        "RegisterClipboardFormatW"
+      ],
+      "target": "user32.RegisterClipboardFormatW"
+    },
+    {
+      "ordinal": 2242,
+      "names": [
+        "RegisterDManipHook"
+      ],
+      "target": "user32.RegisterDManipHook"
+    },
+    {
+      "ordinal": 2243,
+      "names": [
+        "RegisterDeviceNotificationA"
+      ],
+      "target": "user32.RegisterDeviceNotificationA"
+    },
+    {
+      "ordinal": 2244,
+      "names": [
+        "RegisterDeviceNotificationW"
+      ],
+      "target": "user32.RegisterDeviceNotificationW"
+    },
+    {
+      "ordinal": 2245,
+      "names": [
+        "RegisterErrorReportingDialog"
+      ],
+      "target": "user32.RegisterErrorReportingDialog"
+    },
+    {
+      "ordinal": 2246,
+      "names": [
+        "RegisterFrostWindow"
+      ],
+      "target": "user32.RegisterFrostWindow"
+    },
+    {
+      "ordinal": 2247,
+      "names": [
+        "RegisterGhostWindow"
+      ],
+      "target": "user32.RegisterGhostWindow"
+    },
+    {
+      "ordinal": 2248,
+      "names": [
+        "RegisterHotKey"
+      ],
+      "target": "user32.RegisterHotKey"
+    },
+    {
+      "ordinal": 2249,
+      "names": [
+        "RegisterLogonProcess"
+      ],
+      "target": "user32.RegisterLogonProcess"
+    },
+    {
+      "ordinal": 2250,
+      "names": [
+        "RegisterMessagePumpHook"
+      ],
+      "target": "user32.RegisterMessagePumpHook"
+    },
+    {
+      "ordinal": 2251,
+      "names": [
+        "RegisterPointerDeviceNotifications"
+      ],
+      "target": "user32.RegisterPointerDeviceNotifications"
+    },
+    {
+      "ordinal": 2252,
+      "names": [
+        "RegisterPointerInputTarget"
+      ],
+      "target": "user32.RegisterPointerInputTarget"
+    },
+    {
+      "ordinal": 2253,
+      "names": [
+        "RegisterPointerInputTargetEx"
+      ],
+      "target": "user32.RegisterPointerInputTargetEx"
+    },
+    {
+      "ordinal": 2254,
+      "names": [
+        "RegisterPowerSettingNotification"
+      ],
+      "target": "user32.RegisterPowerSettingNotification"
+    },
+    {
+      "ordinal": 2255,
+      "names": [
+        "RegisterRawInputDevices"
+      ],
+      "target": "user32.RegisterRawInputDevices"
+    },
+    {
+      "ordinal": 2256,
+      "names": [
+        "RegisterServicesProcess"
+      ],
+      "target": "user32.RegisterServicesProcess"
+    },
+    {
+      "ordinal": 2257,
+      "names": [
+        "RegisterSessionPort"
+      ],
+      "target": "user32.RegisterSessionPort"
+    },
+    {
+      "ordinal": 2258,
+      "names": [
+        "RegisterShellHookWindow"
+      ],
+      "target": "user32.RegisterShellHookWindow"
+    },
+    {
+      "ordinal": 2259,
+      "names": [
+        "RegisterSuspendResumeNotification"
+      ],
+      "target": "user32.RegisterSuspendResumeNotification"
+    },
+    {
+      "ordinal": 2260,
+      "names": [
+        "RegisterSystemThread"
+      ],
+      "target": "user32.RegisterSystemThread"
+    },
+    {
+      "ordinal": 2261,
+      "names": [
+        "RegisterTasklist"
+      ],
+      "target": "user32.RegisterTasklist"
+    },
+    {
+      "ordinal": 2262,
+      "names": [
+        "RegisterTouchHitTestingWindow"
+      ],
+      "target": "user32.RegisterTouchHitTestingWindow"
+    },
+    {
+      "ordinal": 2263,
+      "names": [
+        "RegisterTouchWindow"
+      ],
+      "target": "user32.RegisterTouchWindow"
+    },
+    {
+      "ordinal": 2264,
+      "names": [
+        "RegisterUserApiHook"
+      ],
+      "target": "user32.RegisterUserApiHook"
+    },
+    {
+      "ordinal": 2265,
+      "names": [
+        "RegisterWindowMessageA"
+      ],
+      "target": "user32.RegisterWindowMessageA"
+    },
+    {
+      "ordinal": 2266,
+      "names": [
+        "RegisterWindowMessageW"
+      ],
+      "target": "user32.RegisterWindowMessageW"
+    },
+    {
+      "ordinal": 2267,
+      "names": [
+        "ReleaseCapture"
+      ],
+      "target": "user32.ReleaseCapture"
+    },
+    {
+      "ordinal": 2268,
+      "names": [
+        "ReleaseDC"
+      ],
+      "target": "user32.ReleaseDC"
+    },
+    {
+      "ordinal": 2269,
+      "names": [
+        "ReleaseDwmHitTestWaiters"
+      ],
+      "target": "user32.ReleaseDwmHitTestWaiters"
+    },
+    {
+      "ordinal": 2270,
+      "names": [
+        "RemoveClipboardFormatListener"
+      ],
+      "target": "user32.RemoveClipboardFormatListener"
+    },
+    {
+      "ordinal": 2271,
+      "names": [
+        "RemoveInjectionDevice"
+      ],
+      "target": "user32.RemoveInjectionDevice"
+    },
+    {
+      "ordinal": 2272,
+      "names": [
+        "RemoveMenu"
+      ],
+      "target": "user32.RemoveMenu"
+    },
+    {
+      "ordinal": 2273,
+      "names": [
+        "RemovePropA"
+      ],
+      "target": "user32.RemovePropA"
+    },
+    {
+      "ordinal": 2274,
+      "names": [
+        "RemovePropW"
+      ],
+      "target": "user32.RemovePropW"
+    },
+    {
+      "ordinal": 2275,
+      "names": [
+        "RemoveThreadTSFEventAwareness"
+      ],
+      "target": "user32.RemoveThreadTSFEventAwareness"
+    },
+    {
+      "ordinal": 2276,
+      "names": [
+        "RemoveVisualIdentifier"
+      ],
+      "target": "user32.RemoveVisualIdentifier"
+    },
+    {
+      "ordinal": 2277,
+      "names": [
+        "ReplyMessage"
+      ],
+      "target": "user32.ReplyMessage"
+    },
+    {
+      "ordinal": 2278,
+      "names": [
+        "ResolveDesktopForWOW"
+      ],
+      "target": "user32.ResolveDesktopForWOW"
+    },
+    {
+      "ordinal": 2279,
+      "names": [
+        "ReuseDDElParam"
+      ],
+      "target": "user32.ReuseDDElParam"
+    },
+    {
+      "ordinal": 2280,
+      "names": [
+        "ScreenToClient"
+      ],
+      "target": "user32.ScreenToClient"
+    },
+    {
+      "ordinal": 2281,
+      "names": [
+        "ScrollChildren"
+      ],
+      "target": "user32.ScrollChildren"
+    },
+    {
+      "ordinal": 2282,
+      "names": [
+        "ScrollDC"
+      ],
+      "target": "user32.ScrollDC"
+    },
+    {
+      "ordinal": 2283,
+      "names": [
+        "ScrollWindow"
+      ],
+      "target": "user32.ScrollWindow"
+    },
+    {
+      "ordinal": 2284,
+      "names": [
+        "ScrollWindowEx"
+      ],
+      "target": "user32.ScrollWindowEx"
+    },
+    {
+      "ordinal": 2285,
+      "names": [
+        "SendDlgItemMessageA"
+      ],
+      "target": "user32.SendDlgItemMessageA"
+    },
+    {
+      "ordinal": 2286,
+      "names": [
+        "SendDlgItemMessageW"
+      ],
+      "target": "user32.SendDlgItemMessageW"
+    },
+    {
+      "ordinal": 2287,
+      "names": [
+        "SendIMEMessageExA"
+      ],
+      "target": "user32.SendIMEMessageExA"
+    },
+    {
+      "ordinal": 2288,
+      "names": [
+        "SendIMEMessageExW"
+      ],
+      "target": "user32.SendIMEMessageExW"
+    },
+    {
+      "ordinal": 2289,
+      "names": [
+        "SendInput"
+      ],
+      "target": "user32.SendInput"
+    },
+    {
+      "ordinal": 2290,
+      "names": [
+        "SendMessageA"
+      ],
+      "target": "user32.SendMessageA"
+    },
+    {
+      "ordinal": 2291,
+      "names": [
+        "SendMessageCallbackA"
+      ],
+      "target": "user32.SendMessageCallbackA"
+    },
+    {
+      "ordinal": 2292,
+      "names": [
+        "SendMessageCallbackW"
+      ],
+      "target": "user32.SendMessageCallbackW"
+    },
+    {
+      "ordinal": 2293,
+      "names": [
+        "SendMessageTimeoutA"
+      ],
+      "target": "user32.SendMessageTimeoutA"
+    },
+    {
+      "ordinal": 2294,
+      "names": [
+        "SendMessageTimeoutW"
+      ],
+      "target": "user32.SendMessageTimeoutW"
+    },
+    {
+      "ordinal": 2295,
+      "names": [
+        "SendMessageW"
+      ],
+      "target": "user32.SendMessageW"
+    },
+    {
+      "ordinal": 2296,
+      "names": [
+        "SendNotifyMessageA"
+      ],
+      "target": "user32.SendNotifyMessageA"
+    },
+    {
+      "ordinal": 2297,
+      "names": [
+        "SendNotifyMessageW"
+      ],
+      "target": "user32.SendNotifyMessageW"
+    },
+    {
+      "ordinal": 2298,
+      "names": [
+        "SetActiveWindow"
+      ],
+      "target": "user32.SetActiveWindow"
+    },
+    {
+      "ordinal": 2299,
+      "names": [
+        "SetCapture"
+      ],
+      "target": "user32.SetCapture"
+    },
+    {
+      "ordinal": 2300,
+      "names": [
+        "SetCaretBlinkTime"
+      ],
+      "target": "user32.SetCaretBlinkTime"
+    },
+    {
+      "ordinal": 2301,
+      "names": [
+        "SetCaretPos"
+      ],
+      "target": "user32.SetCaretPos"
+    },
+    {
+      "ordinal": 2302,
+      "names": [
+        "SetClassLongA"
+      ],
+      "target": "user32.SetClassLongA"
+    },
+    {
+      "ordinal": 2303,
+      "names": [
+        "SetClassLongW"
+      ],
+      "target": "user32.SetClassLongW"
+    },
+    {
+      "ordinal": 2304,
+      "names": [
+        "SetClassWord"
+      ],
+      "target": "user32.SetClassWord"
+    },
+    {
+      "ordinal": 2305,
+      "names": [
+        "SetClipboardData"
+      ],
+      "target": "user32.SetClipboardData"
+    },
+    {
+      "ordinal": 2306,
+      "names": [
+        "SetClipboardViewer"
+      ],
+      "target": "user32.SetClipboardViewer"
+    },
+    {
+      "ordinal": 2307,
+      "names": [
+        "SetCoalescableTimer"
+      ],
+      "target": "user32.SetCoalescableTimer"
+    },
+    {
+      "ordinal": 2308,
+      "names": [
+        "SetCursor"
+      ],
+      "target": "user32.SetCursor"
+    },
+    {
+      "ordinal": 2309,
+      "names": [
+        "SetCursorContents"
+      ],
+      "target": "user32.SetCursorContents"
+    },
+    {
+      "ordinal": 2310,
+      "names": [
+        "SetCursorPos"
+      ],
+      "target": "user32.SetCursorPos"
+    },
+    {
+      "ordinal": 2311,
+      "names": [
+        "SetDebugErrorLevel"
+      ],
+      "target": "user32.SetDebugErrorLevel"
+    },
+    {
+      "ordinal": 2312,
+      "names": [
+        "SetDeskWallpaper"
+      ],
+      "target": "user32.SetDeskWallpaper"
+    },
+    {
+      "ordinal": 2313,
+      "names": [
+        "SetDesktopColorTransform"
+      ],
+      "target": "user32.SetDesktopColorTransform"
+    },
+    {
+      "ordinal": 2314,
+      "names": [
+        "SetDialogControlDpiChangeBehavior"
+      ],
+      "target": "user32.SetDialogControlDpiChangeBehavior"
+    },
+    {
+      "ordinal": 2315,
+      "names": [
+        "SetDialogDpiChangeBehavior"
+      ],
+      "target": "user32.SetDialogDpiChangeBehavior"
+    },
+    {
+      "ordinal": 2316,
+      "names": [
+        "SetDisplayAutoRotationPreferences"
+      ],
+      "target": "user32.SetDisplayAutoRotationPreferences"
+    },
+    {
+      "ordinal": 2317,
+      "names": [
+        "SetDisplayConfig"
+      ],
+      "target": "user32.SetDisplayConfig"
+    },
+    {
+      "ordinal": 2318,
+      "names": [
+        "SetDlgItemInt"
+      ],
+      "target": "user32.SetDlgItemInt"
+    },
+    {
+      "ordinal": 2319,
+      "names": [
+        "SetDlgItemTextA"
+      ],
+      "target": "user32.SetDlgItemTextA"
+    },
+    {
+      "ordinal": 2320,
+      "names": [
+        "SetDlgItemTextW"
+      ],
+      "target": "user32.SetDlgItemTextW"
+    },
+    {
+      "ordinal": 2321,
+      "names": [
+        "SetDoubleClickTime"
+      ],
+      "target": "user32.SetDoubleClickTime"
+    },
+    {
+      "ordinal": 2322,
+      "names": [
+        "SetFeatureReportResponse"
+      ],
+      "target": "user32.SetFeatureReportResponse"
+    },
+    {
+      "ordinal": 2323,
+      "names": [
+        "SetFocus"
+      ],
+      "target": "user32.SetFocus"
+    },
+    {
+      "ordinal": 2324,
+      "names": [
+        "SetForegroundWindow"
+      ],
+      "target": "user32.SetForegroundWindow"
+    },
+    {
+      "ordinal": 2325,
+      "names": [
+        "SetFullscreenMagnifierOffsetsDWMUpdated"
+      ],
+      "target": "user32.SetFullscreenMagnifierOffsetsDWMUpdated"
+    },
+    {
+      "ordinal": 2326,
+      "names": [
+        "SetGestureConfig"
+      ],
+      "target": "user32.SetGestureConfig"
+    },
+    {
+      "ordinal": 2327,
+      "names": [
+        "SetInternalWindowPos"
+      ],
+      "target": "user32.SetInternalWindowPos"
+    },
+    {
+      "ordinal": 2328,
+      "names": [
+        "SetKeyboardState"
+      ],
+      "target": "user32.SetKeyboardState"
+    },
+    {
+      "ordinal": 2329,
+      "names": [
+        "SetLastErrorEx"
+      ],
+      "target": "user32.SetLastErrorEx"
+    },
+    {
+      "ordinal": 2330,
+      "names": [
+        "SetLayeredWindowAttributes"
+      ],
+      "target": "user32.SetLayeredWindowAttributes"
+    },
+    {
+      "ordinal": 2331,
+      "names": [
+        "SetMagnificationDesktopColorEffect"
+      ],
+      "target": "user32.SetMagnificationDesktopColorEffect"
+    },
+    {
+      "ordinal": 2332,
+      "names": [
+        "SetMagnificationDesktopMagnification"
+      ],
+      "target": "user32.SetMagnificationDesktopMagnification"
+    },
+    {
+      "ordinal": 2333,
+      "names": [
+        "SetMagnificationDesktopMagnifierOffsetsDWMUpdated"
+      ],
+      "target": "user32.SetMagnificationDesktopMagnifierOffsetsDWMUpdated"
+    },
+    {
+      "ordinal": 2334,
+      "names": [
+        "SetMagnificationDesktopSamplingMode"
+      ],
+      "target": "user32.SetMagnificationDesktopSamplingMode"
+    },
+    {
+      "ordinal": 2335,
+      "names": [
+        "SetMagnificationLensCtxInformation"
+      ],
+      "target": "user32.SetMagnificationLensCtxInformation"
+    },
+    {
+      "ordinal": 2336,
+      "names": [
+        "SetMenu"
+      ],
+      "target": "user32.SetMenu"
+    },
+    {
+      "ordinal": 2337,
+      "names": [
+        "SetMenuContextHelpId"
+      ],
+      "target": "user32.SetMenuContextHelpId"
+    },
+    {
+      "ordinal": 2338,
+      "names": [
+        "SetMenuDefaultItem"
+      ],
+      "target": "user32.SetMenuDefaultItem"
+    },
+    {
+      "ordinal": 2339,
+      "names": [
+        "SetMenuInfo"
+      ],
+      "target": "user32.SetMenuInfo"
+    },
+    {
+      "ordinal": 2340,
+      "names": [
+        "SetMenuItemBitmaps"
+      ],
+      "target": "user32.SetMenuItemBitmaps"
+    },
+    {
+      "ordinal": 2341,
+      "names": [
+        "SetMenuItemInfoA"
+      ],
+      "target": "user32.SetMenuItemInfoA"
+    },
+    {
+      "ordinal": 2342,
+      "names": [
+        "SetMenuItemInfoW"
+      ],
+      "target": "user32.SetMenuItemInfoW"
+    },
+    {
+      "ordinal": 2343,
+      "names": [
+        "SetMessageExtraInfo"
+      ],
+      "target": "user32.SetMessageExtraInfo"
+    },
+    {
+      "ordinal": 2344,
+      "names": [
+        "SetMessageQueue"
+      ],
+      "target": "user32.SetMessageQueue"
+    },
+    {
+      "ordinal": 2345,
+      "names": [
+        "SetMirrorRendering"
+      ],
+      "target": "user32.SetMirrorRendering"
+    },
+    {
+      "ordinal": 2346,
+      "names": [
+        "SetParent"
+      ],
+      "target": "user32.SetParent"
+    },
+    {
+      "ordinal": 2347,
+      "names": [
+        "SetPhysicalCursorPos"
+      ],
+      "target": "user32.SetPhysicalCursorPos"
+    },
+    {
+      "ordinal": 2348,
+      "names": [
+        "SetPointerDeviceInputSpace"
+      ],
+      "target": "user32.SetPointerDeviceInputSpace"
+    },
+    {
+      "ordinal": 2349,
+      "names": [
+        "SetProcessDPIAware"
+      ],
+      "target": "user32.SetProcessDPIAware"
+    },
+    {
+      "ordinal": 2350,
+      "names": [
+        "SetProcessDefaultLayout"
+      ],
+      "target": "user32.SetProcessDefaultLayout"
+    },
+    {
+      "ordinal": 2351,
+      "names": [
+        "SetProcessDpiAwarenessContext"
+      ],
+      "target": "user32.SetProcessDpiAwarenessContext"
+    },
+    {
+      "ordinal": 2352,
+      "names": [
+        "SetProcessDpiAwarenessInternal"
+      ],
+      "target": "user32.SetProcessDpiAwarenessInternal"
+    },
+    {
+      "ordinal": 2353,
+      "names": [
+        "SetProcessRestrictionExemption"
+      ],
+      "target": "user32.SetProcessRestrictionExemption"
+    },
+    {
+      "ordinal": 2354,
+      "names": [
+        "SetProcessWindowStation"
+      ],
+      "target": "user32.SetProcessWindowStation"
+    },
+    {
+      "ordinal": 2355,
+      "names": [
+        "SetProgmanWindow"
+      ],
+      "target": "user32.SetProgmanWindow"
+    },
+    {
+      "ordinal": 2356,
+      "names": [
+        "SetPropA"
+      ],
+      "target": "user32.SetPropA"
+    },
+    {
+      "ordinal": 2357,
+      "names": [
+        "SetPropW"
+      ],
+      "target": "user32.SetPropW"
+    },
+    {
+      "ordinal": 2358,
+      "names": [
+        "SetRect"
+      ],
+      "target": "user32.SetRect"
+    },
+    {
+      "ordinal": 2359,
+      "names": [
+        "SetRectEmpty"
+      ],
+      "target": "user32.SetRectEmpty"
+    },
+    {
+      "ordinal": 2360,
+      "names": [
+        "SetScrollInfo"
+      ],
+      "target": "user32.SetScrollInfo"
+    },
+    {
+      "ordinal": 2361,
+      "names": [
+        "SetScrollPos"
+      ],
+      "target": "user32.SetScrollPos"
+    },
+    {
+      "ordinal": 2362,
+      "names": [
+        "SetScrollRange"
+      ],
+      "target": "user32.SetScrollRange"
+    },
+    {
+      "ordinal": 2363,
+      "names": [
+        "SetShellChangeNotifyWindow"
+      ],
+      "target": "user32.SetShellChangeNotifyWindow"
+    },
+    {
+      "ordinal": 2364,
+      "names": [
+        "SetShellWindow"
+      ],
+      "target": "user32.SetShellWindow"
+    },
+    {
+      "ordinal": 2365,
+      "names": [
+        "SetShellWindowEx"
+      ],
+      "target": "user32.SetShellWindowEx"
+    },
+    {
+      "ordinal": 2366,
+      "names": [
+        "SetSysColors"
+      ],
+      "target": "user32.SetSysColors"
+    },
+    {
+      "ordinal": 2367,
+      "names": [
+        "SetSysColorsTemp"
+      ],
+      "target": "user32.SetSysColorsTemp"
+    },
+    {
+      "ordinal": 2368,
+      "names": [
+        "SetSystemCursor"
+      ],
+      "target": "user32.SetSystemCursor"
+    },
+    {
+      "ordinal": 2369,
+      "names": [
+        "SetSystemMenu"
+      ],
+      "target": "user32.SetSystemMenu"
+    },
+    {
+      "ordinal": 2370,
+      "names": [
+        "SetTaskmanWindow"
+      ],
+      "target": "user32.SetTaskmanWindow"
+    },
+    {
+      "ordinal": 2371,
+      "names": [
+        "SetThreadDesktop"
+      ],
+      "target": "user32.SetThreadDesktop"
+    },
+    {
+      "ordinal": 2372,
+      "names": [
+        "SetThreadDpiAwarenessContext"
+      ],
+      "target": "user32.SetThreadDpiAwarenessContext"
+    },
+    {
+      "ordinal": 2373,
+      "names": [
+        "SetThreadDpiHostingBehavior"
+      ],
+      "target": "user32.SetThreadDpiHostingBehavior"
+    },
+    {
+      "ordinal": 2374,
+      "names": [
+        "SetThreadInputBlocked"
+      ],
+      "target": "user32.SetThreadInputBlocked"
+    },
+    {
+      "ordinal": 2375,
+      "names": [
+        "SetTimer"
+      ],
+      "target": "user32.SetTimer"
+    },
+    {
+      "ordinal": 2376,
+      "names": [
+        "SetUserObjectInformationA"
+      ],
+      "target": "user32.SetUserObjectInformationA"
+    },
+    {
+      "ordinal": 2377,
+      "names": [
+        "SetUserObjectInformationW"
+      ],
+      "target": "user32.SetUserObjectInformationW"
+    },
+    {
+      "ordinal": 2378,
+      "names": [
+        "SetUserObjectSecurity"
+      ],
+      "target": "user32.SetUserObjectSecurity"
+    },
+    {
+      "ordinal": 2379,
+      "names": [
+        "SetWinEventHook"
+      ],
+      "target": "user32.SetWinEventHook"
+    },
+    {
+      "ordinal": 2380,
+      "names": [
+        "SetWindowBand"
+      ],
+      "target": "user32.SetWindowBand"
+    },
+    {
+      "ordinal": 2381,
+      "names": [
+        "SetWindowCompositionAttribute"
+      ],
+      "target": "user32.SetWindowCompositionAttribute"
+    },
+    {
+      "ordinal": 2382,
+      "names": [
+        "SetWindowCompositionTransition"
+      ],
+      "target": "user32.SetWindowCompositionTransition"
+    },
+    {
+      "ordinal": 2383,
+      "names": [
+        "SetWindowContextHelpId"
+      ],
+      "target": "user32.SetWindowContextHelpId"
+    },
+    {
+      "ordinal": 2384,
+      "names": [
+        "SetWindowDisplayAffinity"
+      ],
+      "target": "user32.SetWindowDisplayAffinity"
+    },
+    {
+      "ordinal": 2385,
+      "names": [
+        "SetWindowFeedbackSetting"
+      ],
+      "target": "user32.SetWindowFeedbackSetting"
+    },
+    {
+      "ordinal": 2386,
+      "names": [
+        "SetWindowLongA"
+      ],
+      "target": "user32.SetWindowLongA"
+    },
+    {
+      "ordinal": 2387,
+      "names": [
+        "SetWindowLongW"
+      ],
+      "target": "user32.SetWindowLongW"
+    },
+    {
+      "ordinal": 2388,
+      "names": [
+        "SetWindowPlacement"
+      ],
+      "target": "user32.SetWindowPlacement"
+    },
+    {
+      "ordinal": 2389,
+      "names": [
+        "SetWindowPos"
+      ],
+      "target": "user32.SetWindowPos"
+    },
+    {
+      "ordinal": 2390,
+      "names": [
+        "SetWindowRgn"
+      ],
+      "target": "user32.SetWindowRgn"
+    },
+    {
+      "ordinal": 2391,
+      "names": [
+        "SetWindowRgnEx"
+      ],
+      "target": "user32.SetWindowRgnEx"
+    },
+    {
+      "ordinal": 2392,
+      "names": [
+        "SetWindowStationUser"
+      ],
+      "target": "user32.SetWindowStationUser"
+    },
+    {
+      "ordinal": 2393,
+      "names": [
+        "SetWindowTextA"
+      ],
+      "target": "user32.SetWindowTextA"
+    },
+    {
+      "ordinal": 2394,
+      "names": [
+        "SetWindowTextW"
+      ],
+      "target": "user32.SetWindowTextW"
+    },
+    {
+      "ordinal": 2395,
+      "names": [
+        "SetWindowWord"
+      ],
+      "target": "user32.SetWindowWord"
+    },
+    {
+      "ordinal": 2396,
+      "names": [
+        "SetWindowsHookA"
+      ],
+      "target": "user32.SetWindowsHookA"
+    },
+    {
+      "ordinal": 2397,
+      "names": [
+        "SetWindowsHookExA"
+      ],
+      "target": "user32.SetWindowsHookExA"
+    },
+    {
+      "ordinal": 2398,
+      "names": [
+        "SetWindowsHookExAW"
+      ],
+      "target": "user32.SetWindowsHookExAW"
+    },
+    {
+      "ordinal": 2399,
+      "names": [
+        "SetWindowsHookExW"
+      ],
+      "target": "user32.SetWindowsHookExW"
+    },
+    {
+      "ordinal": 2400,
+      "names": [
+        "SetWindowsHookW"
+      ],
+      "target": "user32.SetWindowsHookW"
+    },
+    {
+      "ordinal": 2401,
+      "names": [
+        "ShowCaret"
+      ],
+      "target": "user32.ShowCaret"
+    },
+    {
+      "ordinal": 2402,
+      "names": [
+        "ShowCursor"
+      ],
+      "target": "user32.ShowCursor"
+    },
+    {
+      "ordinal": 2403,
+      "names": [
+        "ShowOwnedPopups"
+      ],
+      "target": "user32.ShowOwnedPopups"
+    },
+    {
+      "ordinal": 2404,
+      "names": [
+        "ShowScrollBar"
+      ],
+      "target": "user32.ShowScrollBar"
+    },
+    {
+      "ordinal": 2405,
+      "names": [
+        "ShowStartGlass"
+      ],
+      "target": "user32.ShowStartGlass"
+    },
+    {
+      "ordinal": 2406,
+      "names": [
+        "ShowSystemCursor"
+      ],
+      "target": "user32.ShowSystemCursor"
+    },
+    {
+      "ordinal": 2407,
+      "names": [
+        "ShowWindow"
+      ],
+      "target": "user32.ShowWindow"
+    },
+    {
+      "ordinal": 2408,
+      "names": [
+        "ShowWindowAsync"
+      ],
+      "target": "user32.ShowWindowAsync"
+    },
+    {
+      "ordinal": 2409,
+      "names": [
+        "ShutdownBlockReasonCreate"
+      ],
+      "target": "user32.ShutdownBlockReasonCreate"
+    },
+    {
+      "ordinal": 2410,
+      "names": [
+        "ShutdownBlockReasonDestroy"
+      ],
+      "target": "user32.ShutdownBlockReasonDestroy"
+    },
+    {
+      "ordinal": 2411,
+      "names": [
+        "ShutdownBlockReasonQuery"
+      ],
+      "target": "user32.ShutdownBlockReasonQuery"
+    },
+    {
+      "ordinal": 2412,
+      "names": [
+        "SignalRedirectionStartComplete"
+      ],
+      "target": "user32.SignalRedirectionStartComplete"
+    },
+    {
+      "ordinal": 2413,
+      "names": [
+        "SkipPointerFrameMessages"
+      ],
+      "target": "user32.SkipPointerFrameMessages"
+    },
+    {
+      "ordinal": 2414,
+      "names": [
+        "SoftModalMessageBox"
+      ],
+      "target": "user32.SoftModalMessageBox"
+    },
+    {
+      "ordinal": 2415,
+      "names": [
+        "SoundSentry"
+      ],
+      "target": "user32.SoundSentry"
+    },
+    {
+      "ordinal": 2416,
+      "names": [
+        "SubtractRect"
+      ],
+      "target": "user32.SubtractRect"
+    },
+    {
+      "ordinal": 2417,
+      "names": [
+        "SwapMouseButton"
+      ],
+      "target": "user32.SwapMouseButton"
+    },
+    {
+      "ordinal": 2418,
+      "names": [
+        "SwitchDesktop"
+      ],
+      "target": "user32.SwitchDesktop"
+    },
+    {
+      "ordinal": 2419,
+      "names": [
+        "SwitchDesktopWithFade"
+      ],
+      "target": "user32.SwitchDesktopWithFade"
+    },
+    {
+      "ordinal": 2420,
+      "names": [
+        "SwitchToThisWindow"
+      ],
+      "target": "user32.SwitchToThisWindow"
+    },
+    {
+      "ordinal": 2421,
+      "names": [
+        "SystemParametersInfoA"
+      ],
+      "target": "user32.SystemParametersInfoA"
+    },
+    {
+      "ordinal": 2422,
+      "names": [
+        "SystemParametersInfoForDpi"
+      ],
+      "target": "user32.SystemParametersInfoForDpi"
+    },
+    {
+      "ordinal": 2423,
+      "names": [
+        "SystemParametersInfoW"
+      ],
+      "target": "user32.SystemParametersInfoW"
+    },
+    {
+      "ordinal": 2424,
+      "names": [
+        "TabbedTextOutA"
+      ],
+      "target": "user32.TabbedTextOutA"
+    },
+    {
+      "ordinal": 2425,
+      "names": [
+        "TabbedTextOutW"
+      ],
+      "target": "user32.TabbedTextOutW"
+    },
+    {
+      "ordinal": 2426,
+      "names": [
+        "TileChildWindows"
+      ],
+      "target": "user32.TileChildWindows"
+    },
+    {
+      "ordinal": 2427,
+      "names": [
+        "TileWindows"
+      ],
+      "target": "user32.TileWindows"
+    },
+    {
+      "ordinal": 2428,
+      "names": [
+        "ToAscii"
+      ],
+      "target": "user32.ToAscii"
+    },
+    {
+      "ordinal": 2429,
+      "names": [
+        "ToAsciiEx"
+      ],
+      "target": "user32.ToAsciiEx"
+    },
+    {
+      "ordinal": 2430,
+      "names": [
+        "ToUnicode"
+      ],
+      "target": "user32.ToUnicode"
+    },
+    {
+      "ordinal": 2431,
+      "names": [
+        "ToUnicodeEx"
+      ],
+      "target": "user32.ToUnicodeEx"
+    },
+    {
+      "ordinal": 2432,
+      "names": [
+        "TrackMouseEvent"
+      ],
+      "target": "user32.TrackMouseEvent"
+    },
+    {
+      "ordinal": 2433,
+      "names": [
+        "TrackPopupMenu"
+      ],
+      "target": "user32.TrackPopupMenu"
+    },
+    {
+      "ordinal": 2434,
+      "names": [
+        "TrackPopupMenuEx"
+      ],
+      "target": "user32.TrackPopupMenuEx"
+    },
+    {
+      "ordinal": 2435,
+      "names": [
+        "TranslateAccelerator"
+      ],
+      "target": "user32.TranslateAccelerator"
+    },
+    {
+      "ordinal": 2436,
+      "names": [
+        "TranslateAcceleratorA"
+      ],
+      "target": "user32.TranslateAcceleratorA"
+    },
+    {
+      "ordinal": 2437,
+      "names": [
+        "TranslateAcceleratorW"
+      ],
+      "target": "user32.TranslateAcceleratorW"
+    },
+    {
+      "ordinal": 2438,
+      "names": [
+        "TranslateMDISysAccel"
+      ],
+      "target": "user32.TranslateMDISysAccel"
+    },
+    {
+      "ordinal": 2439,
+      "names": [
+        "TranslateMessage"
+      ],
+      "target": "user32.TranslateMessage"
+    },
+    {
+      "ordinal": 2440,
+      "names": [
+        "TranslateMessageEx"
+      ],
+      "target": "user32.TranslateMessageEx"
+    },
+    {
+      "ordinal": 2441,
+      "names": [
+        "UnhookWinEvent"
+      ],
+      "target": "user32.UnhookWinEvent"
+    },
+    {
+      "ordinal": 2442,
+      "names": [
+        "UnhookWindowsHook"
+      ],
+      "target": "user32.UnhookWindowsHook"
+    },
+    {
+      "ordinal": 2443,
+      "names": [
+        "UnhookWindowsHookEx"
+      ],
+      "target": "user32.UnhookWindowsHookEx"
+    },
+    {
+      "ordinal": 2444,
+      "names": [
+        "UnionRect"
+      ],
+      "target": "user32.UnionRect"
+    },
+    {
+      "ordinal": 2445,
+      "names": [
+        "UnloadKeyboardLayout"
+      ],
+      "target": "user32.UnloadKeyboardLayout"
+    },
+    {
+      "ordinal": 2446,
+      "names": [
+        "UnlockWindowStation"
+      ],
+      "target": "user32.UnlockWindowStation"
+    },
+    {
+      "ordinal": 2447,
+      "names": [
+        "UnpackDDElParam"
+      ],
+      "target": "user32.UnpackDDElParam"
+    },
+    {
+      "ordinal": 2448,
+      "names": [
+        "UnregisterClassA"
+      ],
+      "target": "user32.UnregisterClassA"
+    },
+    {
+      "ordinal": 2449,
+      "names": [
+        "UnregisterClassW"
+      ],
+      "target": "user32.UnregisterClassW"
+    },
+    {
+      "ordinal": 2450,
+      "names": [
+        "UnregisterDeviceNotification"
+      ],
+      "target": "user32.UnregisterDeviceNotification"
+    },
+    {
+      "ordinal": 2451,
+      "names": [
+        "UnregisterHotKey"
+      ],
+      "target": "user32.UnregisterHotKey"
+    },
+    {
+      "ordinal": 2452,
+      "names": [
+        "UnregisterMessagePumpHook"
+      ],
+      "target": "user32.UnregisterMessagePumpHook"
+    },
+    {
+      "ordinal": 2453,
+      "names": [
+        "UnregisterPointerInputTarget"
+      ],
+      "target": "user32.UnregisterPointerInputTarget"
+    },
+    {
+      "ordinal": 2454,
+      "names": [
+        "UnregisterPointerInputTargetEx"
+      ],
+      "target": "user32.UnregisterPointerInputTargetEx"
+    },
+    {
+      "ordinal": 2455,
+      "names": [
+        "UnregisterPowerSettingNotification"
+      ],
+      "target": "user32.UnregisterPowerSettingNotification"
+    },
+    {
+      "ordinal": 2456,
+      "names": [
+        "UnregisterSessionPort"
+      ],
+      "target": "user32.UnregisterSessionPort"
+    },
+    {
+      "ordinal": 2457,
+      "names": [
+        "UnregisterSuspendResumeNotification"
+      ],
+      "target": "user32.UnregisterSuspendResumeNotification"
+    },
+    {
+      "ordinal": 2458,
+      "names": [
+        "UnregisterTouchWindow"
+      ],
+      "target": "user32.UnregisterTouchWindow"
+    },
+    {
+      "ordinal": 2459,
+      "names": [
+        "UnregisterUserApiHook"
+      ],
+      "target": "user32.UnregisterUserApiHook"
+    },
+    {
+      "ordinal": 2460,
+      "names": [
+        "UpdateDefaultDesktopThumbnail"
+      ],
+      "target": "user32.UpdateDefaultDesktopThumbnail"
+    },
+    {
+      "ordinal": 2461,
+      "names": [
+        "UpdateLayeredWindow"
+      ],
+      "target": "user32.UpdateLayeredWindow"
+    },
+    {
+      "ordinal": 2462,
+      "names": [
+        "UpdateLayeredWindowIndirect"
+      ],
+      "target": "user32.UpdateLayeredWindowIndirect"
+    },
+    {
+      "ordinal": 2463,
+      "names": [
+        "UpdatePerUserSystemParameters"
+      ],
+      "target": "user32.UpdatePerUserSystemParameters"
+    },
+    {
+      "ordinal": 2464,
+      "names": [
+        "UpdateWindow"
+      ],
+      "target": "user32.UpdateWindow"
+    },
+    {
+      "ordinal": 2465,
+      "names": [
+        "UpdateWindowInputSinkHints"
+      ],
+      "target": "user32.UpdateWindowInputSinkHints"
+    },
+    {
+      "ordinal": 2466,
+      "names": [
+        "User32InitializeImmEntryTable"
+      ],
+      "target": "user32.User32InitializeImmEntryTable"
+    },
+    {
+      "ordinal": 2467,
+      "names": [
+        "UserClientDllInitialize"
+      ],
+      "target": "user32.UserClientDllInitialize"
+    },
+    {
+      "ordinal": 2468,
+      "names": [
+        "UserHandleGrantAccess"
+      ],
+      "target": "user32.UserHandleGrantAccess"
+    },
+    {
+      "ordinal": 2469,
+      "names": [
+        "UserLpkPSMTextOut"
+      ],
+      "target": "user32.UserLpkPSMTextOut"
+    },
+    {
+      "ordinal": 2470,
+      "names": [
+        "UserLpkTabbedTextOut"
+      ],
+      "target": "user32.UserLpkTabbedTextOut"
+    },
+    {
+      "ordinal": 2471,
+      "names": [
+        "UserRealizePalette"
+      ],
+      "target": "user32.UserRealizePalette"
+    },
+    {
+      "ordinal": 2472,
+      "names": [
+        "UserRegisterWowHandlers"
+      ],
+      "target": "user32.UserRegisterWowHandlers"
+    },
+    {
+      "ordinal": 2473,
+      "names": [
+        "VRipOutput"
+      ],
+      "target": "user32.VRipOutput"
+    },
+    {
+      "ordinal": 2474,
+      "names": [
+        "VTagOutput"
+      ],
+      "target": "user32.VTagOutput"
+    },
+    {
+      "ordinal": 2475,
+      "names": [
+        "ValidateRect"
+      ],
+      "target": "user32.ValidateRect"
+    },
+    {
+      "ordinal": 2476,
+      "names": [
+        "ValidateRgn"
+      ],
+      "target": "user32.ValidateRgn"
+    },
+    {
+      "ordinal": 2477,
+      "names": [
+        "VkKeyScanA"
+      ],
+      "target": "user32.VkKeyScanA"
+    },
+    {
+      "ordinal": 2478,
+      "names": [
+        "VkKeyScanExA"
+      ],
+      "target": "user32.VkKeyScanExA"
+    },
+    {
+      "ordinal": 2479,
+      "names": [
+        "VkKeyScanExW"
+      ],
+      "target": "user32.VkKeyScanExW"
+    },
+    {
+      "ordinal": 2480,
+      "names": [
+        "VkKeyScanW"
+      ],
+      "target": "user32.VkKeyScanW"
+    },
+    {
+      "ordinal": 2481,
+      "names": [
+        "WCSToMBEx"
+      ],
+      "target": "user32.WCSToMBEx"
+    },
+    {
+      "ordinal": 2482,
+      "names": [
+        "WINNLSEnableIME"
+      ],
+      "target": "user32.WINNLSEnableIME"
+    },
+    {
+      "ordinal": 2483,
+      "names": [
+        "WINNLSGetEnableStatus"
+      ],
+      "target": "user32.WINNLSGetEnableStatus"
+    },
+    {
+      "ordinal": 2484,
+      "names": [
+        "WINNLSGetIMEHotkey"
+      ],
+      "target": "user32.WINNLSGetIMEHotkey"
+    },
+    {
+      "ordinal": 2485,
+      "names": [
+        "WaitForInputIdle"
+      ],
+      "target": "user32.WaitForInputIdle"
+    },
+    {
+      "ordinal": 2486,
+      "names": [
+        "WaitForRedirectionStartComplete"
+      ],
+      "target": "user32.WaitForRedirectionStartComplete"
+    },
+    {
+      "ordinal": 2487,
+      "names": [
+        "WaitMessage"
+      ],
+      "target": "user32.WaitMessage"
+    },
+    {
+      "ordinal": 2488,
+      "names": [
+        "WinHelpA"
+      ],
+      "target": "user32.WinHelpA"
+    },
+    {
+      "ordinal": 2489,
+      "names": [
+        "WinHelpW"
+      ],
+      "target": "user32.WinHelpW"
+    },
+    {
+      "ordinal": 2490,
+      "names": [
+        "WindowFromDC"
+      ],
+      "target": "user32.WindowFromDC"
+    },
+    {
+      "ordinal": 2491,
+      "names": [
+        "WindowFromPhysicalPoint"
+      ],
+      "target": "user32.WindowFromPhysicalPoint"
+    },
+    {
+      "ordinal": 2492,
+      "names": [
+        "WindowFromPoint"
+      ],
+      "target": "user32.WindowFromPoint"
+    },
+    {
+      "ordinal": 2493,
+      "names": [
+        "_UserTestTokenForInteractive"
+      ],
+      "target": "user32._UserTestTokenForInteractive"
+    },
+    {
+      "ordinal": 2494,
+      "names": [
+        "gSharedInfo"
+      ],
+      "target": "user32.gSharedInfo"
+    },
+    {
+      "ordinal": 2495,
+      "names": [
+        "gapfnScSendMessage"
+      ],
+      "target": "user32.gapfnScSendMessage"
+    },
+    {
+      "ordinal": 2496,
+      "names": [
+        "keybd_event"
+      ],
+      "target": "user32.keybd_event"
+    },
+    {
+      "ordinal": 2497,
+      "names": [
+        "mouse_event"
+      ],
+      "target": "user32.mouse_event"
+    },
+    {
+      "ordinal": 2498,
+      "names": [
+        "wsprintfA"
+      ],
+      "target": "user32.wsprintfA"
+    },
+    {
+      "ordinal": 2499,
+      "names": [
+        "wsprintfW"
+      ],
+      "target": "user32.wsprintfW"
+    },
+    {
+      "ordinal": 2500,
+      "names": [
+        "wvsprintfA"
+      ],
+      "target": "user32.wvsprintfA"
+    },
+    {
+      "ordinal": 2501,
+      "names": [
+        "wvsprintfW"
+      ],
+      "target": "user32.wvsprintfW"
+    },
+    {
+      "ordinal": 2503,
+      "names": [
+        "DelegateInput"
+      ],
+      "target": "user32.DelegateInput"
+    },
+    {
+      "ordinal": 2504,
+      "names": [
+        "UndelegateInput"
+      ],
+      "target": "user32.UndelegateInput"
+    },
+    {
+      "ordinal": 2505,
+      "names": [
+        "HandleDelegatedInput"
+      ],
+      "target": "user32.HandleDelegatedInput"
+    },
+    {
+      "ordinal": 2506,
+      "names": [],
+      "target": "user32.#2506"
+    },
+    {
+      "ordinal": 2507,
+      "names": [],
+      "target": "user32.#2507"
+    },
+    {
+      "ordinal": 2508,
+      "names": [],
+      "target": "user32.#2508"
+    },
+    {
+      "ordinal": 2509,
+      "names": [],
+      "target": "user32.#2509"
+    },
+    {
+      "ordinal": 2510,
+      "names": [],
+      "target": "user32.#2510"
+    },
+    {
+      "ordinal": 2511,
+      "names": [],
+      "target": "user32.#2511"
+    },
+    {
+      "ordinal": 2512,
+      "names": [],
+      "target": "user32.#2512"
+    },
+    {
+      "ordinal": 2513,
+      "names": [],
+      "target": "user32.#2513"
+    },
+    {
+      "ordinal": 2514,
+      "names": [],
+      "target": "user32.#2514"
+    },
+    {
+      "ordinal": 2515,
+      "names": [],
+      "target": "user32.#2515"
+    },
+    {
+      "ordinal": 2516,
+      "names": [],
+      "target": "user32.#2516"
+    },
+    {
+      "ordinal": 2517,
+      "names": [],
+      "target": "user32.#2517"
+    },
+    {
+      "ordinal": 2518,
+      "names": [],
+      "target": "user32.#2518"
+    },
+    {
+      "ordinal": 2519,
+      "names": [],
+      "target": "user32.#2519"
+    },
+    {
+      "ordinal": 2520,
+      "names": [],
+      "target": "user32.#2520"
+    },
+    {
+      "ordinal": 2521,
+      "names": [
+        "GetProcessUIContextInformation"
+      ],
+      "target": "user32.GetProcessUIContextInformation"
+    },
+    {
+      "ordinal": 2522,
+      "names": [],
+      "target": "user32.#2522"
+    },
+    {
+      "ordinal": 2523,
+      "names": [],
+      "target": "user32.#2523"
+    },
+    {
+      "ordinal": 2524,
+      "names": [],
+      "target": "user32.#2524"
+    },
+    {
+      "ordinal": 2525,
+      "names": [],
+      "target": "user32.#2525"
+    },
+    {
+      "ordinal": 2526,
+      "names": [],
+      "target": "user32.#2526"
+    },
+    {
+      "ordinal": 2527,
+      "names": [],
+      "target": "user32.#2527"
+    },
+    {
+      "ordinal": 2528,
+      "names": [
+        "IsThreadMessageQueueAttached"
+      ],
+      "target": "user32.IsThreadMessageQueueAttached"
+    },
+    {
+      "ordinal": 2529,
+      "names": [],
+      "target": "user32.#2529"
+    },
+    {
+      "ordinal": 2530,
+      "names": [],
+      "target": "user32.#2530"
+    },
+    {
+      "ordinal": 2531,
+      "names": [],
+      "target": "user32.#2531"
+    },
+    {
+      "ordinal": 2532,
+      "names": [],
+      "target": "user32.#2532"
+    },
+    {
+      "ordinal": 2533,
+      "names": [],
+      "target": "user32.#2533"
+    },
+    {
+      "ordinal": 2534,
+      "names": [],
+      "target": "user32.#2534"
+    },
+    {
+      "ordinal": 2535,
+      "names": [],
+      "target": "user32.#2535"
+    },
+    {
+      "ordinal": 2536,
+      "names": [],
+      "target": "user32.#2536"
+    },
+    {
+      "ordinal": 2537,
+      "names": [],
+      "target": "user32.#2537"
+    },
+    {
+      "ordinal": 2538,
+      "names": [],
+      "target": "user32.#2538"
+    },
+    {
+      "ordinal": 2539,
+      "names": [],
+      "target": "user32.#2539"
+    },
+    {
+      "ordinal": 2540,
+      "names": [],
+      "target": "user32.#2540"
+    },
+    {
+      "ordinal": 2541,
+      "names": [],
+      "target": "user32.#2541"
+    },
+    {
+      "ordinal": 2542,
+      "names": [],
+      "target": "user32.#2542"
+    },
+    {
+      "ordinal": 2544,
+      "names": [],
+      "target": "user32.#2544"
+    },
+    {
+      "ordinal": 2545,
+      "names": [],
+      "target": "user32.#2545"
+    },
+    {
+      "ordinal": 2546,
+      "names": [],
+      "target": "user32.#2546"
+    },
+    {
+      "ordinal": 2548,
+      "names": [],
+      "target": "user32.#2548"
+    },
+    {
+      "ordinal": 2549,
+      "names": [],
+      "target": "user32.#2549"
+    },
+    {
+      "ordinal": 2550,
+      "names": [],
+      "target": "user32.#2550"
+    },
+    {
+      "ordinal": 2551,
+      "names": [
+        "ReportInertia"
+      ],
+      "target": "user32.ReportInertia"
+    },
+    {
+      "ordinal": 2552,
+      "names": [],
+      "target": "user32.#2552"
+    },
+    {
+      "ordinal": 2553,
+      "names": [],
+      "target": "user32.#2553"
+    },
+    {
+      "ordinal": 2554,
+      "names": [],
+      "target": "user32.#2554"
+    },
+    {
+      "ordinal": 2555,
+      "names": [],
+      "target": "user32.#2555"
+    },
+    {
+      "ordinal": 2556,
+      "names": [],
+      "target": "user32.#2556"
+    },
+    {
+      "ordinal": 2557,
+      "names": [],
+      "target": "user32.#2557"
+    },
+    {
+      "ordinal": 2558,
+      "names": [],
+      "target": "user32.#2558"
+    },
+    {
+      "ordinal": 2559,
+      "names": [],
+      "target": "user32.#2559"
+    },
+    {
+      "ordinal": 2560,
+      "names": [],
+      "target": "user32.#2560"
+    },
+    {
+      "ordinal": 2561,
+      "names": [],
+      "target": "user32.#2561"
+    },
+    {
+      "ordinal": 2563,
+      "names": [],
+      "target": "user32.#2563"
+    },
+    {
+      "ordinal": 2564,
+      "names": [],
+      "target": "user32.#2564"
+    },
+    {
+      "ordinal": 2565,
+      "names": [],
+      "target": "user32.#2565"
+    },
+    {
+      "ordinal": 2566,
+      "names": [],
+      "target": "user32.#2566"
+    },
+    {
+      "ordinal": 2567,
+      "names": [],
+      "target": "user32.#2567"
+    },
+    {
+      "ordinal": 2568,
+      "names": [],
+      "target": "user32.#2568"
+    },
+    {
+      "ordinal": 2569,
+      "names": [],
+      "target": "user32.#2569"
+    },
+    {
+      "ordinal": 2570,
+      "names": [],
+      "target": "user32.#2570"
+    },
+    {
+      "ordinal": 2571,
+      "names": [
+        "SetCoreWindow"
+      ],
+      "target": "user32.SetCoreWindow"
+    },
+    {
+      "ordinal": 2572,
+      "names": [],
+      "target": "user32.#2572"
+    },
+    {
+      "ordinal": 2573,
+      "names": [],
+      "target": "user32.#2573"
+    },
+    {
+      "ordinal": 2574,
+      "names": [],
+      "target": "user32.#2574"
+    },
+    {
+      "ordinal": 2575,
+      "names": [],
+      "target": "user32.#2575"
+    },
+    {
+      "ordinal": 2576,
+      "names": [],
+      "target": "user32.#2576"
+    },
+    {
+      "ordinal": 2577,
+      "names": [],
+      "target": "user32.#2577"
+    },
+    {
+      "ordinal": 2578,
+      "names": [],
+      "target": "user32.#2578"
+    },
+    {
+      "ordinal": 2579,
+      "names": [],
+      "target": "user32.#2579"
+    },
+    {
+      "ordinal": 2581,
+      "names": [],
+      "target": "user32.#2581"
+    },
+    {
+      "ordinal": 2582,
+      "names": [],
+      "target": "user32.#2582"
+    },
+    {
+      "ordinal": 2584,
+      "names": [],
+      "target": "user32.#2584"
+    },
+    {
+      "ordinal": 2585,
+      "names": [],
+      "target": "user32.#2585"
+    },
+    {
+      "ordinal": 2586,
+      "names": [],
+      "target": "user32.#2586"
+    },
+    {
+      "ordinal": 2587,
+      "names": [],
+      "target": "user32.#2587"
+    },
+    {
+      "ordinal": 2588,
+      "names": [],
+      "target": "user32.#2588"
+    },
+    {
+      "ordinal": 2589,
+      "names": [],
+      "target": "user32.#2589"
+    },
+    {
+      "ordinal": 2590,
+      "names": [],
+      "target": "user32.#2590"
+    },
+    {
+      "ordinal": 2591,
+      "names": [],
+      "target": "user32.#2591"
+    },
+    {
+      "ordinal": 2592,
+      "names": [],
+      "target": "user32.#2592"
+    },
+    {
+      "ordinal": 2593,
+      "names": [],
+      "target": "user32.#2593"
+    },
+    {
+      "ordinal": 2594,
+      "names": [],
+      "target": "user32.#2594"
+    },
+    {
+      "ordinal": 2595,
+      "names": [],
+      "target": "user32.#2595"
+    },
+    {
+      "ordinal": 2597,
+      "names": [],
+      "target": "user32.#2597"
+    },
+    {
+      "ordinal": 2598,
+      "names": [],
+      "target": "user32.#2598"
+    },
+    {
+      "ordinal": 2599,
+      "names": [],
+      "target": "user32.#2599"
+    },
+    {
+      "ordinal": 2600,
+      "names": [],
+      "target": "user32.#2600"
+    },
+    {
+      "ordinal": 2606,
+      "names": [],
+      "target": "user32.#2606"
+    },
+    {
+      "ordinal": 2608,
+      "names": [],
+      "target": "user32.#2608"
+    },
+    {
+      "ordinal": 2609,
+      "names": [],
+      "target": "user32.#2609"
+    },
+    {
+      "ordinal": 2610,
+      "names": [],
+      "target": "user32.#2610"
+    },
+    {
+      "ordinal": 2611,
+      "names": [],
+      "target": "user32.#2611"
+    },
+    {
+      "ordinal": 2612,
+      "names": [],
+      "target": "user32.#2612"
+    },
+    {
+      "ordinal": 2613,
+      "names": [],
+      "target": "user32.#2613"
+    },
+    {
+      "ordinal": 2614,
+      "names": [],
+      "target": "user32.#2614"
+    },
+    {
+      "ordinal": 2615,
+      "names": [],
+      "target": "user32.#2615"
+    },
+    {
+      "ordinal": 2616,
+      "names": [],
+      "target": "user32.#2616"
+    },
+    {
+      "ordinal": 2617,
+      "names": [],
+      "target": "user32.#2617"
+    },
+    {
+      "ordinal": 2618,
+      "names": [],
+      "target": "user32.#2618"
+    },
+    {
+      "ordinal": 2619,
+      "names": [],
+      "target": "user32.#2619"
+    },
+    {
+      "ordinal": 2620,
+      "names": [],
+      "target": "user32.#2620"
+    },
+    {
+      "ordinal": 2621,
+      "names": [],
+      "target": "user32.#2621"
+    },
+    {
+      "ordinal": 2622,
+      "names": [],
+      "target": "user32.#2622"
+    },
+    {
+      "ordinal": 2626,
+      "names": [],
+      "target": "user32.#2626"
+    },
+    {
+      "ordinal": 2627,
+      "names": [],
+      "target": "user32.#2627"
+    },
+    {
+      "ordinal": 2628,
+      "names": [],
+      "target": "user32.#2628"
+    },
+    {
+      "ordinal": 2629,
+      "names": [],
+      "target": "user32.#2629"
+    },
+    {
+      "ordinal": 2630,
+      "names": [],
+      "target": "user32.#2630"
+    },
+    {
+      "ordinal": 2631,
+      "names": [],
+      "target": "user32.#2631"
+    },
+    {
+      "ordinal": 2632,
+      "names": [],
+      "target": "user32.#2632"
+    },
+    {
+      "ordinal": 2633,
+      "names": [],
+      "target": "user32.#2633"
+    },
+    {
+      "ordinal": 2634,
+      "names": [],
+      "target": "user32.#2634"
+    },
+    {
+      "ordinal": 2635,
+      "names": [],
+      "target": "user32.#2635"
+    },
+    {
+      "ordinal": 2636,
+      "names": [],
+      "target": "user32.#2636"
+    },
+    {
+      "ordinal": 2637,
+      "names": [],
+      "target": "user32.#2637"
+    },
+    {
+      "ordinal": 2638,
+      "names": [],
+      "target": "user32.#2638"
+    },
+    {
+      "ordinal": 2639,
+      "names": [],
+      "target": "user32.#2639"
+    },
+    {
+      "ordinal": 2640,
+      "names": [],
+      "target": "user32.#2640"
+    },
+    {
+      "ordinal": 2641,
+      "names": [],
+      "target": "user32.#2641"
+    },
+    {
+      "ordinal": 2642,
+      "names": [],
+      "target": "user32.#2642"
+    },
+    {
+      "ordinal": 2643,
+      "names": [],
+      "target": "user32.#2643"
+    },
+    {
+      "ordinal": 2644,
+      "names": [],
+      "target": "user32.#2644"
+    },
+    {
+      "ordinal": 2645,
+      "names": [],
+      "target": "user32.#2645"
+    },
+    {
+      "ordinal": 2646,
+      "names": [],
+      "target": "user32.#2646"
+    },
+    {
+      "ordinal": 2647,
+      "names": [],
+      "target": "user32.#2647"
+    },
+    {
+      "ordinal": 2648,
+      "names": [],
+      "target": "user32.#2648"
+    },
+    {
+      "ordinal": 2649,
+      "names": [],
+      "target": "user32.#2649"
+    },
+    {
+      "ordinal": 2650,
+      "names": [],
+      "target": "user32.#2650"
+    },
+    {
+      "ordinal": 2651,
+      "names": [],
+      "target": "user32.#2651"
+    },
+    {
+      "ordinal": 2652,
+      "names": [],
+      "target": "user32.#2652"
+    },
+    {
+      "ordinal": 2653,
+      "names": [],
+      "target": "user32.#2653"
+    },
+    {
+      "ordinal": 2654,
+      "names": [],
+      "target": "user32.#2654"
+    },
+    {
+      "ordinal": 2655,
+      "names": [],
+      "target": "user32.#2655"
+    },
+    {
+      "ordinal": 2656,
+      "names": [],
+      "target": "user32.#2656"
+    },
+    {
+      "ordinal": 2657,
+      "names": [],
+      "target": "user32.#2657"
+    },
+    {
+      "ordinal": 2658,
+      "names": [],
+      "target": "user32.#2658"
+    },
+    {
+      "ordinal": 2659,
+      "names": [],
+      "target": "user32.#2659"
+    },
+    {
+      "ordinal": 2700,
+      "names": [],
+      "target": "user32.#2700"
+    },
+    {
+      "ordinal": 2702,
+      "names": [],
+      "target": "user32.#2702"
+    },
+    {
+      "ordinal": 2703,
+      "names": [],
+      "target": "user32.#2703"
+    },
+    {
+      "ordinal": 2704,
+      "names": [],
+      "target": "user32.#2704"
+    },
+    {
+      "ordinal": 2705,
+      "names": [],
+      "target": "user32.#2705"
+    },
+    {
+      "ordinal": 2706,
+      "names": [],
+      "target": "user32.#2706"
+    },
+    {
+      "ordinal": 2707,
+      "names": [],
+      "target": "user32.#2707"
+    },
+    {
+      "ordinal": 2708,
+      "names": [],
+      "target": "user32.#2708"
+    },
+    {
+      "ordinal": 2709,
+      "names": [],
+      "target": "user32.#2709"
+    },
+    {
+      "ordinal": 2710,
+      "names": [],
+      "target": "user32.#2710"
+    },
+    {
+      "ordinal": 2711,
+      "names": [],
+      "target": "user32.#2711"
+    },
+    {
+      "ordinal": 2712,
+      "names": [],
+      "target": "user32.#2712"
+    },
+    {
+      "ordinal": 2713,
+      "names": [],
+      "target": "user32.#2713"
+    },
+    {
+      "ordinal": 2714,
+      "names": [],
+      "target": "user32.#2714"
+    },
+    {
+      "ordinal": 2715,
+      "names": [],
+      "target": "user32.#2715"
+    },
+    {
+      "ordinal": 2716,
+      "names": [],
+      "target": "user32.#2716"
+    }
+  ]
+}

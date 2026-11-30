@@ -1,0 +1,70 @@
+Vista launcher Back paint and IE9 blank-document follow-up - 2026-11-30
+====================================================================
+
+Back button
+-----------
+The user reports a malformed launcher Back button on Vista. The owner-draw
+path used DrawFocusRect on a transparent buffered glass DIB. That XOR GDI call
+changes RGB without maintaining alpha, leaving invalid coloured transparent
+pixels. A host-side reproduction through the same paint code yields 32 such
+pixels with the legacy focused path. The corrected path yields zero in normal,
+focused, pressed, hidden-focus and disabled states.
+
+On glass, keyboard focus now selects Navigation's native hot highlight rather
+than drawing an XOR rectangle. The ordinary focus rectangle remains for opaque
+headers and the opaque unthemed fallback. Native Navigation artwork, button
+geometry, compact wizard layout and all browser UI/engine files are preserved.
+This fixes a confirmed paint defect consistent with the image; actual Vista
+visual confirmation of the reported artifact is still pending.
+Evidence: vista-back-r42-qa/back-paint.txt; launcher --verify-ui exit 0.
+Microsoft references:
+  https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-drawfocusrect
+  https://learn.microsoft.com/en-us/windows/win32/api/uxtheme/nf-uxtheme-bufferedpaintsetalpha
+
+IE9 Vista local-page evidence
+----------------------------
+User confirms IE6/7/8 work on Vista. IE9 opens and shows its original interface,
+but the local native-page-ie9.html document remains white. The screenshot
+shows loopback GET requests and the correct HTML title in IE9's tab. This
+narrows the problem to document display/rendering/binding after retrieval;
+the installed system IE7 version alone does not establish the cause.
+The static IE9 fixture is valid on the shown 18188 server as well as 18189;
+the server's default-version label does not rewrite that named HTML file.
+
+No IE9 runtime modification is promoted without further Vista evidence.
+Collect-IE9-Vista.cmd creates a fresh report directory and checks:
+  - presence/loadability and versions of system d2d1, dwrite, d3d10, d3d10_1,
+    dxgi and windowscodecs DLLs;
+  - actual Direct2D and DirectWrite factory creation HRESULTs;
+  - read-only UseSWRender value, if present;
+  - plain IE9-mode HTML, plain IE7-compatibility-mode HTML and the existing
+    advanced IE9 canvas/SVG/script fixture, through original IE9;
+  - DOM ready state/body/script markers, loaded module paths and screenshots.
+It combines the text into IE9-Vista-Diagnostics.txt for the user to return.
+The pages use loopback HTTP, so external TLS or site behavior is not involved.
+No graphics/security/browser preference, global registration or system file
+is changed, and nothing is installed. Each temporary browser is owned and
+closed by the existing bounded test harness. The user closes server consoles.
+
+Host validation and preservation
+--------------------------------
+The actual packaged collector succeeds on the Windows 10 development host;
+all three document tests pass and graphics factories return S_OK. All five
+wizard launch choices also pass, in addition to the alpha/header check.
+Evidence: vista-back-r42-qa/summary.json (9 successful checks), collector-console
+and its relocated-package/reports/ie9-vista-*/ outputs. Actual Vista IE9
+diagnostics and Back-button appearance confirmation are still needed.
+
+All 760 browser runtime files match archived r41 and stable r40 byte-for-byte.
+Only our launcher paint code changes, plus a read-only helper, test pages,
+collector and documentation. r40 and r41 archives remain untouched. The new
+launcher and graphics helper build with v141/static x86 and OS/subsystem 6.0.
+Direct2D/DirectWrite are loaded dynamically from system directories so missing
+Vista components are recorded rather than becoming static load dependencies.
+IE7 options, Vista browser/glass fixes and IE9 progress are preserved.
+
+Package: IENative-Vista-Complete-20261130-r42.zip
+Bytes: 98223891
+SHA256: d20bf353cae433c611fec3cff50fc0414b78c18bdfa840aaa9a33f148e4080df
+Extract freshly. Check the launcher Back button, then run Collect-IE9-Vista.cmd
+on Vista and return its generated IE9-Vista-Diagnostics.txt.

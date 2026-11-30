@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+ <assemblyIdentity version="6.0.2600.0" processorArchitecture="x86" name="IENative.IE6.Private" type="win32"/>
+ <file name="shdocvw.dll">
+  <comClass clsid="{A5E46E3A-8849-11D1-9D8C-00C04FC99D61}" threadingModel="Apartment"/>
+  <comClass clsid="{42AEDC87-2188-41FD-B9A3-0C966FEABEC1}" threadingModel="Apartment"/>
+  <comClass clsid="{E7E4BC40-E76A-11CE-A9BB-00AA004AE837}" threadingModel="Apartment"/>
+  <comClass clsid="{FF393560-C2A7-11CF-BFF4-444553540000}" threadingModel="Apartment"/>
+  <comClass clsid="{3C374A40-BAE4-11CF-BF7D-00AA006946EE}" threadingModel="Apartment"/>
+ </file>
+ <file name="browseui.dll">
+  <comClass clsid="{5B4DAE26-B807-11D0-9815-00C04FD91972}" threadingModel="Apartment"/>
+  <comClass clsid="{01E04581-4EEE-11D0-BFE9-00AA005B4383}" threadingModel="Apartment"/>
+  <comClass clsid="{0E5CBF21-D15F-11D0-8301-00AA005B4383}" threadingModel="Apartment"/>
+  <comClass clsid="{5E6AB780-7743-11CF-A12B-00AA004AE837}" threadingModel="Apartment"/>
+  <comClass clsid="{22BF0C20-6DA7-11D0-B373-00A0C9034938}" threadingModel="Apartment"/>
+  <comClass clsid="{A08C11D2-A228-11D0-825B-00AA005B4383}" threadingModel="Apartment"/>
+  <comClass clsid="{00BB2763-6A77-11D0-A535-00C04FD7D062}" threadingModel="Apartment"/>
+  <comClass clsid="{6756A641-DE71-11D0-831B-00AA005B4383}" threadingModel="Apartment"/>
+  <comClass clsid="{DD313E04-FEFF-11D1-8ECD-0000F87A470C}" threadingModel="Apartment"/>
+ </file>
+ <file name="mshtml.dll">
+  <!-- Recalc must come from this engine, not the host MSHTML COM registration. -->
+  <comClass clsid="{3050F499-98B5-11CF-BB82-00AA00BDCE0B}" threadingModel="Apartment"/>
+  <comClass clsid="{25336920-03F9-11CF-8FD0-00AA00686F13}" threadingModel="Apartment"/>
+  <comClass clsid="{3050F406-98B5-11CF-BB82-00AA00BDCE0B}" threadingModel="Apartment"/>
+  <comClass clsid="{3050F3BC-98B5-11CF-BB82-00AA00BDCE0B}" threadingModel="Apartment"/>
+ </file>
+ <file name="jscript.dll">
+  <comClass clsid="{F414C260-6AC0-11CF-B6D1-00AA00BBBB58}" threadingModel="Both" progid="JScript"/>
+  <comClass clsid="{F414C261-6AC0-11CF-B6D1-00AA00BBBB58}" threadingModel="Both"/>
+  <comClass clsid="{F414C262-6AC0-11CF-B6D1-00AA00BBBB58}" threadingModel="Both" progid="JScript.Encode"/>
+ </file>
+ <file name="mshtmled.dll">
+  <comClass clsid="{3050F4F5-98B5-11CF-BB82-00AA00BDCE0B}" threadingModel="Apartment"/>
+ </file>
+ <file name="vbscript.dll">
+  <comClass clsid="{B54F3741-5B07-11CF-A4B0-00AA004A55E8}" threadingModel="Both" progid="VBScript"/>
+ </file>
+</assembly>

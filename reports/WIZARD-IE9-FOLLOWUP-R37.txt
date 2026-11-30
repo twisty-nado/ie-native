@@ -1,0 +1,111 @@
+Wizard second IE7 option and IE9 follow-up - 2026-11-30
+=====================================================
+
+Wizard
+------
+Choose Internet Explorer 7 on the compact home page. Its detail page now has
+the original Run option and a second Run IE7 with Vista interface command.
+The first keeps the existing compatibility runtime; the second selects the
+separate r35 native-theme runtime on Windows 8+, with Protected Mode off.
+The second command is disabled on Vista or when its runtime is absent.
+Debug options explicitly describe checks for the standard choice.
+
+The launcher creates a child-only Unicode environment for each launch. The
+second option sets the two IE7 Vista/UI switches and clears the XP override.
+Normal launches remove inherited IE7 experimental switches and retain the
+explicit XP fallback preference. No parent environment or registry changes
+are made. Both browsers outlive the wizard, as before.
+The original compact size, Vista header painting and all engine files remain.
+
+Actual wizard-command tests (standard and second IE7) both pass. Their PID-
+filtered module paths confirm the correct runtimes. The second path reports
+native theme activation and white fields through focused/unfocused/inactive
+paint checks. Its actual detail-page capture shows all three command links
+inside the compact layout. Header alpha/fixed-window self-checks also pass.
+Evidence: ie7-vista-broker/wizard-r36 and package reports/launcher-check.txt.
+
+IE9 evidence
+------------
+A newer Windows Application event at 2026-11-29 23:13:16 UTC records the r13
+private IE9 process (PID 0x2c9c), access violation c0000005, unknown module,
+offset e8959e3d. The matching archived Windows Error Report names StackHash
+and PCH_E8_FROM_ntdll+0x00074F90. This does not identify a faulty engine
+function, access operation, add-on or definitive cause. No surviving dump was
+found in the searched WER/CrashDumps/temporary dump locations. The report and
+event are preserved under ie9-stability/followup-r36.
+The earlier MSHTML CDocument::Doc fault remains a separate observation.
+
+Two concrete diagnostic corrections
+-----------------------------------
+1. The old recorder rejected faults outside MSHTML/IEFRAME and therefore could
+miss the newest unknown-module failure. It now records up to eight distinct
+AV instruction/operation/target combinations per process, including unknown
+instruction addresses. Duplicate observations are skipped. Saved dumps retain
+exception/thread context, indirect memory and available unloaded-module data.
+A basic MiniDumpNormal fallback handles an older DbgHelp rejecting flags.
+Every path returns EXCEPTION_CONTINUE_SEARCH; no fault is swallowed. These
+are first-chance observations, and a dump alone does not prove a fatal crash.
+
+2. The old registered vectored callback had no protection against its helper
+being unloaded. The helper is now pinned before callback registration, for
+the process lifetime. This is a real callback-lifetime repair; it is not proof
+that it caused the user's crash. It affects only our private diagnostic DLL.
+Microsoft documents that a vectored callback stays registered after DLL unload:
+https://learn.microsoft.com/en-us/windows/win32/api/errhandlingapi/nf-errhandlingapi-addvectoredexceptionhandler
+The pinning API is available before Vista:
+https://learn.microsoft.com/en-us/windows/win32/api/libloaderapi/nf-libloaderapi-getmodulehandleexw
+Dump options and fallback context:
+https://learn.microsoft.com/en-us/windows/win32/api/minidumpapiset/ne-minidumpapiset-minidump_type
+
+Owned synthetic test: register the actual helper, call FreeLibrary, verify
+that its module remains loaded, then cause 20 deliberately handled accesses
+at ten distinct unknown executable addresses. The application receives every
+exception normally. Eight valid minidumps contain eight distinct exception
+instruction addresses, with operation 8 and matching target addresses. This
+checks callback residency, no swallowing, deduplication, the bound, and actual
+dump records, not just API return values.
+Evidence: ie9-stability/callback-lifetime-r37/summary.json.
+
+New local crash reproduction coverage
+-------------------------------------
+The saved twn.moe -> IENative page and its original iframe navigation/resize
+function are served only on loopback. No PHP is executed or download link
+followed. New tests combine repeated root refreshes with child navigation,
+height reset/scroll-height reads and delayed response completion. A separate
+case refreshes rapidly while child HTTP responses are deliberately incomplete.
+
+Exact r37 package results: 200 alternating normal/complete root refreshes,
+three-tab independence/closure checks, and 100 rapid pending-response refreshes
+all pass without a debugger. The server records 303 root requests, 306 target
+requests and 92 cancelled target responses. The cancellation case therefore
+exercises real unfinished loads, not just cached pages. No AV dump was produced
+in those runs and the user's close was not reproduced.
+Evidence: ie9-stability/twn-pending-response-r37/summary.json.
+
+Five further exact-package IE9 checks pass: original local page/script markers,
+actual wizard launch, navigation/history/redirect/form/error-page handling,
+tabs, and 100 refreshes. Module identity remains private IE9.
+Evidence: ie9-stability/exact-package-r37/summary.json.
+The r36 wizard package also passed all 15 standard IE6/7/8/9 regression cases;
+r37 changes only the IE9 diagnostic helper and its readme from that package.
+
+Preservation and limits
+-----------------------
+The original IE6/7/8 runtimes, the second IE7 r35 runtime and all original IE9
+browser/engine binaries are byte-identical to the preserved packages. IE9
+retains its 248 interface mappings, private view adapter and existing native
+single-process tab read override. The only changed IE9 binary is our diagnostic
+ADVAPI helper. No broad OLE/add-on-isolation experiment is promoted.
+No monitoring/desktop ACL/glass-tool/global COM settings were changed.
+
+Our changed helpers remain x86 with OS/subsystem 6.0 headers and Vista-compatible
+APIs/static runtime. Vendor Vista IE9 headers remain as originally distributed.
+Actual Vista IE9 testing is still needed, potentially with its Platform Update.
+The IE7 second choice retains the documented Windows 10 Protected Mode-off
+limitation. The reported IE9 close is still unconfirmed as fixed. Keep
+runtime/ie9-private/diagnostics and reports/ if it recurs.
+
+Final package: IENative-Wizard-IE9-Test-20261130-r37.zip
+SHA256: b592ddf5586a74c55cf49369a4177f32ba6b9a1c24ef4c9798eb67f29ab1f3e2
+Open IENative.exe, choose IE7 and then either launch option; choose IE9 to
+continue experimental testing. All earlier packages remain preserved.

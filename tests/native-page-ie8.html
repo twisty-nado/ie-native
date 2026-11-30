@@ -1,0 +1,19 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html><head><link rel="shortcut icon" type="image/x-icon" href="/favicon.ico"><title>IE8 Native - Local rendering test</title>
+<style type="text/css">
+body { font-family: Tahoma, sans-serif; font-size: 14px; margin: 40px; color: #18324b; background: #f4f7fa; }
+h1 { color: #00599e; font-size: 28px; }
+.panel { background: white; padding: 24px; border: 1px solid #bacbd8; width: 640px; }
+.pass { color: #257431; font-weight: bold; }
+</style></head><body><div class="panel">
+<h1>Internet Explorer 8</h1>
+<p>Original browser window. Original Trident engine. Native Windows process.</p>
+<p class="pass">LOCAL_PAGE_MARKER_8_6001</p>
+<p id="script-result">JavaScript has not executed.</p>
+<p id="agent">User agent pending.</p>
+<script type="text/javascript">
+document.getElementById('script-result').innerText = 'SCRIPT_MARKER_PASSED: ' + (6 * 7);
+document.getElementById('agent').innerText = navigator.userAgent;
+</script>
+<p>This test page uses only local content.</p>
+</div></body></html>

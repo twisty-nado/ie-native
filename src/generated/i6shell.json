@@ -1,0 +1,5124 @@
+{
+  "library": "i6shell",
+  "exports": [
+    {
+      "ordinal": 2,
+      "names": [
+        "SHChangeNotifyRegister"
+      ],
+      "target": "shell32.SHChangeNotifyRegister"
+    },
+    {
+      "ordinal": 3,
+      "names": [
+        "SHDefExtractIconA"
+      ],
+      "target": "shell32.SHDefExtractIconA"
+    },
+    {
+      "ordinal": 4,
+      "names": [
+        "SHChangeNotifyDeregister"
+      ],
+      "target": "shell32.SHChangeNotifyDeregister"
+    },
+    {
+      "ordinal": 5,
+      "names": [],
+      "target": "shell32.#5"
+    },
+    {
+      "ordinal": 6,
+      "names": [
+        "SHDefExtractIconW"
+      ],
+      "target": "shell32.SHDefExtractIconW"
+    },
+    {
+      "ordinal": 7,
+      "names": [],
+      "target": "shell32.#7"
+    },
+    {
+      "ordinal": 8,
+      "names": [],
+      "target": "shell32.#8"
+    },
+    {
+      "ordinal": 9,
+      "names": [
+        "PifMgr_OpenProperties"
+      ],
+      "target": "shell32.PifMgr_OpenProperties"
+    },
+    {
+      "ordinal": 10,
+      "names": [
+        "PifMgr_GetProperties"
+      ],
+      "target": "shell32.PifMgr_GetProperties"
+    },
+    {
+      "ordinal": 11,
+      "names": [
+        "PifMgr_SetProperties"
+      ],
+      "target": "shell32.PifMgr_SetProperties"
+    },
+    {
+      "ordinal": 12,
+      "names": [],
+      "target": "shell32.#12"
+    },
+    {
+      "ordinal": 13,
+      "names": [
+        "PifMgr_CloseProperties"
+      ],
+      "target": "shell32.PifMgr_CloseProperties"
+    },
+    {
+      "ordinal": 14,
+      "names": [
+        "SHStartNetConnectionDialogW"
+      ],
+      "target": "shell32.SHStartNetConnectionDialogW"
+    },
+    {
+      "ordinal": 15,
+      "names": [],
+      "target": "shell32.#15"
+    },
+    {
+      "ordinal": 16,
+      "names": [
+        "ILFindLastID"
+      ],
+      "target": "shell32.ILFindLastID"
+    },
+    {
+      "ordinal": 17,
+      "names": [
+        "ILRemoveLastID"
+      ],
+      "target": "shell32.ILRemoveLastID"
+    },
+    {
+      "ordinal": 18,
+      "names": [
+        "ILClone"
+      ],
+      "target": "shell32.ILClone"
+    },
+    {
+      "ordinal": 19,
+      "names": [
+        "ILCloneFirst"
+      ],
+      "target": "shell32.ILCloneFirst"
+    },
+    {
+      "ordinal": 20,
+      "names": [],
+      "target": "shell32.#20"
+    },
+    {
+      "ordinal": 21,
+      "names": [
+        "ILIsEqual"
+      ],
+      "target": "shell32.ILIsEqual"
+    },
+    {
+      "ordinal": 22,
+      "names": [
+        "DAD_DragEnterEx2"
+      ],
+      "target": "shell32.DAD_DragEnterEx2"
+    },
+    {
+      "ordinal": 23,
+      "names": [
+        "ILIsParent"
+      ],
+      "target": "shell32.ILIsParent"
+    },
+    {
+      "ordinal": 24,
+      "names": [
+        "ILFindChild"
+      ],
+      "target": "shell32.ILFindChild"
+    },
+    {
+      "ordinal": 25,
+      "names": [
+        "ILCombine"
+      ],
+      "target": "shell32.ILCombine"
+    },
+    {
+      "ordinal": 26,
+      "names": [],
+      "target": "shell32.#26"
+    },
+    {
+      "ordinal": 27,
+      "names": [
+        "ILSaveToStream"
+      ],
+      "target": "shell32.ILSaveToStream"
+    },
+    {
+      "ordinal": 28,
+      "names": [
+        "SHILCreateFromPath"
+      ],
+      "target": "shell32.SHILCreateFromPath"
+    },
+    {
+      "ordinal": 29,
+      "names": [],
+      "target": "shell32.#29"
+    },
+    {
+      "ordinal": 30,
+      "names": [],
+      "target": "shell32.#30"
+    },
+    {
+      "ordinal": 31,
+      "names": [],
+      "target": "shell32.#31"
+    },
+    {
+      "ordinal": 32,
+      "names": [],
+      "target": "shell32.#32"
+    },
+    {
+      "ordinal": 33,
+      "names": [],
+      "target": "shell32.#33"
+    },
+    {
+      "ordinal": 34,
+      "names": [],
+      "target": "shell32.#34"
+    },
+    {
+      "ordinal": 35,
+      "names": [],
+      "target": "shell32.#35"
+    },
+    {
+      "ordinal": 36,
+      "names": [],
+      "target": "shell32.#36"
+    },
+    {
+      "ordinal": 37,
+      "names": [],
+      "target": "shell32.#37"
+    },
+    {
+      "ordinal": 38,
+      "names": [],
+      "target": "shell32.#38"
+    },
+    {
+      "ordinal": 39,
+      "names": [],
+      "target": "shell32.#39"
+    },
+    {
+      "ordinal": 40,
+      "names": [],
+      "target": "shell32.#40"
+    },
+    {
+      "ordinal": 41,
+      "names": [
+        "IsLFNDriveA"
+      ],
+      "target": "shell32.IsLFNDriveA"
+    },
+    {
+      "ordinal": 42,
+      "names": [
+        "IsLFNDriveW"
+      ],
+      "target": "shell32.IsLFNDriveW"
+    },
+    {
+      "ordinal": 43,
+      "names": [
+        "PathIsExe"
+      ],
+      "target": "shell32.PathIsExe"
+    },
+    {
+      "ordinal": 44,
+      "names": [],
+      "target": "shell32.#44"
+    },
+    {
+      "ordinal": 45,
+      "names": [],
+      "target": "shell32.#45"
+    },
+    {
+      "ordinal": 46,
+      "names": [],
+      "target": "shell32.#46"
+    },
+    {
+      "ordinal": 47,
+      "names": [
+        "PathMakeUniqueName"
+      ],
+      "target": "shell32.PathMakeUniqueName"
+    },
+    {
+      "ordinal": 48,
+      "names": [],
+      "target": "shell32.#48"
+    },
+    {
+      "ordinal": 49,
+      "names": [
+        "PathQualify"
+      ],
+      "target": "shell32.PathQualify"
+    },
+    {
+      "ordinal": 50,
+      "names": [],
+      "target": "shell32.#50"
+    },
+    {
+      "ordinal": 51,
+      "names": [
+        "PathResolve"
+      ],
+      "target": "shell32.PathResolve"
+    },
+    {
+      "ordinal": 52,
+      "names": [],
+      "target": "shell32.#52"
+    },
+    {
+      "ordinal": 53,
+      "names": [],
+      "target": "shell32.#53"
+    },
+    {
+      "ordinal": 54,
+      "names": [],
+      "target": "shell32.#54"
+    },
+    {
+      "ordinal": 55,
+      "names": [],
+      "target": "shell32.#55"
+    },
+    {
+      "ordinal": 56,
+      "names": [],
+      "target": "shell32.#56"
+    },
+    {
+      "ordinal": 57,
+      "names": [],
+      "target": "shell32.#57"
+    },
+    {
+      "ordinal": 58,
+      "names": [],
+      "target": "shell32.#58"
+    },
+    {
+      "ordinal": 59,
+      "names": [
+        "RestartDialog"
+      ],
+      "target": "shell32.RestartDialog"
+    },
+    {
+      "ordinal": 60,
+      "names": [],
+      "target": "shell32.#60"
+    },
+    {
+      "ordinal": 61,
+      "names": [],
+      "target": "shell32.#61"
+    },
+    {
+      "ordinal": 62,
+      "names": [
+        "PickIconDlg"
+      ],
+      "target": "shell32.PickIconDlg"
+    },
+    {
+      "ordinal": 63,
+      "names": [
+        "GetFileNameFromBrowse"
+      ],
+      "target": "shell32.GetFileNameFromBrowse"
+    },
+    {
+      "ordinal": 64,
+      "names": [
+        "DriveType"
+      ],
+      "target": "shell32.DriveType"
+    },
+    {
+      "ordinal": 65,
+      "names": [],
+      "target": "shell32.#65"
+    },
+    {
+      "ordinal": 66,
+      "names": [
+        "IsNetDrive"
+      ],
+      "target": "shell32.IsNetDrive"
+    },
+    {
+      "ordinal": 67,
+      "names": [
+        "Shell_MergeMenus"
+      ],
+      "target": "shell32.Shell_MergeMenus"
+    },
+    {
+      "ordinal": 68,
+      "names": [
+        "SHGetSetSettings"
+      ],
+      "target": "shell32.SHGetSetSettings"
+    },
+    {
+      "ordinal": 69,
+      "names": [],
+      "target": "shell32.#69"
+    },
+    {
+      "ordinal": 70,
+      "names": [],
+      "target": "shell32.#70"
+    },
+    {
+      "ordinal": 71,
+      "names": [
+        "Shell_GetImageLists"
+      ],
+      "target": "shell32.Shell_GetImageLists"
+    },
+    {
+      "ordinal": 72,
+      "names": [
+        "Shell_GetCachedImageIndex"
+      ],
+      "target": "shell32.Shell_GetCachedImageIndex"
+    },
+    {
+      "ordinal": 73,
+      "names": [
+        "SHShellFolderView_Message"
+      ],
+      "target": "shell32.SHShellFolderView_Message"
+    },
+    {
+      "ordinal": 74,
+      "names": [
+        "SHCreateStdEnumFmtEtc"
+      ],
+      "target": "shell32.SHCreateStdEnumFmtEtc"
+    },
+    {
+      "ordinal": 75,
+      "names": [
+        "PathYetAnotherMakeUniqueName"
+      ],
+      "target": "shell32.PathYetAnotherMakeUniqueName"
+    },
+    {
+      "ordinal": 76,
+      "names": [],
+      "target": "shell32.#76"
+    },
+    {
+      "ordinal": 77,
+      "names": [
+        "SHMapPIDLToSystemImageListIndex"
+      ],
+      "target": "shell32.SHMapPIDLToSystemImageListIndex"
+    },
+    {
+      "ordinal": 78,
+      "names": [],
+      "target": "shell32.#78"
+    },
+    {
+      "ordinal": 79,
+      "names": [],
+      "target": "shell32.#79"
+    },
+    {
+      "ordinal": 80,
+      "names": [
+        "SHOpenPropSheetW"
+      ],
+      "target": "shell32.SHOpenPropSheetW"
+    },
+    {
+      "ordinal": 81,
+      "names": [
+        "OpenAs_RunDLL"
+      ],
+      "target": "shell32.OpenAs_RunDLL"
+    },
+    {
+      "ordinal": 82,
+      "names": [],
+      "target": "shell32.#82"
+    },
+    {
+      "ordinal": 83,
+      "names": [
+        "CIDLData_CreateFromIDArray"
+      ],
+      "target": "shell32.CIDLData_CreateFromIDArray"
+    },
+    {
+      "ordinal": 84,
+      "names": [],
+      "target": "shell32.#84"
+    },
+    {
+      "ordinal": 85,
+      "names": [
+        "OpenRegStream"
+      ],
+      "target": "shell32.OpenRegStream"
+    },
+    {
+      "ordinal": 86,
+      "names": [],
+      "target": "shell32.#86"
+    },
+    {
+      "ordinal": 87,
+      "names": [],
+      "target": "shell32.#87"
+    },
+    {
+      "ordinal": 88,
+      "names": [
+        "SHDoDragDrop"
+      ],
+      "target": "shell32.SHDoDragDrop"
+    },
+    {
+      "ordinal": 89,
+      "names": [
+        "SHCloneSpecialIDList"
+      ],
+      "target": "shell32.SHCloneSpecialIDList"
+    },
+    {
+      "ordinal": 90,
+      "names": [
+        "SHFindFiles"
+      ],
+      "target": "shell32.SHFindFiles"
+    },
+    {
+      "ordinal": 91,
+      "names": [],
+      "target": "shell32.#91"
+    },
+    {
+      "ordinal": 92,
+      "names": [
+        "PathGetShortPath"
+      ],
+      "target": "shell32.PathGetShortPath"
+    },
+    {
+      "ordinal": 93,
+      "names": [],
+      "target": "shell32.#93"
+    },
+    {
+      "ordinal": 94,
+      "names": [],
+      "target": "shell32.#94"
+    },
+    {
+      "ordinal": 95,
+      "names": [],
+      "target": "shell32.#95"
+    },
+    {
+      "ordinal": 96,
+      "names": [],
+      "target": "shell32.#96"
+    },
+    {
+      "ordinal": 97,
+      "names": [],
+      "target": "shell32.#97"
+    },
+    {
+      "ordinal": 98,
+      "names": [
+        "SHGetRealIDL"
+      ],
+      "target": "shell32.SHGetRealIDL"
+    },
+    {
+      "ordinal": 99,
+      "names": [],
+      "target": "shell32.#99"
+    },
+    {
+      "ordinal": 100,
+      "names": [
+        "SHRestricted"
+      ],
+      "target": "shell32.SHRestricted"
+    },
+    {
+      "ordinal": 101,
+      "names": [],
+      "target": "shell32.#101"
+    },
+    {
+      "ordinal": 102,
+      "names": [
+        "SHCoCreateInstance"
+      ],
+      "target": "shell32.SHCoCreateInstance"
+    },
+    {
+      "ordinal": 103,
+      "names": [
+        "SignalFileOpen"
+      ],
+      "target": "shell32.SignalFileOpen"
+    },
+    {
+      "ordinal": 104,
+      "names": [],
+      "target": "shell32.#104"
+    },
+    {
+      "ordinal": 105,
+      "names": [],
+      "target": "shell32.#105"
+    },
+    {
+      "ordinal": 106,
+      "names": [],
+      "target": "shell32.#106"
+    },
+    {
+      "ordinal": 107,
+      "names": [],
+      "target": "shell32.#107"
+    },
+    {
+      "ordinal": 108,
+      "names": [],
+      "target": "shell32.#108"
+    },
+    {
+      "ordinal": 109,
+      "names": [],
+      "target": "shell32.#109"
+    },
+    {
+      "ordinal": 110,
+      "names": [],
+      "target": "shell32.#110"
+    },
+    {
+      "ordinal": 111,
+      "names": [],
+      "target": "shell32.#111"
+    },
+    {
+      "ordinal": 112,
+      "names": [],
+      "target": "shell32.#112"
+    },
+    {
+      "ordinal": 113,
+      "names": [],
+      "target": "shell32.#113"
+    },
+    {
+      "ordinal": 114,
+      "names": [],
+      "target": "shell32.#114"
+    },
+    {
+      "ordinal": 115,
+      "names": [],
+      "target": "shell32.#115"
+    },
+    {
+      "ordinal": 116,
+      "names": [],
+      "target": "shell32.#116"
+    },
+    {
+      "ordinal": 117,
+      "names": [],
+      "target": "shell32.#117"
+    },
+    {
+      "ordinal": 118,
+      "names": [],
+      "target": "shell32.#118"
+    },
+    {
+      "ordinal": 119,
+      "names": [
+        "IsLFNDrive"
+      ],
+      "target": "shell32.IsLFNDrive"
+    },
+    {
+      "ordinal": 120,
+      "names": [],
+      "target": "shell32.#120"
+    },
+    {
+      "ordinal": 121,
+      "names": [],
+      "target": "_CompatFlushClipboard@0"
+    },
+    {
+      "ordinal": 122,
+      "names": [],
+      "target": "shell32.#122"
+    },
+    {
+      "ordinal": 123,
+      "names": [],
+      "target": "shell32.#123"
+    },
+    {
+      "ordinal": 124,
+      "names": [],
+      "target": "shell32.#124"
+    },
+    {
+      "ordinal": 125,
+      "names": [
+        "OpenAs_RunDLLA"
+      ],
+      "target": "shell32.OpenAs_RunDLLA"
+    },
+    {
+      "ordinal": 126,
+      "names": [],
+      "target": "shell32.#126"
+    },
+    {
+      "ordinal": 127,
+      "names": [],
+      "target": "shell32.#127"
+    },
+    {
+      "ordinal": 128,
+      "names": [],
+      "target": "shell32.#128"
+    },
+    {
+      "ordinal": 129,
+      "names": [
+        "DAD_AutoScroll"
+      ],
+      "target": "shell32.DAD_AutoScroll"
+    },
+    {
+      "ordinal": 130,
+      "names": [],
+      "target": "shell32.#130"
+    },
+    {
+      "ordinal": 131,
+      "names": [
+        "DAD_DragEnterEx"
+      ],
+      "target": "shell32.DAD_DragEnterEx"
+    },
+    {
+      "ordinal": 132,
+      "names": [
+        "DAD_DragLeave"
+      ],
+      "target": "shell32.DAD_DragLeave"
+    },
+    {
+      "ordinal": 133,
+      "names": [
+        "OpenAs_RunDLLW"
+      ],
+      "target": "shell32.OpenAs_RunDLLW"
+    },
+    {
+      "ordinal": 134,
+      "names": [
+        "DAD_DragMove"
+      ],
+      "target": "shell32.DAD_DragMove"
+    },
+    {
+      "ordinal": 135,
+      "names": [
+        "PrepareDiscForBurnRunDllW"
+      ],
+      "target": "shell32.PrepareDiscForBurnRunDllW"
+    },
+    {
+      "ordinal": 136,
+      "names": [
+        "DAD_SetDragImage"
+      ],
+      "target": "shell32.DAD_SetDragImage"
+    },
+    {
+      "ordinal": 137,
+      "names": [
+        "DAD_ShowDragImage"
+      ],
+      "target": "shell32.DAD_ShowDragImage"
+    },
+    {
+      "ordinal": 138,
+      "names": [
+        "PrintersGetCommand_RunDLL"
+      ],
+      "target": "shell32.PrintersGetCommand_RunDLL"
+    },
+    {
+      "ordinal": 139,
+      "names": [
+        "PrintersGetCommand_RunDLLA"
+      ],
+      "target": "shell32.PrintersGetCommand_RunDLLA"
+    },
+    {
+      "ordinal": 140,
+      "names": [],
+      "target": "shell32.#140"
+    },
+    {
+      "ordinal": 141,
+      "names": [],
+      "target": "shell32.#141"
+    },
+    {
+      "ordinal": 142,
+      "names": [],
+      "target": "shell32.#142"
+    },
+    {
+      "ordinal": 143,
+      "names": [],
+      "target": "shell32.#143"
+    },
+    {
+      "ordinal": 144,
+      "names": [],
+      "target": "shell32.#144"
+    },
+    {
+      "ordinal": 145,
+      "names": [],
+      "target": "shell32.#145"
+    },
+    {
+      "ordinal": 146,
+      "names": [],
+      "target": "shell32.#146"
+    },
+    {
+      "ordinal": 147,
+      "names": [
+        "SHCLSIDFromString"
+      ],
+      "target": "shell32.SHCLSIDFromString"
+    },
+    {
+      "ordinal": 148,
+      "names": [],
+      "target": "shell32.#148"
+    },
+    {
+      "ordinal": 149,
+      "names": [
+        "SHFind_InitMenuPopup"
+      ],
+      "target": "shell32.SHFind_InitMenuPopup"
+    },
+    {
+      "ordinal": 150,
+      "names": [
+        "PrintersGetCommand_RunDLLW"
+      ],
+      "target": "shell32.PrintersGetCommand_RunDLLW"
+    },
+    {
+      "ordinal": 151,
+      "names": [],
+      "target": "shell32.#151"
+    },
+    {
+      "ordinal": 152,
+      "names": [
+        "ILGetSize"
+      ],
+      "target": "shell32.ILGetSize"
+    },
+    {
+      "ordinal": 153,
+      "names": [
+        "ILGetNext"
+      ],
+      "target": "shell32.ILGetNext"
+    },
+    {
+      "ordinal": 154,
+      "names": [
+        "ILAppendID"
+      ],
+      "target": "shell32.ILAppendID"
+    },
+    {
+      "ordinal": 155,
+      "names": [
+        "ILFree"
+      ],
+      "target": "shell32.ILFree"
+    },
+    {
+      "ordinal": 156,
+      "names": [],
+      "target": "shell32.#156"
+    },
+    {
+      "ordinal": 157,
+      "names": [
+        "ILCreateFromPath"
+      ],
+      "target": "shell32.ILCreateFromPath"
+    },
+    {
+      "ordinal": 158,
+      "names": [],
+      "target": "shell32.#158"
+    },
+    {
+      "ordinal": 159,
+      "names": [],
+      "target": "shell32.#159"
+    },
+    {
+      "ordinal": 160,
+      "names": [],
+      "target": "shell32.#160"
+    },
+    {
+      "ordinal": 161,
+      "names": [],
+      "target": "shell32.#161"
+    },
+    {
+      "ordinal": 162,
+      "names": [
+        "SHSimpleIDListFromPath"
+      ],
+      "target": "shell32.SHSimpleIDListFromPath"
+    },
+    {
+      "ordinal": 163,
+      "names": [],
+      "target": "shell32.#163"
+    },
+    {
+      "ordinal": 164,
+      "names": [
+        "Win32DeleteFile"
+      ],
+      "target": "shell32.Win32DeleteFile"
+    },
+    {
+      "ordinal": 165,
+      "names": [
+        "SHCreateDirectory"
+      ],
+      "target": "shell32.SHCreateDirectory"
+    },
+    {
+      "ordinal": 166,
+      "names": [],
+      "target": "shell32.#166"
+    },
+    {
+      "ordinal": 167,
+      "names": [
+        "SHAddFromPropSheetExtArray"
+      ],
+      "target": "shell32.SHAddFromPropSheetExtArray"
+    },
+    {
+      "ordinal": 168,
+      "names": [
+        "SHCreatePropSheetExtArray"
+      ],
+      "target": "shell32.SHCreatePropSheetExtArray"
+    },
+    {
+      "ordinal": 169,
+      "names": [
+        "SHDestroyPropSheetExtArray"
+      ],
+      "target": "shell32.SHDestroyPropSheetExtArray"
+    },
+    {
+      "ordinal": 170,
+      "names": [
+        "SHReplaceFromPropSheetExtArray"
+      ],
+      "target": "shell32.SHReplaceFromPropSheetExtArray"
+    },
+    {
+      "ordinal": 171,
+      "names": [
+        "PathCleanupSpec"
+      ],
+      "target": "shell32.PathCleanupSpec"
+    },
+    {
+      "ordinal": 172,
+      "names": [],
+      "target": "shell32.#172"
+    },
+    {
+      "ordinal": 173,
+      "names": [
+        "SHValidateUNC"
+      ],
+      "target": "shell32.SHValidateUNC"
+    },
+    {
+      "ordinal": 174,
+      "names": [
+        "SHCreateShellFolderViewEx"
+      ],
+      "target": "shell32.SHCreateShellFolderViewEx"
+    },
+    {
+      "ordinal": 175,
+      "names": [],
+      "target": "shell32.#175"
+    },
+    {
+      "ordinal": 176,
+      "names": [
+        "SHSetInstanceExplorer"
+      ],
+      "target": "shell32.SHSetInstanceExplorer"
+    },
+    {
+      "ordinal": 177,
+      "names": [],
+      "target": "shell32.#177"
+    },
+    {
+      "ordinal": 178,
+      "names": [
+        "SHObjectProperties"
+      ],
+      "target": "shell32.SHObjectProperties"
+    },
+    {
+      "ordinal": 179,
+      "names": [
+        "SHGetNewLinkInfoA"
+      ],
+      "target": "shell32.SHGetNewLinkInfoA"
+    },
+    {
+      "ordinal": 180,
+      "names": [
+        "SHGetNewLinkInfoW"
+      ],
+      "target": "shell32.SHGetNewLinkInfoW"
+    },
+    {
+      "ordinal": 181,
+      "names": [],
+      "target": "shell32.#181"
+    },
+    {
+      "ordinal": 182,
+      "names": [
+        "ShellMessageBoxW"
+      ],
+      "target": "shell32.ShellMessageBoxW"
+    },
+    {
+      "ordinal": 183,
+      "names": [
+        "ShellMessageBoxA"
+      ],
+      "target": "shell32.ShellMessageBoxA"
+    },
+    {
+      "ordinal": 184,
+      "names": [],
+      "target": "shell32.#184"
+    },
+    {
+      "ordinal": 185,
+      "names": [],
+      "target": "shell32.#185"
+    },
+    {
+      "ordinal": 186,
+      "names": [],
+      "target": "shell32.#186"
+    },
+    {
+      "ordinal": 187,
+      "names": [],
+      "target": "shell32.#187"
+    },
+    {
+      "ordinal": 188,
+      "names": [],
+      "target": "shell32.#188"
+    },
+    {
+      "ordinal": 189,
+      "names": [
+        "ILCreateFromPathA"
+      ],
+      "target": "shell32.ILCreateFromPathA"
+    },
+    {
+      "ordinal": 190,
+      "names": [
+        "ILCreateFromPathW"
+      ],
+      "target": "shell32.ILCreateFromPathW"
+    },
+    {
+      "ordinal": 191,
+      "names": [
+        "SHUpdateImageA"
+      ],
+      "target": "shell32.SHUpdateImageA"
+    },
+    {
+      "ordinal": 192,
+      "names": [
+        "SHUpdateImageW"
+      ],
+      "target": "shell32.SHUpdateImageW"
+    },
+    {
+      "ordinal": 193,
+      "names": [
+        "SHHandleUpdateImage"
+      ],
+      "target": "shell32.SHHandleUpdateImage"
+    },
+    {
+      "ordinal": 194,
+      "names": [],
+      "target": "shell32.#194"
+    },
+    {
+      "ordinal": 195,
+      "names": [
+        "SHFree"
+      ],
+      "target": "shell32.SHFree"
+    },
+    {
+      "ordinal": 196,
+      "names": [
+        "SHAlloc"
+      ],
+      "target": "shell32.SHAlloc"
+    },
+    {
+      "ordinal": 197,
+      "names": [],
+      "target": "shell32.#197"
+    },
+    {
+      "ordinal": 198,
+      "names": [],
+      "target": "shell32.#198"
+    },
+    {
+      "ordinal": 199,
+      "names": [
+        "RealShellExecuteA"
+      ],
+      "target": "shell32.RealShellExecuteA"
+    },
+    {
+      "ordinal": 200,
+      "names": [],
+      "target": "shell32.#200"
+    },
+    {
+      "ordinal": 201,
+      "names": [],
+      "target": "shell32.#201"
+    },
+    {
+      "ordinal": 202,
+      "names": [],
+      "target": "shell32.#202"
+    },
+    {
+      "ordinal": 203,
+      "names": [],
+      "target": "shell32.#203"
+    },
+    {
+      "ordinal": 204,
+      "names": [],
+      "target": "shell32.#204"
+    },
+    {
+      "ordinal": 205,
+      "names": [],
+      "target": "shell32.#205"
+    },
+    {
+      "ordinal": 206,
+      "names": [],
+      "target": "shell32.#206"
+    },
+    {
+      "ordinal": 207,
+      "names": [
+        "RealShellExecuteExA"
+      ],
+      "target": "shell32.RealShellExecuteExA"
+    },
+    {
+      "ordinal": 208,
+      "names": [
+        "RealShellExecuteExW"
+      ],
+      "target": "shell32.RealShellExecuteExW"
+    },
+    {
+      "ordinal": 209,
+      "names": [],
+      "target": "shell32.#209"
+    },
+    {
+      "ordinal": 210,
+      "names": [],
+      "target": "shell32.#210"
+    },
+    {
+      "ordinal": 211,
+      "names": [],
+      "target": "shell32.#211"
+    },
+    {
+      "ordinal": 212,
+      "names": [],
+      "target": "shell32.#212"
+    },
+    {
+      "ordinal": 213,
+      "names": [],
+      "target": "shell32.#213"
+    },
+    {
+      "ordinal": 214,
+      "names": [],
+      "target": "shell32.#214"
+    },
+    {
+      "ordinal": 215,
+      "names": [],
+      "target": "shell32.#215"
+    },
+    {
+      "ordinal": 216,
+      "names": [],
+      "target": "shell32.#216"
+    },
+    {
+      "ordinal": 217,
+      "names": [],
+      "target": "shell32.#217"
+    },
+    {
+      "ordinal": 218,
+      "names": [],
+      "target": "shell32.#218"
+    },
+    {
+      "ordinal": 219,
+      "names": [],
+      "target": "shell32.#219"
+    },
+    {
+      "ordinal": 220,
+      "names": [],
+      "target": "shell32.#220"
+    },
+    {
+      "ordinal": 221,
+      "names": [],
+      "target": "shell32.#221"
+    },
+    {
+      "ordinal": 222,
+      "names": [],
+      "target": "shell32.#222"
+    },
+    {
+      "ordinal": 223,
+      "names": [],
+      "target": "shell32.#223"
+    },
+    {
+      "ordinal": 224,
+      "names": [],
+      "target": "shell32.#224"
+    },
+    {
+      "ordinal": 225,
+      "names": [],
+      "target": "shell32.#225"
+    },
+    {
+      "ordinal": 226,
+      "names": [
+        "RealShellExecuteW"
+      ],
+      "target": "shell32.RealShellExecuteW"
+    },
+    {
+      "ordinal": 227,
+      "names": [],
+      "target": "shell32.#227"
+    },
+    {
+      "ordinal": 228,
+      "names": [
+        "SHHelpShortcuts_RunDLL"
+      ],
+      "target": "shell32.SHHelpShortcuts_RunDLL"
+    },
+    {
+      "ordinal": 229,
+      "names": [
+        "SHHelpShortcuts_RunDLLA"
+      ],
+      "target": "shell32.SHHelpShortcuts_RunDLLA"
+    },
+    {
+      "ordinal": 230,
+      "names": [],
+      "target": "shell32.#230"
+    },
+    {
+      "ordinal": 231,
+      "names": [
+        "SHSetFolderPathA"
+      ],
+      "target": "shell32.SHSetFolderPathA"
+    },
+    {
+      "ordinal": 232,
+      "names": [
+        "SHSetFolderPathW"
+      ],
+      "target": "shell32.SHSetFolderPathW"
+    },
+    {
+      "ordinal": 233,
+      "names": [],
+      "target": "shell32.#233"
+    },
+    {
+      "ordinal": 234,
+      "names": [],
+      "target": "shell32.#234"
+    },
+    {
+      "ordinal": 235,
+      "names": [],
+      "target": "shell32.#235"
+    },
+    {
+      "ordinal": 236,
+      "names": [],
+      "target": "shell32.#236"
+    },
+    {
+      "ordinal": 237,
+      "names": [],
+      "target": "shell32.#237"
+    },
+    {
+      "ordinal": 238,
+      "names": [
+        "SHHelpShortcuts_RunDLLW"
+      ],
+      "target": "shell32.SHHelpShortcuts_RunDLLW"
+    },
+    {
+      "ordinal": 239,
+      "names": [
+        "PathIsSlowW"
+      ],
+      "target": "shell32.PathIsSlowW"
+    },
+    {
+      "ordinal": 240,
+      "names": [
+        "PathIsSlowA"
+      ],
+      "target": "shell32.PathIsSlowA"
+    },
+    {
+      "ordinal": 241,
+      "names": [],
+      "target": "shell32.#241"
+    },
+    {
+      "ordinal": 242,
+      "names": [],
+      "target": "shell32.#242"
+    },
+    {
+      "ordinal": 243,
+      "names": [],
+      "target": "shell32.#243"
+    },
+    {
+      "ordinal": 244,
+      "names": [],
+      "target": "shell32.#244"
+    },
+    {
+      "ordinal": 245,
+      "names": [
+        "SHTestTokenMembership"
+      ],
+      "target": "shell32.SHTestTokenMembership"
+    },
+    {
+      "ordinal": 246,
+      "names": [],
+      "target": "shell32.#246"
+    },
+    {
+      "ordinal": 247,
+      "names": [],
+      "target": "shell32.#247"
+    },
+    {
+      "ordinal": 248,
+      "names": [],
+      "target": "shell32.#248"
+    },
+    {
+      "ordinal": 249,
+      "names": [],
+      "target": "shell32.#249"
+    },
+    {
+      "ordinal": 250,
+      "names": [],
+      "target": "shell32.#250"
+    },
+    {
+      "ordinal": 251,
+      "names": [],
+      "target": "shell32.#251"
+    },
+    {
+      "ordinal": 252,
+      "names": [],
+      "target": "shell32.#252"
+    },
+    {
+      "ordinal": 253,
+      "names": [],
+      "target": "shell32.#253"
+    },
+    {
+      "ordinal": 254,
+      "names": [],
+      "target": "shell32.#254"
+    },
+    {
+      "ordinal": 255,
+      "names": [
+        "AppCompat_RunDLLW"
+      ],
+      "target": "shell32.AppCompat_RunDLLW"
+    },
+    {
+      "ordinal": 256,
+      "names": [
+        "SHCreateShellFolderView"
+      ],
+      "target": "shell32.SHCreateShellFolderView"
+    },
+    {
+      "ordinal": 257,
+      "names": [],
+      "target": "shell32.#257"
+    },
+    {
+      "ordinal": 258,
+      "names": [],
+      "target": "shell32.#258"
+    },
+    {
+      "ordinal": 259,
+      "names": [],
+      "target": "shell32.#259"
+    },
+    {
+      "ordinal": 260,
+      "names": [],
+      "target": "shell32.#260"
+    },
+    {
+      "ordinal": 261,
+      "names": [],
+      "target": "shell32.#261"
+    },
+    {
+      "ordinal": 262,
+      "names": [],
+      "target": "shell32.#262"
+    },
+    {
+      "ordinal": 263,
+      "names": [
+        "AssocCreateForClasses"
+      ],
+      "target": "shell32.AssocCreateForClasses"
+    },
+    {
+      "ordinal": 264,
+      "names": [],
+      "target": "shell32.#264"
+    },
+    {
+      "ordinal": 265,
+      "names": [],
+      "target": "shell32.#265"
+    },
+    {
+      "ordinal": 266,
+      "names": [],
+      "target": "shell32.#266"
+    },
+    {
+      "ordinal": 267,
+      "names": [
+        "AssocElemCreateForKey"
+      ],
+      "target": "shell32.AssocElemCreateForKey"
+    },
+    {
+      "ordinal": 268,
+      "names": [
+        "AssocGetDetailsOfPropKey"
+      ],
+      "target": "shell32.AssocGetDetailsOfPropKey"
+    },
+    {
+      "ordinal": 269,
+      "names": [
+        "CallFileCopyHook"
+      ],
+      "target": "shell32.CallFileCopyHook"
+    },
+    {
+      "ordinal": 270,
+      "names": [],
+      "target": "shell32.#270"
+    },
+    {
+      "ordinal": 271,
+      "names": [],
+      "target": "shell32.#271"
+    },
+    {
+      "ordinal": 272,
+      "names": [
+        "CheckEscapesW"
+      ],
+      "target": "shell32.CheckEscapesW"
+    },
+    {
+      "ordinal": 273,
+      "names": [
+        "CommandLineToArgvW"
+      ],
+      "target": "shell32.CommandLineToArgvW"
+    },
+    {
+      "ordinal": 274,
+      "names": [
+        "Control_RunDLL"
+      ],
+      "target": "shell32.Control_RunDLL"
+    },
+    {
+      "ordinal": 275,
+      "names": [
+        "Control_RunDLLA"
+      ],
+      "target": "shell32.Control_RunDLLA"
+    },
+    {
+      "ordinal": 276,
+      "names": [
+        "Control_RunDLLAsUserW"
+      ],
+      "target": "shell32.Control_RunDLLAsUserW"
+    },
+    {
+      "ordinal": 277,
+      "names": [
+        "Control_RunDLLW"
+      ],
+      "target": "shell32.Control_RunDLLW"
+    },
+    {
+      "ordinal": 278,
+      "names": [
+        "DllCanUnloadNow"
+      ],
+      "target": "shell32.DllCanUnloadNow"
+    },
+    {
+      "ordinal": 279,
+      "names": [
+        "DllGetActivationFactory"
+      ],
+      "target": "shell32.DllGetActivationFactory"
+    },
+    {
+      "ordinal": 280,
+      "names": [
+        "DllGetClassObject"
+      ],
+      "target": "shell32.DllGetClassObject"
+    },
+    {
+      "ordinal": 281,
+      "names": [
+        "DllGetVersion"
+      ],
+      "target": "shell32.DllGetVersion"
+    },
+    {
+      "ordinal": 282,
+      "names": [
+        "DllInstall"
+      ],
+      "target": "shell32.DllInstall"
+    },
+    {
+      "ordinal": 283,
+      "names": [
+        "DllRegisterServer"
+      ],
+      "target": "shell32.DllRegisterServer"
+    },
+    {
+      "ordinal": 284,
+      "names": [
+        "DllUnregisterServer"
+      ],
+      "target": "shell32.DllUnregisterServer"
+    },
+    {
+      "ordinal": 285,
+      "names": [
+        "DoEnvironmentSubstA"
+      ],
+      "target": "shell32.DoEnvironmentSubstA"
+    },
+    {
+      "ordinal": 286,
+      "names": [
+        "DoEnvironmentSubstW"
+      ],
+      "target": "shell32.DoEnvironmentSubstW"
+    },
+    {
+      "ordinal": 287,
+      "names": [
+        "DragAcceptFiles"
+      ],
+      "target": "shell32.DragAcceptFiles"
+    },
+    {
+      "ordinal": 288,
+      "names": [
+        "DragFinish"
+      ],
+      "target": "shell32.DragFinish"
+    },
+    {
+      "ordinal": 289,
+      "names": [
+        "DragQueryFile"
+      ],
+      "target": "shell32.DragQueryFile"
+    },
+    {
+      "ordinal": 290,
+      "names": [
+        "DragQueryFileA"
+      ],
+      "target": "shell32.DragQueryFileA"
+    },
+    {
+      "ordinal": 291,
+      "names": [
+        "DragQueryFileAorW"
+      ],
+      "target": "shell32.DragQueryFileAorW"
+    },
+    {
+      "ordinal": 292,
+      "names": [
+        "DragQueryFileW"
+      ],
+      "target": "shell32.DragQueryFileW"
+    },
+    {
+      "ordinal": 293,
+      "names": [
+        "DragQueryPoint"
+      ],
+      "target": "shell32.DragQueryPoint"
+    },
+    {
+      "ordinal": 294,
+      "names": [
+        "DuplicateIcon"
+      ],
+      "target": "shell32.DuplicateIcon"
+    },
+    {
+      "ordinal": 295,
+      "names": [
+        "ExtractAssociatedIconA"
+      ],
+      "target": "shell32.ExtractAssociatedIconA"
+    },
+    {
+      "ordinal": 296,
+      "names": [
+        "ExtractAssociatedIconExA"
+      ],
+      "target": "shell32.ExtractAssociatedIconExA"
+    },
+    {
+      "ordinal": 297,
+      "names": [
+        "ExtractAssociatedIconExW"
+      ],
+      "target": "shell32.ExtractAssociatedIconExW"
+    },
+    {
+      "ordinal": 298,
+      "names": [
+        "ExtractAssociatedIconW"
+      ],
+      "target": "shell32.ExtractAssociatedIconW"
+    },
+    {
+      "ordinal": 299,
+      "names": [
+        "ExtractIconA"
+      ],
+      "target": "shell32.ExtractIconA"
+    },
+    {
+      "ordinal": 300,
+      "names": [
+        "ExtractIconEx"
+      ],
+      "target": "shell32.ExtractIconEx"
+    },
+    {
+      "ordinal": 301,
+      "names": [
+        "ExtractIconExA"
+      ],
+      "target": "shell32.ExtractIconExA"
+    },
+    {
+      "ordinal": 302,
+      "names": [
+        "ExtractIconExW"
+      ],
+      "target": "shell32.ExtractIconExW"
+    },
+    {
+      "ordinal": 303,
+      "names": [
+        "ExtractIconW"
+      ],
+      "target": "shell32.ExtractIconW"
+    },
+    {
+      "ordinal": 304,
+      "names": [
+        "FindExecutableA"
+      ],
+      "target": "shell32.FindExecutableA"
+    },
+    {
+      "ordinal": 305,
+      "names": [
+        "FindExecutableW"
+      ],
+      "target": "shell32.FindExecutableW"
+    },
+    {
+      "ordinal": 306,
+      "names": [
+        "FreeIconList"
+      ],
+      "target": "shell32.FreeIconList"
+    },
+    {
+      "ordinal": 307,
+      "names": [
+        "GetCurrentProcessExplicitAppUserModelID"
+      ],
+      "target": "shell32.GetCurrentProcessExplicitAppUserModelID"
+    },
+    {
+      "ordinal": 308,
+      "names": [
+        "InitNetworkAddressControl"
+      ],
+      "target": "shell32.InitNetworkAddressControl"
+    },
+    {
+      "ordinal": 309,
+      "names": [
+        "InternalExtractIconListA"
+      ],
+      "target": "shell32.InternalExtractIconListA"
+    },
+    {
+      "ordinal": 310,
+      "names": [
+        "InternalExtractIconListW"
+      ],
+      "target": "shell32.InternalExtractIconListW"
+    },
+    {
+      "ordinal": 311,
+      "names": [
+        "LaunchMSHelp_RunDLLW"
+      ],
+      "target": "shell32.LaunchMSHelp_RunDLLW"
+    },
+    {
+      "ordinal": 312,
+      "names": [
+        "Options_RunDLL"
+      ],
+      "target": "shell32.Options_RunDLL"
+    },
+    {
+      "ordinal": 313,
+      "names": [
+        "Options_RunDLLA"
+      ],
+      "target": "shell32.Options_RunDLLA"
+    },
+    {
+      "ordinal": 314,
+      "names": [
+        "Options_RunDLLW"
+      ],
+      "target": "shell32.Options_RunDLLW"
+    },
+    {
+      "ordinal": 315,
+      "names": [
+        "RegenerateUserEnvironment"
+      ],
+      "target": "shell32.RegenerateUserEnvironment"
+    },
+    {
+      "ordinal": 316,
+      "names": [
+        "RunAsNewUser_RunDLLW"
+      ],
+      "target": "shell32.RunAsNewUser_RunDLLW"
+    },
+    {
+      "ordinal": 317,
+      "names": [
+        "SHAddDefaultPropertiesByExt"
+      ],
+      "target": "shell32.SHAddDefaultPropertiesByExt"
+    },
+    {
+      "ordinal": 318,
+      "names": [
+        "SHAddToRecentDocs"
+      ],
+      "target": "shell32.SHAddToRecentDocs"
+    },
+    {
+      "ordinal": 319,
+      "names": [
+        "SHAppBarMessage"
+      ],
+      "target": "shell32.SHAppBarMessage"
+    },
+    {
+      "ordinal": 320,
+      "names": [
+        "SHAssocEnumHandlers"
+      ],
+      "target": "shell32.SHAssocEnumHandlers"
+    },
+    {
+      "ordinal": 321,
+      "names": [
+        "SHAssocEnumHandlersForProtocolByApplication"
+      ],
+      "target": "shell32.SHAssocEnumHandlersForProtocolByApplication"
+    },
+    {
+      "ordinal": 322,
+      "names": [
+        "SHBindToFolderIDListParent"
+      ],
+      "target": "shell32.SHBindToFolderIDListParent"
+    },
+    {
+      "ordinal": 323,
+      "names": [
+        "SHBindToFolderIDListParentEx"
+      ],
+      "target": "shell32.SHBindToFolderIDListParentEx"
+    },
+    {
+      "ordinal": 324,
+      "names": [
+        "SHBindToObject"
+      ],
+      "target": "shell32.SHBindToObject"
+    },
+    {
+      "ordinal": 325,
+      "names": [
+        "SHBindToParent"
+      ],
+      "target": "_CompatSHBindToParent@16"
+    },
+    {
+      "ordinal": 326,
+      "names": [
+        "SHBrowseForFolder"
+      ],
+      "target": "shell32.SHBrowseForFolder"
+    },
+    {
+      "ordinal": 327,
+      "names": [
+        "SHBrowseForFolderA"
+      ],
+      "target": "shell32.SHBrowseForFolderA"
+    },
+    {
+      "ordinal": 328,
+      "names": [
+        "SHBrowseForFolderW"
+      ],
+      "target": "shell32.SHBrowseForFolderW"
+    },
+    {
+      "ordinal": 329,
+      "names": [
+        "SHChangeNotify"
+      ],
+      "target": "shell32.SHChangeNotify"
+    },
+    {
+      "ordinal": 330,
+      "names": [
+        "SHChangeNotifyRegisterThread"
+      ],
+      "target": "shell32.SHChangeNotifyRegisterThread"
+    },
+    {
+      "ordinal": 331,
+      "names": [
+        "SHChangeNotifySuspendResume"
+      ],
+      "target": "shell32.SHChangeNotifySuspendResume"
+    },
+    {
+      "ordinal": 332,
+      "names": [
+        "SHCoCreateInstanceWorker"
+      ],
+      "target": "shell32.SHCoCreateInstanceWorker"
+    },
+    {
+      "ordinal": 333,
+      "names": [
+        "SHCreateAssociationRegistration"
+      ],
+      "target": "shell32.SHCreateAssociationRegistration"
+    },
+    {
+      "ordinal": 334,
+      "names": [
+        "SHCreateCategoryEnum"
+      ],
+      "target": "shell32.SHCreateCategoryEnum"
+    },
+    {
+      "ordinal": 335,
+      "names": [
+        "SHCreateDataObject"
+      ],
+      "target": "shell32.SHCreateDataObject"
+    },
+    {
+      "ordinal": 336,
+      "names": [
+        "SHCreateDefaultContextMenu"
+      ],
+      "target": "shell32.SHCreateDefaultContextMenu"
+    },
+    {
+      "ordinal": 337,
+      "names": [
+        "SHCreateDefaultExtractIcon"
+      ],
+      "target": "shell32.SHCreateDefaultExtractIcon"
+    },
+    {
+      "ordinal": 338,
+      "names": [
+        "SHCreateDefaultPropertiesOp"
+      ],
+      "target": "shell32.SHCreateDefaultPropertiesOp"
+    },
+    {
+      "ordinal": 339,
+      "names": [
+        "SHCreateDirectoryExA"
+      ],
+      "target": "shell32.SHCreateDirectoryExA"
+    },
+    {
+      "ordinal": 340,
+      "names": [
+        "SHCreateDirectoryExW"
+      ],
+      "target": "shell32.SHCreateDirectoryExW"
+    },
+    {
+      "ordinal": 341,
+      "names": [
+        "SHCreateDrvExtIcon"
+      ],
+      "target": "shell32.SHCreateDrvExtIcon"
+    },
+    {
+      "ordinal": 342,
+      "names": [
+        "SHCreateItemFromIDList"
+      ],
+      "target": "shell32.SHCreateItemFromIDList"
+    },
+    {
+      "ordinal": 343,
+      "names": [
+        "SHCreateItemFromParsingName"
+      ],
+      "target": "shell32.SHCreateItemFromParsingName"
+    },
+    {
+      "ordinal": 344,
+      "names": [
+        "SHCreateItemFromRelativeName"
+      ],
+      "target": "shell32.SHCreateItemFromRelativeName"
+    },
+    {
+      "ordinal": 345,
+      "names": [
+        "SHCreateItemInKnownFolder"
+      ],
+      "target": "shell32.SHCreateItemInKnownFolder"
+    },
+    {
+      "ordinal": 346,
+      "names": [
+        "SHCreateItemWithParent"
+      ],
+      "target": "shell32.SHCreateItemWithParent"
+    },
+    {
+      "ordinal": 347,
+      "names": [
+        "SHCreateLocalServerRunDll"
+      ],
+      "target": "shell32.SHCreateLocalServerRunDll"
+    },
+    {
+      "ordinal": 348,
+      "names": [
+        "SHCreateProcessAsUserW"
+      ],
+      "target": "shell32.SHCreateProcessAsUserW"
+    },
+    {
+      "ordinal": 349,
+      "names": [
+        "SHCreateQueryCancelAutoPlayMoniker"
+      ],
+      "target": "shell32.SHCreateQueryCancelAutoPlayMoniker"
+    },
+    {
+      "ordinal": 350,
+      "names": [
+        "SHCreateShellItem"
+      ],
+      "target": "shell32.SHCreateShellItem"
+    },
+    {
+      "ordinal": 351,
+      "names": [
+        "SHCreateShellItemArray"
+      ],
+      "target": "shell32.SHCreateShellItemArray"
+    },
+    {
+      "ordinal": 352,
+      "names": [
+        "SHCreateShellItemArrayFromDataObject"
+      ],
+      "target": "shell32.SHCreateShellItemArrayFromDataObject"
+    },
+    {
+      "ordinal": 353,
+      "names": [
+        "SHCreateShellItemArrayFromIDLists"
+      ],
+      "target": "shell32.SHCreateShellItemArrayFromIDLists"
+    },
+    {
+      "ordinal": 354,
+      "names": [
+        "SHCreateShellItemArrayFromShellItem"
+      ],
+      "target": "shell32.SHCreateShellItemArrayFromShellItem"
+    },
+    {
+      "ordinal": 355,
+      "names": [
+        "SHELL32_AddToBackIconTable"
+      ],
+      "target": "shell32.SHELL32_AddToBackIconTable"
+    },
+    {
+      "ordinal": 356,
+      "names": [
+        "SHELL32_AddToFrontIconTable"
+      ],
+      "target": "shell32.SHELL32_AddToFrontIconTable"
+    },
+    {
+      "ordinal": 357,
+      "names": [
+        "SHELL32_AreAllItemsAvailable"
+      ],
+      "target": "shell32.SHELL32_AreAllItemsAvailable"
+    },
+    {
+      "ordinal": 358,
+      "names": [
+        "SHELL32_CCommonPlacesFolder_CreateInstance"
+      ],
+      "target": "shell32.SHELL32_CCommonPlacesFolder_CreateInstance"
+    },
+    {
+      "ordinal": 359,
+      "names": [
+        "SHELL32_CDBurn_CloseSession"
+      ],
+      "target": "shell32.SHELL32_CDBurn_CloseSession"
+    },
+    {
+      "ordinal": 360,
+      "names": [
+        "SHELL32_CDBurn_DriveSupportedForDataBurn"
+      ],
+      "target": "shell32.SHELL32_CDBurn_DriveSupportedForDataBurn"
+    },
+    {
+      "ordinal": 361,
+      "names": [
+        "SHELL32_CDBurn_Erase"
+      ],
+      "target": "shell32.SHELL32_CDBurn_Erase"
+    },
+    {
+      "ordinal": 362,
+      "names": [
+        "SHELL32_CDBurn_GetCDInfo"
+      ],
+      "target": "shell32.SHELL32_CDBurn_GetCDInfo"
+    },
+    {
+      "ordinal": 363,
+      "names": [
+        "SHELL32_CDBurn_GetLiveFSDiscInfo"
+      ],
+      "target": "shell32.SHELL32_CDBurn_GetLiveFSDiscInfo"
+    },
+    {
+      "ordinal": 364,
+      "names": [
+        "SHELL32_CDBurn_GetStagingPathOrNormalPath"
+      ],
+      "target": "shell32.SHELL32_CDBurn_GetStagingPathOrNormalPath"
+    },
+    {
+      "ordinal": 365,
+      "names": [
+        "SHELL32_CDBurn_GetTaskInfo"
+      ],
+      "target": "shell32.SHELL32_CDBurn_GetTaskInfo"
+    },
+    {
+      "ordinal": 366,
+      "names": [
+        "SHELL32_CDBurn_IsBlankDisc2"
+      ],
+      "target": "shell32.SHELL32_CDBurn_IsBlankDisc2"
+    },
+    {
+      "ordinal": 367,
+      "names": [
+        "SHELL32_CDBurn_IsBlankDisc"
+      ],
+      "target": "shell32.SHELL32_CDBurn_IsBlankDisc"
+    },
+    {
+      "ordinal": 368,
+      "names": [
+        "SHELL32_CDBurn_IsLiveFS"
+      ],
+      "target": "shell32.SHELL32_CDBurn_IsLiveFS"
+    },
+    {
+      "ordinal": 369,
+      "names": [
+        "SHELL32_CDBurn_OnDeviceChange"
+      ],
+      "target": "shell32.SHELL32_CDBurn_OnDeviceChange"
+    },
+    {
+      "ordinal": 370,
+      "names": [
+        "SHELL32_CDBurn_OnEject"
+      ],
+      "target": "shell32.SHELL32_CDBurn_OnEject"
+    },
+    {
+      "ordinal": 371,
+      "names": [
+        "SHELL32_CDBurn_OnMediaChange"
+      ],
+      "target": "shell32.SHELL32_CDBurn_OnMediaChange"
+    },
+    {
+      "ordinal": 372,
+      "names": [
+        "SHELL32_CDefFolderMenu_Create2"
+      ],
+      "target": "shell32.SHELL32_CDefFolderMenu_Create2"
+    },
+    {
+      "ordinal": 373,
+      "names": [
+        "SHELL32_CDefFolderMenu_Create2Ex"
+      ],
+      "target": "shell32.SHELL32_CDefFolderMenu_Create2Ex"
+    },
+    {
+      "ordinal": 374,
+      "names": [
+        "SHELL32_CDefFolderMenu_MergeMenu"
+      ],
+      "target": "shell32.SHELL32_CDefFolderMenu_MergeMenu"
+    },
+    {
+      "ordinal": 375,
+      "names": [
+        "SHELL32_CDrivesContextMenu_Create"
+      ],
+      "target": "shell32.SHELL32_CDrivesContextMenu_Create"
+    },
+    {
+      "ordinal": 376,
+      "names": [
+        "SHELL32_CDrivesDropTarget_Create"
+      ],
+      "target": "shell32.SHELL32_CDrivesDropTarget_Create"
+    },
+    {
+      "ordinal": 377,
+      "names": [
+        "SHELL32_CDrives_CreateSFVCB"
+      ],
+      "target": "shell32.SHELL32_CDrives_CreateSFVCB"
+    },
+    {
+      "ordinal": 378,
+      "names": [
+        "SHELL32_CFSDropTarget_CreateInstance"
+      ],
+      "target": "shell32.SHELL32_CFSDropTarget_CreateInstance"
+    },
+    {
+      "ordinal": 379,
+      "names": [
+        "SHELL32_CFSFolderCallback_Create"
+      ],
+      "target": "shell32.SHELL32_CFSFolderCallback_Create"
+    },
+    {
+      "ordinal": 380,
+      "names": [
+        "SHELL32_CFillPropertiesTask_CreateInstance"
+      ],
+      "target": "shell32.SHELL32_CFillPropertiesTask_CreateInstance"
+    },
+    {
+      "ordinal": 381,
+      "names": [
+        "SHELL32_CLibraryDropTarget_CreateInstance"
+      ],
+      "target": "shell32.SHELL32_CLibraryDropTarget_CreateInstance"
+    },
+    {
+      "ordinal": 382,
+      "names": [
+        "SHELL32_CLocationContextMenu_Create"
+      ],
+      "target": "shell32.SHELL32_CLocationContextMenu_Create"
+    },
+    {
+      "ordinal": 383,
+      "names": [
+        "SHELL32_CLocationFolderUI_CreateInstance"
+      ],
+      "target": "shell32.SHELL32_CLocationFolderUI_CreateInstance"
+    },
+    {
+      "ordinal": 384,
+      "names": [
+        "SHELL32_CMountPoint_DoAutorun"
+      ],
+      "target": "shell32.SHELL32_CMountPoint_DoAutorun"
+    },
+    {
+      "ordinal": 385,
+      "names": [
+        "SHELL32_CMountPoint_DoAutorunPrompt"
+      ],
+      "target": "shell32.SHELL32_CMountPoint_DoAutorunPrompt"
+    },
+    {
+      "ordinal": 386,
+      "names": [
+        "SHELL32_CMountPoint_IsAutoRunDriveAndEnabledByPolicy"
+      ],
+      "target": "shell32.SHELL32_CMountPoint_IsAutoRunDriveAndEnabledByPolicy"
+    },
+    {
+      "ordinal": 387,
+      "names": [
+        "SHELL32_CMountPoint_ProcessAutoRunFile"
+      ],
+      "target": "shell32.SHELL32_CMountPoint_ProcessAutoRunFile"
+    },
+    {
+      "ordinal": 388,
+      "names": [
+        "SHELL32_CMountPoint_WantAutorunUI"
+      ],
+      "target": "shell32.SHELL32_CMountPoint_WantAutorunUI"
+    },
+    {
+      "ordinal": 389,
+      "names": [
+        "SHELL32_CMountPoint_WantAutorunUIGetReady"
+      ],
+      "target": "shell32.SHELL32_CMountPoint_WantAutorunUIGetReady"
+    },
+    {
+      "ordinal": 390,
+      "names": [
+        "SHELL32_CNetFolderUI_CreateInstance"
+      ],
+      "target": "shell32.SHELL32_CNetFolderUI_CreateInstance"
+    },
+    {
+      "ordinal": 391,
+      "names": [
+        "SHELL32_CPL_CategoryIdArrayFromVariant"
+      ],
+      "target": "shell32.SHELL32_CPL_CategoryIdArrayFromVariant"
+    },
+    {
+      "ordinal": 392,
+      "names": [
+        "SHELL32_CPL_IsLegacyCanonicalNameListedUnderKey"
+      ],
+      "target": "shell32.SHELL32_CPL_IsLegacyCanonicalNameListedUnderKey"
+    },
+    {
+      "ordinal": 393,
+      "names": [
+        "SHELL32_CPL_ModifyWowDisplayName"
+      ],
+      "target": "shell32.SHELL32_CPL_ModifyWowDisplayName"
+    },
+    {
+      "ordinal": 394,
+      "names": [
+        "SHELL32_CRecentDocsContextMenu_CreateInstance"
+      ],
+      "target": "shell32.SHELL32_CRecentDocsContextMenu_CreateInstance"
+    },
+    {
+      "ordinal": 395,
+      "names": [
+        "SHELL32_CTransferConfirmation_CreateInstance"
+      ],
+      "target": "shell32.SHELL32_CTransferConfirmation_CreateInstance"
+    },
+    {
+      "ordinal": 396,
+      "names": [
+        "SHELL32_CallFileCopyHooks"
+      ],
+      "target": "shell32.SHELL32_CallFileCopyHooks"
+    },
+    {
+      "ordinal": 397,
+      "names": [
+        "SHELL32_CanDisplayWin8CopyDialog"
+      ],
+      "target": "shell32.SHELL32_CanDisplayWin8CopyDialog"
+    },
+    {
+      "ordinal": 398,
+      "names": [
+        "SHELL32_CloseAutoplayPrompt"
+      ],
+      "target": "shell32.SHELL32_CloseAutoplayPrompt"
+    },
+    {
+      "ordinal": 399,
+      "names": [
+        "SHELL32_CommandLineFromMsiDescriptor"
+      ],
+      "target": "shell32.SHELL32_CommandLineFromMsiDescriptor"
+    },
+    {
+      "ordinal": 400,
+      "names": [
+        "SHELL32_CopySecondaryTiles"
+      ],
+      "target": "shell32.SHELL32_CopySecondaryTiles"
+    },
+    {
+      "ordinal": 401,
+      "names": [
+        "SHELL32_CreateConfirmationInterrupt"
+      ],
+      "target": "shell32.SHELL32_CreateConfirmationInterrupt"
+    },
+    {
+      "ordinal": 402,
+      "names": [
+        "SHELL32_CreateConflictInterrupt"
+      ],
+      "target": "shell32.SHELL32_CreateConflictInterrupt"
+    },
+    {
+      "ordinal": 403,
+      "names": [
+        "SHELL32_CreateDefaultOperationDataProvider"
+      ],
+      "target": "shell32.SHELL32_CreateDefaultOperationDataProvider"
+    },
+    {
+      "ordinal": 404,
+      "names": [
+        "SHELL32_CreateFileFolderContextMenu"
+      ],
+      "target": "shell32.SHELL32_CreateFileFolderContextMenu"
+    },
+    {
+      "ordinal": 405,
+      "names": [
+        "SHELL32_CreateLinkInfoW"
+      ],
+      "target": "shell32.SHELL32_CreateLinkInfoW"
+    },
+    {
+      "ordinal": 406,
+      "names": [
+        "SHELL32_CreateQosRecorder"
+      ],
+      "target": "shell32.SHELL32_CreateQosRecorder"
+    },
+    {
+      "ordinal": 407,
+      "names": [
+        "SHELL32_CreateSharePointView"
+      ],
+      "target": "shell32.SHELL32_CreateSharePointView"
+    },
+    {
+      "ordinal": 408,
+      "names": [
+        "SHELL32_Create_IEnumUICommand"
+      ],
+      "target": "shell32.SHELL32_Create_IEnumUICommand"
+    },
+    {
+      "ordinal": 409,
+      "names": [
+        "SHELL32_DestroyLinkInfo"
+      ],
+      "target": "shell32.SHELL32_DestroyLinkInfo"
+    },
+    {
+      "ordinal": 410,
+      "names": [
+        "SHELL32_EncryptDirectory"
+      ],
+      "target": "shell32.SHELL32_EncryptDirectory"
+    },
+    {
+      "ordinal": 411,
+      "names": [
+        "SHELL32_EncryptedFileKeyInfo"
+      ],
+      "target": "shell32.SHELL32_EncryptedFileKeyInfo"
+    },
+    {
+      "ordinal": 412,
+      "names": [
+        "SHELL32_EnumCommonTasks"
+      ],
+      "target": "shell32.SHELL32_EnumCommonTasks"
+    },
+    {
+      "ordinal": 413,
+      "names": [
+        "SHELL32_FreeEncryptedFileKeyInfo"
+      ],
+      "target": "shell32.SHELL32_FreeEncryptedFileKeyInfo"
+    },
+    {
+      "ordinal": 414,
+      "names": [
+        "SHELL32_GenerateAppID"
+      ],
+      "target": "shell32.SHELL32_GenerateAppID"
+    },
+    {
+      "ordinal": 415,
+      "names": [
+        "SHELL32_GetAppIDRoot"
+      ],
+      "target": "shell32.SHELL32_GetAppIDRoot"
+    },
+    {
+      "ordinal": 416,
+      "names": [
+        "SHELL32_GetCommandProviderForFolderType"
+      ],
+      "target": "shell32.SHELL32_GetCommandProviderForFolderType"
+    },
+    {
+      "ordinal": 417,
+      "names": [
+        "SHELL32_GetDPIAdjustedLogicalSize"
+      ],
+      "target": "shell32.SHELL32_GetDPIAdjustedLogicalSize"
+    },
+    {
+      "ordinal": 418,
+      "names": [
+        "SHELL32_GetDiskCleanupPath"
+      ],
+      "target": "shell32.SHELL32_GetDiskCleanupPath"
+    },
+    {
+      "ordinal": 419,
+      "names": [
+        "SHELL32_GetFileNameFromBrowse"
+      ],
+      "target": "shell32.SHELL32_GetFileNameFromBrowse"
+    },
+    {
+      "ordinal": 420,
+      "names": [
+        "SHELL32_GetIconOverlayManager"
+      ],
+      "target": "shell32.SHELL32_GetIconOverlayManager"
+    },
+    {
+      "ordinal": 421,
+      "names": [
+        "SHELL32_GetLinkInfoData"
+      ],
+      "target": "shell32.SHELL32_GetLinkInfoData"
+    },
+    {
+      "ordinal": 422,
+      "names": [
+        "SHELL32_GetRatingBucket"
+      ],
+      "target": "shell32.SHELL32_GetRatingBucket"
+    },
+    {
+      "ordinal": 423,
+      "names": [
+        "SHELL32_GetSqmableFileName"
+      ],
+      "target": "shell32.SHELL32_GetSqmableFileName"
+    },
+    {
+      "ordinal": 424,
+      "names": [
+        "SHELL32_GetThumbnailAdornerFromFactory2"
+      ],
+      "target": "shell32.SHELL32_GetThumbnailAdornerFromFactory2"
+    },
+    {
+      "ordinal": 425,
+      "names": [
+        "SHELL32_GetThumbnailAdornerFromFactory"
+      ],
+      "target": "shell32.SHELL32_GetThumbnailAdornerFromFactory"
+    },
+    {
+      "ordinal": 426,
+      "names": [
+        "SHELL32_HandleUnrecognizedFileSystem"
+      ],
+      "target": "shell32.SHELL32_HandleUnrecognizedFileSystem"
+    },
+    {
+      "ordinal": 427,
+      "names": [
+        "SHELL32_IconCacheCreate"
+      ],
+      "target": "shell32.SHELL32_IconCacheCreate"
+    },
+    {
+      "ordinal": 428,
+      "names": [
+        "SHELL32_IconCacheDestroy"
+      ],
+      "target": "shell32.SHELL32_IconCacheDestroy"
+    },
+    {
+      "ordinal": 429,
+      "names": [
+        "SHELL32_IconCacheHandleAssociationChanged"
+      ],
+      "target": "shell32.SHELL32_IconCacheHandleAssociationChanged"
+    },
+    {
+      "ordinal": 430,
+      "names": [
+        "SHELL32_IconCacheRestore"
+      ],
+      "target": "shell32.SHELL32_IconCacheRestore"
+    },
+    {
+      "ordinal": 431,
+      "names": [
+        "SHELL32_IconCache_AboutToExtractIcons"
+      ],
+      "target": "shell32.SHELL32_IconCache_AboutToExtractIcons"
+    },
+    {
+      "ordinal": 432,
+      "names": [
+        "SHELL32_IconCache_DoneExtractingIcons"
+      ],
+      "target": "shell32.SHELL32_IconCache_DoneExtractingIcons"
+    },
+    {
+      "ordinal": 433,
+      "names": [
+        "SHELL32_IconCache_ExpandEnvAndSearchPath"
+      ],
+      "target": "shell32.SHELL32_IconCache_ExpandEnvAndSearchPath"
+    },
+    {
+      "ordinal": 434,
+      "names": [
+        "SHELL32_IconCache_RememberRecentlyExtractedIconsW"
+      ],
+      "target": "shell32.SHELL32_IconCache_RememberRecentlyExtractedIconsW"
+    },
+    {
+      "ordinal": 435,
+      "names": [
+        "SHELL32_IconOverlayManagerInit"
+      ],
+      "target": "shell32.SHELL32_IconOverlayManagerInit"
+    },
+    {
+      "ordinal": 436,
+      "names": [
+        "SHELL32_IsGetKeyboardLayoutPresent"
+      ],
+      "target": "shell32.SHELL32_IsGetKeyboardLayoutPresent"
+    },
+    {
+      "ordinal": 437,
+      "names": [
+        "SHELL32_IsSystemUpgradeInProgress"
+      ],
+      "target": "shell32.SHELL32_IsSystemUpgradeInProgress"
+    },
+    {
+      "ordinal": 438,
+      "names": [
+        "SHELL32_IsValidLinkInfo"
+      ],
+      "target": "shell32.SHELL32_IsValidLinkInfo"
+    },
+    {
+      "ordinal": 439,
+      "names": [
+        "SHELL32_LegacyEnumSpecialTasksByType"
+      ],
+      "target": "shell32.SHELL32_LegacyEnumSpecialTasksByType"
+    },
+    {
+      "ordinal": 440,
+      "names": [
+        "SHELL32_LegacyEnumTasks"
+      ],
+      "target": "shell32.SHELL32_LegacyEnumTasks"
+    },
+    {
+      "ordinal": 441,
+      "names": [
+        "SHELL32_LookupBackIconIndex"
+      ],
+      "target": "shell32.SHELL32_LookupBackIconIndex"
+    },
+    {
+      "ordinal": 442,
+      "names": [
+        "SHELL32_LookupFrontIconIndex"
+      ],
+      "target": "shell32.SHELL32_LookupFrontIconIndex"
+    },
+    {
+      "ordinal": 443,
+      "names": [
+        "SHELL32_NormalizeRating"
+      ],
+      "target": "shell32.SHELL32_NormalizeRating"
+    },
+    {
+      "ordinal": 444,
+      "names": [
+        "SHELL32_NotifyLinkTrackingServiceOfMove"
+      ],
+      "target": "shell32.SHELL32_NotifyLinkTrackingServiceOfMove"
+    },
+    {
+      "ordinal": 445,
+      "names": [
+        "SHELL32_PifMgr_CloseProperties"
+      ],
+      "target": "shell32.SHELL32_PifMgr_CloseProperties"
+    },
+    {
+      "ordinal": 446,
+      "names": [
+        "SHELL32_PifMgr_GetProperties"
+      ],
+      "target": "shell32.SHELL32_PifMgr_GetProperties"
+    },
+    {
+      "ordinal": 447,
+      "names": [
+        "SHELL32_PifMgr_OpenProperties"
+      ],
+      "target": "shell32.SHELL32_PifMgr_OpenProperties"
+    },
+    {
+      "ordinal": 448,
+      "names": [
+        "SHELL32_PifMgr_SetProperties"
+      ],
+      "target": "shell32.SHELL32_PifMgr_SetProperties"
+    },
+    {
+      "ordinal": 449,
+      "names": [
+        "SHELL32_Printers_CreateBindInfo"
+      ],
+      "target": "shell32.SHELL32_Printers_CreateBindInfo"
+    },
+    {
+      "ordinal": 450,
+      "names": [
+        "SHELL32_Printjob_GetPidl"
+      ],
+      "target": "shell32.SHELL32_Printjob_GetPidl"
+    },
+    {
+      "ordinal": 451,
+      "names": [
+        "SHELL32_PurgeSystemIcon"
+      ],
+      "target": "shell32.SHELL32_PurgeSystemIcon"
+    },
+    {
+      "ordinal": 452,
+      "names": [
+        "SHELL32_RefreshOverlayImages"
+      ],
+      "target": "shell32.SHELL32_RefreshOverlayImages"
+    },
+    {
+      "ordinal": 453,
+      "names": [
+        "SHELL32_ResolveLinkInfoW"
+      ],
+      "target": "shell32.SHELL32_ResolveLinkInfoW"
+    },
+    {
+      "ordinal": 454,
+      "names": [
+        "SHELL32_SHAddSparseIcon"
+      ],
+      "target": "shell32.SHELL32_SHAddSparseIcon"
+    },
+    {
+      "ordinal": 455,
+      "names": [
+        "SHELL32_SHCreateByValueOperationInterrupt"
+      ],
+      "target": "shell32.SHELL32_SHCreateByValueOperationInterrupt"
+    },
+    {
+      "ordinal": 456,
+      "names": [
+        "SHELL32_SHCreateDefaultContextMenu"
+      ],
+      "target": "shell32.SHELL32_SHCreateDefaultContextMenu"
+    },
+    {
+      "ordinal": 457,
+      "names": [
+        "SHELL32_SHCreateLocalServer"
+      ],
+      "target": "shell32.SHELL32_SHCreateLocalServer"
+    },
+    {
+      "ordinal": 458,
+      "names": [
+        "SHELL32_SHCreateShellFolderView"
+      ],
+      "target": "shell32.SHELL32_SHCreateShellFolderView"
+    },
+    {
+      "ordinal": 459,
+      "names": [
+        "SHELL32_SHDuplicateEncryptionInfoFile"
+      ],
+      "target": "shell32.SHELL32_SHDuplicateEncryptionInfoFile"
+    },
+    {
+      "ordinal": 460,
+      "names": [
+        "SHELL32_SHEncryptFile"
+      ],
+      "target": "shell32.SHELL32_SHEncryptFile"
+    },
+    {
+      "ordinal": 461,
+      "names": [
+        "SHELL32_SHFormatDriveAsync"
+      ],
+      "target": "shell32.SHELL32_SHFormatDriveAsync"
+    },
+    {
+      "ordinal": 462,
+      "names": [
+        "SHELL32_SHGetThreadUndoManager"
+      ],
+      "target": "shell32.SHELL32_SHGetThreadUndoManager"
+    },
+    {
+      "ordinal": 463,
+      "names": [
+        "SHELL32_SHGetUserNameW"
+      ],
+      "target": "shell32.SHELL32_SHGetUserNameW"
+    },
+    {
+      "ordinal": 464,
+      "names": [
+        "SHELL32_SHIsVirtualDevice"
+      ],
+      "target": "shell32.SHELL32_SHIsVirtualDevice"
+    },
+    {
+      "ordinal": 465,
+      "names": [
+        "SHELL32_SHLaunchPropSheet"
+      ],
+      "target": "shell32.SHELL32_SHLaunchPropSheet"
+    },
+    {
+      "ordinal": 466,
+      "names": [
+        "SHELL32_SHLogILFromFSIL"
+      ],
+      "target": "shell32.SHELL32_SHLogILFromFSIL"
+    },
+    {
+      "ordinal": 467,
+      "names": [
+        "SHELL32_SHOpenWithDialog"
+      ],
+      "target": "shell32.SHELL32_SHOpenWithDialog"
+    },
+    {
+      "ordinal": 468,
+      "names": [
+        "SHELL32_SHStartNetConnectionDialogW"
+      ],
+      "target": "shell32.SHELL32_SHStartNetConnectionDialogW"
+    },
+    {
+      "ordinal": 469,
+      "names": [
+        "SHELL32_SHUICommandFromGUID"
+      ],
+      "target": "shell32.SHELL32_SHUICommandFromGUID"
+    },
+    {
+      "ordinal": 470,
+      "names": [
+        "SHELL32_SendToMenu_InvokeTargetedCommand"
+      ],
+      "target": "shell32.SHELL32_SendToMenu_InvokeTargetedCommand"
+    },
+    {
+      "ordinal": 471,
+      "names": [
+        "SHELL32_SendToMenu_VerifyTargetedCommand"
+      ],
+      "target": "shell32.SHELL32_SendToMenu_VerifyTargetedCommand"
+    },
+    {
+      "ordinal": 472,
+      "names": [
+        "SHELL32_ShowHideIconOnlyOnDesktop"
+      ],
+      "target": "shell32.SHELL32_ShowHideIconOnlyOnDesktop"
+    },
+    {
+      "ordinal": 473,
+      "names": [
+        "SHELL32_SimpleRatingToFilterCondition"
+      ],
+      "target": "shell32.SHELL32_SimpleRatingToFilterCondition"
+    },
+    {
+      "ordinal": 474,
+      "names": [
+        "SHELL32_StampIconForFile"
+      ],
+      "target": "shell32.SHELL32_StampIconForFile"
+    },
+    {
+      "ordinal": 475,
+      "names": [
+        "SHELL32_SuspendUndo"
+      ],
+      "target": "shell32.SHELL32_SuspendUndo"
+    },
+    {
+      "ordinal": 476,
+      "names": [
+        "SHELL32_TryVirtualDiscImageDriveEject"
+      ],
+      "target": "shell32.SHELL32_TryVirtualDiscImageDriveEject"
+    },
+    {
+      "ordinal": 477,
+      "names": [
+        "SHELL32_VerifySaferTrust"
+      ],
+      "target": "shell32.SHELL32_VerifySaferTrust"
+    },
+    {
+      "ordinal": 478,
+      "names": [
+        "SHEmptyRecycleBinA"
+      ],
+      "target": "shell32.SHEmptyRecycleBinA"
+    },
+    {
+      "ordinal": 479,
+      "names": [
+        "SHEmptyRecycleBinW"
+      ],
+      "target": "shell32.SHEmptyRecycleBinW"
+    },
+    {
+      "ordinal": 480,
+      "names": [
+        "SHEnableServiceObject"
+      ],
+      "target": "shell32.SHEnableServiceObject"
+    },
+    {
+      "ordinal": 481,
+      "names": [
+        "SHEnumerateUnreadMailAccountsW"
+      ],
+      "target": "shell32.SHEnumerateUnreadMailAccountsW"
+    },
+    {
+      "ordinal": 482,
+      "names": [
+        "SHEvaluateSystemCommandTemplate"
+      ],
+      "target": "shell32.SHEvaluateSystemCommandTemplate"
+    },
+    {
+      "ordinal": 483,
+      "names": [
+        "SHExecuteErrorMessageBox"
+      ],
+      "target": "shell32.SHExecuteErrorMessageBox"
+    },
+    {
+      "ordinal": 484,
+      "names": [
+        "SHExtractIconsW"
+      ],
+      "target": "shell32.SHExtractIconsW"
+    },
+    {
+      "ordinal": 485,
+      "names": [
+        "SHFileOperation"
+      ],
+      "target": "shell32.SHFileOperation"
+    },
+    {
+      "ordinal": 486,
+      "names": [
+        "SHFileOperationA"
+      ],
+      "target": "shell32.SHFileOperationA"
+    },
+    {
+      "ordinal": 487,
+      "names": [
+        "SHFileOperationW"
+      ],
+      "target": "shell32.SHFileOperationW"
+    },
+    {
+      "ordinal": 488,
+      "names": [
+        "SHFormatDrive"
+      ],
+      "target": "shell32.SHFormatDrive"
+    },
+    {
+      "ordinal": 489,
+      "names": [
+        "SHFreeNameMappings"
+      ],
+      "target": "shell32.SHFreeNameMappings"
+    },
+    {
+      "ordinal": 490,
+      "names": [
+        "SHGetDataFromIDListA"
+      ],
+      "target": "shell32.SHGetDataFromIDListA"
+    },
+    {
+      "ordinal": 491,
+      "names": [
+        "SHGetDataFromIDListW"
+      ],
+      "target": "shell32.SHGetDataFromIDListW"
+    },
+    {
+      "ordinal": 492,
+      "names": [
+        "SHGetDesktopFolder"
+      ],
+      "target": "_CompatSHGetDesktopFolder@4"
+    },
+    {
+      "ordinal": 493,
+      "names": [
+        "SHGetDiskFreeSpaceA"
+      ],
+      "target": "shell32.SHGetDiskFreeSpaceA"
+    },
+    {
+      "ordinal": 494,
+      "names": [
+        "SHGetDiskFreeSpaceExA"
+      ],
+      "target": "shell32.SHGetDiskFreeSpaceExA"
+    },
+    {
+      "ordinal": 495,
+      "names": [
+        "SHGetDiskFreeSpaceExW"
+      ],
+      "target": "shell32.SHGetDiskFreeSpaceExW"
+    },
+    {
+      "ordinal": 496,
+      "names": [
+        "SHGetDriveMedia"
+      ],
+      "target": "shell32.SHGetDriveMedia"
+    },
+    {
+      "ordinal": 497,
+      "names": [
+        "SHGetFileInfo"
+      ],
+      "target": "shell32.SHGetFileInfo"
+    },
+    {
+      "ordinal": 498,
+      "names": [
+        "SHGetFileInfoA"
+      ],
+      "target": "shell32.SHGetFileInfoA"
+    },
+    {
+      "ordinal": 499,
+      "names": [
+        "SHGetFileInfoW"
+      ],
+      "target": "shell32.SHGetFileInfoW"
+    },
+    {
+      "ordinal": 500,
+      "names": [
+        "SHGetFolderLocation"
+      ],
+      "target": "shell32.SHGetFolderLocation"
+    },
+    {
+      "ordinal": 501,
+      "names": [
+        "SHGetFolderPathA"
+      ],
+      "target": "shell32.SHGetFolderPathA"
+    },
+    {
+      "ordinal": 502,
+      "names": [
+        "SHGetFolderPathAndSubDirA"
+      ],
+      "target": "shell32.SHGetFolderPathAndSubDirA"
+    },
+    {
+      "ordinal": 503,
+      "names": [
+        "SHGetFolderPathAndSubDirW"
+      ],
+      "target": "shell32.SHGetFolderPathAndSubDirW"
+    },
+    {
+      "ordinal": 504,
+      "names": [
+        "SHGetFolderPathEx"
+      ],
+      "target": "shell32.SHGetFolderPathEx"
+    },
+    {
+      "ordinal": 505,
+      "names": [
+        "SHGetFolderPathW"
+      ],
+      "target": "shell32.SHGetFolderPathW"
+    },
+    {
+      "ordinal": 506,
+      "names": [
+        "SHGetIDListFromObject"
+      ],
+      "target": "shell32.SHGetIDListFromObject"
+    },
+    {
+      "ordinal": 507,
+      "names": [
+        "SHGetIconOverlayIndexA"
+      ],
+      "target": "shell32.SHGetIconOverlayIndexA"
+    },
+    {
+      "ordinal": 508,
+      "names": [
+        "SHGetIconOverlayIndexW"
+      ],
+      "target": "shell32.SHGetIconOverlayIndexW"
+    },
+    {
+      "ordinal": 509,
+      "names": [
+        "SHGetInstanceExplorer"
+      ],
+      "target": "shell32.SHGetInstanceExplorer"
+    },
+    {
+      "ordinal": 510,
+      "names": [
+        "SHGetItemFromDataObject"
+      ],
+      "target": "shell32.SHGetItemFromDataObject"
+    },
+    {
+      "ordinal": 511,
+      "names": [
+        "SHGetItemFromObject"
+      ],
+      "target": "shell32.SHGetItemFromObject"
+    },
+    {
+      "ordinal": 512,
+      "names": [
+        "SHGetKnownFolderIDList"
+      ],
+      "target": "shell32.SHGetKnownFolderIDList"
+    },
+    {
+      "ordinal": 513,
+      "names": [
+        "SHGetKnownFolderItem"
+      ],
+      "target": "shell32.SHGetKnownFolderItem"
+    },
+    {
+      "ordinal": 514,
+      "names": [
+        "SHGetKnownFolderPath"
+      ],
+      "target": "shell32.SHGetKnownFolderPath"
+    },
+    {
+      "ordinal": 515,
+      "names": [
+        "SHGetLocalizedName"
+      ],
+      "target": "shell32.SHGetLocalizedName"
+    },
+    {
+      "ordinal": 516,
+      "names": [
+        "SHGetMalloc"
+      ],
+      "target": "shell32.SHGetMalloc"
+    },
+    {
+      "ordinal": 517,
+      "names": [
+        "SHGetNameFromIDList"
+      ],
+      "target": "shell32.SHGetNameFromIDList"
+    },
+    {
+      "ordinal": 518,
+      "names": [
+        "SHGetNewLinkInfo"
+      ],
+      "target": "shell32.SHGetNewLinkInfo"
+    },
+    {
+      "ordinal": 519,
+      "names": [
+        "SHGetPathFromIDList"
+      ],
+      "target": "shell32.SHGetPathFromIDList"
+    },
+    {
+      "ordinal": 520,
+      "names": [],
+      "target": "shell32.#520"
+    },
+    {
+      "ordinal": 521,
+      "names": [],
+      "target": "shell32.#521"
+    },
+    {
+      "ordinal": 522,
+      "names": [],
+      "target": "shell32.#522"
+    },
+    {
+      "ordinal": 523,
+      "names": [],
+      "target": "shell32.#523"
+    },
+    {
+      "ordinal": 524,
+      "names": [
+        "RealDriveType"
+      ],
+      "target": "shell32.RealDriveType"
+    },
+    {
+      "ordinal": 525,
+      "names": [],
+      "target": "shell32.#525"
+    },
+    {
+      "ordinal": 526,
+      "names": [
+        "SHFlushSFCache"
+      ],
+      "target": "shell32.SHFlushSFCache"
+    },
+    {
+      "ordinal": 527,
+      "names": [
+        "SHGetPathFromIDListA"
+      ],
+      "target": "shell32.SHGetPathFromIDListA"
+    },
+    {
+      "ordinal": 528,
+      "names": [
+        "SHGetPathFromIDListEx"
+      ],
+      "target": "shell32.SHGetPathFromIDListEx"
+    },
+    {
+      "ordinal": 529,
+      "names": [
+        "SHGetPathFromIDListW"
+      ],
+      "target": "shell32.SHGetPathFromIDListW"
+    },
+    {
+      "ordinal": 530,
+      "names": [
+        "SHGetPropertyStoreForWindow"
+      ],
+      "target": "shell32.SHGetPropertyStoreForWindow"
+    },
+    {
+      "ordinal": 531,
+      "names": [
+        "SHGetPropertyStoreFromIDList"
+      ],
+      "target": "shell32.SHGetPropertyStoreFromIDList"
+    },
+    {
+      "ordinal": 532,
+      "names": [
+        "SHGetPropertyStoreFromParsingName"
+      ],
+      "target": "shell32.SHGetPropertyStoreFromParsingName"
+    },
+    {
+      "ordinal": 533,
+      "names": [
+        "SHGetSettings"
+      ],
+      "target": "shell32.SHGetSettings"
+    },
+    {
+      "ordinal": 534,
+      "names": [
+        "SHGetSpecialFolderLocation"
+      ],
+      "target": "shell32.SHGetSpecialFolderLocation"
+    },
+    {
+      "ordinal": 535,
+      "names": [
+        "SHGetSpecialFolderPathA"
+      ],
+      "target": "shell32.SHGetSpecialFolderPathA"
+    },
+    {
+      "ordinal": 536,
+      "names": [
+        "SHGetSpecialFolderPathW"
+      ],
+      "target": "shell32.SHGetSpecialFolderPathW"
+    },
+    {
+      "ordinal": 537,
+      "names": [
+        "SHGetStockIconInfo"
+      ],
+      "target": "shell32.SHGetStockIconInfo"
+    },
+    {
+      "ordinal": 538,
+      "names": [
+        "SHGetTemporaryPropertyForItem"
+      ],
+      "target": "shell32.SHGetTemporaryPropertyForItem"
+    },
+    {
+      "ordinal": 539,
+      "names": [
+        "SHGetUnreadMailCountW"
+      ],
+      "target": "shell32.SHGetUnreadMailCountW"
+    },
+    {
+      "ordinal": 540,
+      "names": [
+        "SHInvokePrinterCommandA"
+      ],
+      "target": "shell32.SHInvokePrinterCommandA"
+    },
+    {
+      "ordinal": 541,
+      "names": [
+        "SHInvokePrinterCommandW"
+      ],
+      "target": "shell32.SHInvokePrinterCommandW"
+    },
+    {
+      "ordinal": 542,
+      "names": [
+        "SHIsFileAvailableOffline"
+      ],
+      "target": "shell32.SHIsFileAvailableOffline"
+    },
+    {
+      "ordinal": 543,
+      "names": [
+        "SHLoadInProc"
+      ],
+      "target": "shell32.SHLoadInProc"
+    },
+    {
+      "ordinal": 544,
+      "names": [
+        "SHLoadNonloadedIconOverlayIdentifiers"
+      ],
+      "target": "shell32.SHLoadNonloadedIconOverlayIdentifiers"
+    },
+    {
+      "ordinal": 545,
+      "names": [
+        "SHOpenFolderAndSelectItems"
+      ],
+      "target": "shell32.SHOpenFolderAndSelectItems"
+    },
+    {
+      "ordinal": 546,
+      "names": [
+        "SHOpenWithDialog"
+      ],
+      "target": "shell32.SHOpenWithDialog"
+    },
+    {
+      "ordinal": 547,
+      "names": [
+        "SHParseDisplayName"
+      ],
+      "target": "shell32.SHParseDisplayName"
+    },
+    {
+      "ordinal": 548,
+      "names": [
+        "SHPathPrepareForWriteA"
+      ],
+      "target": "shell32.SHPathPrepareForWriteA"
+    },
+    {
+      "ordinal": 549,
+      "names": [
+        "SHPathPrepareForWriteW"
+      ],
+      "target": "shell32.SHPathPrepareForWriteW"
+    },
+    {
+      "ordinal": 550,
+      "names": [
+        "SHQueryRecycleBinA"
+      ],
+      "target": "shell32.SHQueryRecycleBinA"
+    },
+    {
+      "ordinal": 551,
+      "names": [
+        "SHQueryRecycleBinW"
+      ],
+      "target": "shell32.SHQueryRecycleBinW"
+    },
+    {
+      "ordinal": 552,
+      "names": [
+        "SHQueryUserNotificationState"
+      ],
+      "target": "shell32.SHQueryUserNotificationState"
+    },
+    {
+      "ordinal": 553,
+      "names": [
+        "SHRemoveLocalizedName"
+      ],
+      "target": "shell32.SHRemoveLocalizedName"
+    },
+    {
+      "ordinal": 554,
+      "names": [
+        "SHResolveLibrary"
+      ],
+      "target": "shell32.SHResolveLibrary"
+    },
+    {
+      "ordinal": 555,
+      "names": [
+        "SHSetDefaultProperties"
+      ],
+      "target": "shell32.SHSetDefaultProperties"
+    },
+    {
+      "ordinal": 556,
+      "names": [
+        "SHSetKnownFolderPath"
+      ],
+      "target": "shell32.SHSetKnownFolderPath"
+    },
+    {
+      "ordinal": 557,
+      "names": [
+        "SHSetLocalizedName"
+      ],
+      "target": "shell32.SHSetLocalizedName"
+    },
+    {
+      "ordinal": 558,
+      "names": [
+        "SHSetTemporaryPropertyForItem"
+      ],
+      "target": "shell32.SHSetTemporaryPropertyForItem"
+    },
+    {
+      "ordinal": 559,
+      "names": [
+        "SHSetUnreadMailCountW"
+      ],
+      "target": "shell32.SHSetUnreadMailCountW"
+    },
+    {
+      "ordinal": 560,
+      "names": [
+        "SHShowManageLibraryUI"
+      ],
+      "target": "shell32.SHShowManageLibraryUI"
+    },
+    {
+      "ordinal": 561,
+      "names": [
+        "SHUpdateRecycleBinIcon"
+      ],
+      "target": "shell32.SHUpdateRecycleBinIcon"
+    },
+    {
+      "ordinal": 562,
+      "names": [
+        "SetCurrentProcessExplicitAppUserModelID"
+      ],
+      "target": "shell32.SetCurrentProcessExplicitAppUserModelID"
+    },
+    {
+      "ordinal": 563,
+      "names": [
+        "SheChangeDirA"
+      ],
+      "target": "shell32.SheChangeDirA"
+    },
+    {
+      "ordinal": 564,
+      "names": [
+        "SheChangeDirExW"
+      ],
+      "target": "shell32.SheChangeDirExW"
+    },
+    {
+      "ordinal": 565,
+      "names": [
+        "SheGetDirA"
+      ],
+      "target": "shell32.SheGetDirA"
+    },
+    {
+      "ordinal": 566,
+      "names": [
+        "SheSetCurDrive"
+      ],
+      "target": "shell32.SheSetCurDrive"
+    },
+    {
+      "ordinal": 567,
+      "names": [
+        "ShellAboutA"
+      ],
+      "target": "shell32.ShellAboutA"
+    },
+    {
+      "ordinal": 568,
+      "names": [
+        "ShellAboutW"
+      ],
+      "target": "shell32.ShellAboutW"
+    },
+    {
+      "ordinal": 569,
+      "names": [
+        "ShellExec_RunDLL"
+      ],
+      "target": "shell32.ShellExec_RunDLL"
+    },
+    {
+      "ordinal": 570,
+      "names": [
+        "ShellExec_RunDLLA"
+      ],
+      "target": "shell32.ShellExec_RunDLLA"
+    },
+    {
+      "ordinal": 571,
+      "names": [
+        "ShellExec_RunDLLW"
+      ],
+      "target": "shell32.ShellExec_RunDLLW"
+    },
+    {
+      "ordinal": 572,
+      "names": [
+        "ShellExecuteA"
+      ],
+      "target": "shell32.ShellExecuteA"
+    },
+    {
+      "ordinal": 573,
+      "names": [
+        "ShellExecuteEx"
+      ],
+      "target": "shell32.ShellExecuteEx"
+    },
+    {
+      "ordinal": 574,
+      "names": [
+        "ShellExecuteExA"
+      ],
+      "target": "shell32.ShellExecuteExA"
+    },
+    {
+      "ordinal": 575,
+      "names": [
+        "ShellExecuteExW"
+      ],
+      "target": "shell32.ShellExecuteExW"
+    },
+    {
+      "ordinal": 576,
+      "names": [
+        "ShellExecuteW"
+      ],
+      "target": "shell32.ShellExecuteW"
+    },
+    {
+      "ordinal": 577,
+      "names": [
+        "ShellHookProc"
+      ],
+      "target": "shell32.ShellHookProc"
+    },
+    {
+      "ordinal": 578,
+      "names": [
+        "Shell_GetCachedImageIndexA"
+      ],
+      "target": "shell32.Shell_GetCachedImageIndexA"
+    },
+    {
+      "ordinal": 579,
+      "names": [
+        "Shell_GetCachedImageIndexW"
+      ],
+      "target": "shell32.Shell_GetCachedImageIndexW"
+    },
+    {
+      "ordinal": 580,
+      "names": [
+        "Shell_NotifyIcon"
+      ],
+      "target": "shell32.Shell_NotifyIcon"
+    },
+    {
+      "ordinal": 581,
+      "names": [
+        "Shell_NotifyIconA"
+      ],
+      "target": "shell32.Shell_NotifyIconA"
+    },
+    {
+      "ordinal": 582,
+      "names": [
+        "Shell_NotifyIconGetRect"
+      ],
+      "target": "shell32.Shell_NotifyIconGetRect"
+    },
+    {
+      "ordinal": 583,
+      "names": [
+        "Shell_NotifyIconW"
+      ],
+      "target": "shell32.Shell_NotifyIconW"
+    },
+    {
+      "ordinal": 584,
+      "names": [
+        "StateRepoNewMenuCache_EnsureCacheAsync"
+      ],
+      "target": "shell32.StateRepoNewMenuCache_EnsureCacheAsync"
+    },
+    {
+      "ordinal": 585,
+      "names": [
+        "StateRepoNewMenuCache_RebuildCacheAsync"
+      ],
+      "target": "shell32.StateRepoNewMenuCache_RebuildCacheAsync"
+    },
+    {
+      "ordinal": 586,
+      "names": [
+        "StrChrA"
+      ],
+      "target": "shell32.StrChrA"
+    },
+    {
+      "ordinal": 587,
+      "names": [
+        "StrChrIA"
+      ],
+      "target": "shell32.StrChrIA"
+    },
+    {
+      "ordinal": 588,
+      "names": [
+        "StrChrIW"
+      ],
+      "target": "shell32.StrChrIW"
+    },
+    {
+      "ordinal": 589,
+      "names": [
+        "StrChrW"
+      ],
+      "target": "shell32.StrChrW"
+    },
+    {
+      "ordinal": 590,
+      "names": [
+        "StrCmpNA"
+      ],
+      "target": "shell32.StrCmpNA"
+    },
+    {
+      "ordinal": 591,
+      "names": [
+        "StrCmpNIA"
+      ],
+      "target": "shell32.StrCmpNIA"
+    },
+    {
+      "ordinal": 592,
+      "names": [
+        "StrCmpNIW"
+      ],
+      "target": "shell32.StrCmpNIW"
+    },
+    {
+      "ordinal": 593,
+      "names": [
+        "StrCmpNW"
+      ],
+      "target": "shell32.StrCmpNW"
+    },
+    {
+      "ordinal": 594,
+      "names": [
+        "StrNCmpA"
+      ],
+      "target": "shell32.StrNCmpA"
+    },
+    {
+      "ordinal": 595,
+      "names": [
+        "StrNCmpIA"
+      ],
+      "target": "shell32.StrNCmpIA"
+    },
+    {
+      "ordinal": 596,
+      "names": [
+        "StrNCmpIW"
+      ],
+      "target": "shell32.StrNCmpIW"
+    },
+    {
+      "ordinal": 597,
+      "names": [
+        "StrNCmpW"
+      ],
+      "target": "shell32.StrNCmpW"
+    },
+    {
+      "ordinal": 598,
+      "names": [
+        "StrRChrA"
+      ],
+      "target": "shell32.StrRChrA"
+    },
+    {
+      "ordinal": 599,
+      "names": [
+        "StrRChrIA"
+      ],
+      "target": "shell32.StrRChrIA"
+    },
+    {
+      "ordinal": 600,
+      "names": [
+        "StrRChrIW"
+      ],
+      "target": "shell32.StrRChrIW"
+    },
+    {
+      "ordinal": 601,
+      "names": [
+        "StrRChrW"
+      ],
+      "target": "shell32.StrRChrW"
+    },
+    {
+      "ordinal": 602,
+      "names": [
+        "StrRStrA"
+      ],
+      "target": "shell32.StrRStrA"
+    },
+    {
+      "ordinal": 603,
+      "names": [
+        "StrRStrIA"
+      ],
+      "target": "shell32.StrRStrIA"
+    },
+    {
+      "ordinal": 604,
+      "names": [
+        "StrRStrIW"
+      ],
+      "target": "shell32.StrRStrIW"
+    },
+    {
+      "ordinal": 605,
+      "names": [
+        "StrRStrW"
+      ],
+      "target": "shell32.StrRStrW"
+    },
+    {
+      "ordinal": 606,
+      "names": [
+        "StrStrA"
+      ],
+      "target": "shell32.StrStrA"
+    },
+    {
+      "ordinal": 607,
+      "names": [
+        "StrStrIA"
+      ],
+      "target": "shell32.StrStrIA"
+    },
+    {
+      "ordinal": 608,
+      "names": [
+        "StrStrIW"
+      ],
+      "target": "shell32.StrStrIW"
+    },
+    {
+      "ordinal": 609,
+      "names": [
+        "StrStrW"
+      ],
+      "target": "shell32.StrStrW"
+    },
+    {
+      "ordinal": 610,
+      "names": [
+        "UsersLibrariesFolderUI_CreateInstance"
+      ],
+      "target": "shell32.UsersLibrariesFolderUI_CreateInstance"
+    },
+    {
+      "ordinal": 611,
+      "names": [
+        "WOWShellExecute"
+      ],
+      "target": "shell32.WOWShellExecute"
+    },
+    {
+      "ordinal": 612,
+      "names": [
+        "WaitForExplorerRestartW"
+      ],
+      "target": "shell32.WaitForExplorerRestartW"
+    },
+    {
+      "ordinal": 640,
+      "names": [],
+      "target": "shell32.#640"
+    },
+    {
+      "ordinal": 641,
+      "names": [],
+      "target": "shell32.#641"
+    },
+    {
+      "ordinal": 643,
+      "names": [],
+      "target": "shell32.#643"
+    },
+    {
+      "ordinal": 644,
+      "names": [
+        "SHChangeNotification_Lock"
+      ],
+      "target": "shell32.SHChangeNotification_Lock"
+    },
+    {
+      "ordinal": 645,
+      "names": [
+        "SHChangeNotification_Unlock"
+      ],
+      "target": "shell32.SHChangeNotification_Unlock"
+    },
+    {
+      "ordinal": 646,
+      "names": [],
+      "target": "shell32.#646"
+    },
+    {
+      "ordinal": 648,
+      "names": [],
+      "target": "shell32.#648"
+    },
+    {
+      "ordinal": 650,
+      "names": [],
+      "target": "shell32.#650"
+    },
+    {
+      "ordinal": 651,
+      "names": [],
+      "target": "shell32.#651"
+    },
+    {
+      "ordinal": 652,
+      "names": [
+        "WriteCabinetState"
+      ],
+      "target": "shell32.WriteCabinetState"
+    },
+    {
+      "ordinal": 653,
+      "names": [],
+      "target": "shell32.#653"
+    },
+    {
+      "ordinal": 654,
+      "names": [
+        "ReadCabinetState"
+      ],
+      "target": "shell32.ReadCabinetState"
+    },
+    {
+      "ordinal": 660,
+      "names": [],
+      "target": "shell32.#660"
+    },
+    {
+      "ordinal": 680,
+      "names": [
+        "IsUserAnAdmin"
+      ],
+      "target": "shell32.IsUserAnAdmin"
+    },
+    {
+      "ordinal": 681,
+      "names": [],
+      "target": "shell32.#681"
+    },
+    {
+      "ordinal": 682,
+      "names": [
+        "StgMakeUniqueName"
+      ],
+      "target": "shell32.StgMakeUniqueName"
+    },
+    {
+      "ordinal": 683,
+      "names": [],
+      "target": "shell32.#683"
+    },
+    {
+      "ordinal": 684,
+      "names": [],
+      "target": "shell32.#684"
+    },
+    {
+      "ordinal": 685,
+      "names": [
+        "SHPropStgCreate"
+      ],
+      "target": "shell32.SHPropStgCreate"
+    },
+    {
+      "ordinal": 688,
+      "names": [
+        "SHPropStgReadMultiple"
+      ],
+      "target": "shell32.SHPropStgReadMultiple"
+    },
+    {
+      "ordinal": 689,
+      "names": [
+        "SHPropStgWriteMultiple"
+      ],
+      "target": "shell32.SHPropStgWriteMultiple"
+    },
+    {
+      "ordinal": 690,
+      "names": [],
+      "target": "shell32.#690"
+    },
+    {
+      "ordinal": 691,
+      "names": [],
+      "target": "shell32.#691"
+    },
+    {
+      "ordinal": 700,
+      "names": [],
+      "target": "shell32.#700"
+    },
+    {
+      "ordinal": 701,
+      "names": [
+        "CDefFolderMenu_Create2"
+      ],
+      "target": "shell32.CDefFolderMenu_Create2"
+    },
+    {
+      "ordinal": 702,
+      "names": [],
+      "target": "shell32.#702"
+    },
+    {
+      "ordinal": 703,
+      "names": [],
+      "target": "shell32.#703"
+    },
+    {
+      "ordinal": 704,
+      "names": [],
+      "target": "shell32.#704"
+    },
+    {
+      "ordinal": 707,
+      "names": [],
+      "target": "shell32.#707"
+    },
+    {
+      "ordinal": 708,
+      "names": [],
+      "target": "shell32.#708"
+    },
+    {
+      "ordinal": 709,
+      "names": [
+        "SHGetSetFolderCustomSettings"
+      ],
+      "target": "shell32.SHGetSetFolderCustomSettings"
+    },
+    {
+      "ordinal": 711,
+      "names": [],
+      "target": "shell32.#711"
+    },
+    {
+      "ordinal": 712,
+      "names": [],
+      "target": "shell32.#712"
+    },
+    {
+      "ordinal": 713,
+      "names": [],
+      "target": "shell32.#713"
+    },
+    {
+      "ordinal": 714,
+      "names": [],
+      "target": "shell32.#714"
+    },
+    {
+      "ordinal": 715,
+      "names": [],
+      "target": "shell32.#715"
+    },
+    {
+      "ordinal": 716,
+      "names": [
+        "SHMultiFileProperties"
+      ],
+      "target": "shell32.SHMultiFileProperties"
+    },
+    {
+      "ordinal": 719,
+      "names": [],
+      "target": "shell32.#719"
+    },
+    {
+      "ordinal": 720,
+      "names": [],
+      "target": "shell32.#720"
+    },
+    {
+      "ordinal": 721,
+      "names": [],
+      "target": "shell32.#721"
+    },
+    {
+      "ordinal": 722,
+      "names": [],
+      "target": "shell32.#722"
+    },
+    {
+      "ordinal": 723,
+      "names": [],
+      "target": "shell32.#723"
+    },
+    {
+      "ordinal": 724,
+      "names": [],
+      "target": "shell32.#724"
+    },
+    {
+      "ordinal": 725,
+      "names": [],
+      "target": "shell32.#725"
+    },
+    {
+      "ordinal": 726,
+      "names": [],
+      "target": "shell32.#726"
+    },
+    {
+      "ordinal": 727,
+      "names": [
+        "SHGetImageList"
+      ],
+      "target": "shell32.SHGetImageList"
+    },
+    {
+      "ordinal": 730,
+      "names": [
+        "RestartDialogEx"
+      ],
+      "target": "shell32.RestartDialogEx"
+    },
+    {
+      "ordinal": 731,
+      "names": [],
+      "target": "shell32.#731"
+    },
+    {
+      "ordinal": 732,
+      "names": [],
+      "target": "shell32.#732"
+    },
+    {
+      "ordinal": 733,
+      "names": [],
+      "target": "shell32.#733"
+    },
+    {
+      "ordinal": 740,
+      "names": [],
+      "target": "shell32.#740"
+    },
+    {
+      "ordinal": 743,
+      "names": [
+        "SHCreateFileExtractIconW"
+      ],
+      "target": "shell32.SHCreateFileExtractIconW"
+    },
+    {
+      "ordinal": 744,
+      "names": [],
+      "target": "shell32.#744"
+    },
+    {
+      "ordinal": 745,
+      "names": [],
+      "target": "shell32.#745"
+    },
+    {
+      "ordinal": 747,
+      "names": [
+        "SHLimitInputEdit"
+      ],
+      "target": "shell32.SHLimitInputEdit"
+    },
+    {
+      "ordinal": 748,
+      "names": [],
+      "target": "shell32.#748"
+    },
+    {
+      "ordinal": 749,
+      "names": [],
+      "target": "shell32.#749"
+    },
+    {
+      "ordinal": 750,
+      "names": [
+        "SHGetAttributesFromDataObject"
+      ],
+      "target": "shell32.SHGetAttributesFromDataObject"
+    },
+    {
+      "ordinal": 751,
+      "names": [],
+      "target": "shell32.#751"
+    },
+    {
+      "ordinal": 752,
+      "names": [],
+      "target": "shell32.#752"
+    },
+    {
+      "ordinal": 753,
+      "names": [],
+      "target": "shell32.#753"
+    },
+    {
+      "ordinal": 754,
+      "names": [],
+      "target": "shell32.#754"
+    },
+    {
+      "ordinal": 755,
+      "names": [],
+      "target": "shell32.#755"
+    },
+    {
+      "ordinal": 756,
+      "names": [],
+      "target": "shell32.#756"
+    },
+    {
+      "ordinal": 757,
+      "names": [],
+      "target": "shell32.#757"
+    },
+    {
+      "ordinal": 758,
+      "names": [],
+      "target": "shell32.#758"
+    },
+    {
+      "ordinal": 759,
+      "names": [],
+      "target": "shell32.#759"
+    },
+    {
+      "ordinal": 760,
+      "names": [],
+      "target": "shell32.#760"
+    },
+    {
+      "ordinal": 761,
+      "names": [],
+      "target": "shell32.#761"
+    },
+    {
+      "ordinal": 762,
+      "names": [],
+      "target": "shell32.#762"
+    },
+    {
+      "ordinal": 763,
+      "names": [],
+      "target": "shell32.#763"
+    },
+    {
+      "ordinal": 764,
+      "names": [],
+      "target": "shell32.#764"
+    },
+    {
+      "ordinal": 765,
+      "names": [],
+      "target": "shell32.#765"
+    },
+    {
+      "ordinal": 766,
+      "names": [],
+      "target": "shell32.#766"
+    },
+    {
+      "ordinal": 767,
+      "names": [],
+      "target": "shell32.#767"
+    },
+    {
+      "ordinal": 777,
+      "names": [],
+      "target": "shell32.#777"
+    },
+    {
+      "ordinal": 778,
+      "names": [],
+      "target": "shell32.#778"
+    },
+    {
+      "ordinal": 779,
+      "names": [],
+      "target": "shell32.#779"
+    },
+    {
+      "ordinal": 781,
+      "names": [],
+      "target": "shell32.#781"
+    },
+    {
+      "ordinal": 782,
+      "names": [],
+      "target": "shell32.#782"
+    },
+    {
+      "ordinal": 786,
+      "names": [],
+      "target": "shell32.#786"
+    },
+    {
+      "ordinal": 787,
+      "names": [],
+      "target": "shell32.#787"
+    },
+    {
+      "ordinal": 788,
+      "names": [],
+      "target": "shell32.#788"
+    },
+    {
+      "ordinal": 789,
+      "names": [],
+      "target": "shell32.#789"
+    },
+    {
+      "ordinal": 790,
+      "names": [],
+      "target": "shell32.#790"
+    },
+    {
+      "ordinal": 791,
+      "names": [],
+      "target": "shell32.#791"
+    },
+    {
+      "ordinal": 792,
+      "names": [],
+      "target": "shell32.#792"
+    },
+    {
+      "ordinal": 810,
+      "names": [],
+      "target": "shell32.#810"
+    },
+    {
+      "ordinal": 811,
+      "names": [],
+      "target": "shell32.#811"
+    },
+    {
+      "ordinal": 812,
+      "names": [],
+      "target": "shell32.#812"
+    },
+    {
+      "ordinal": 813,
+      "names": [],
+      "target": "shell32.#813"
+    },
+    {
+      "ordinal": 814,
+      "names": [],
+      "target": "shell32.#814"
+    },
+    {
+      "ordinal": 815,
+      "names": [],
+      "target": "shell32.#815"
+    },
+    {
+      "ordinal": 816,
+      "names": [],
+      "target": "shell32.#816"
+    },
+    {
+      "ordinal": 817,
+      "names": [],
+      "target": "shell32.#817"
+    },
+    {
+      "ordinal": 818,
+      "names": [],
+      "target": "shell32.#818"
+    },
+    {
+      "ordinal": 819,
+      "names": [],
+      "target": "shell32.#819"
+    },
+    {
+      "ordinal": 820,
+      "names": [],
+      "target": "shell32.#820"
+    },
+    {
+      "ordinal": 821,
+      "names": [],
+      "target": "shell32.#821"
+    },
+    {
+      "ordinal": 822,
+      "names": [],
+      "target": "shell32.#822"
+    },
+    {
+      "ordinal": 823,
+      "names": [],
+      "target": "shell32.#823"
+    },
+    {
+      "ordinal": 824,
+      "names": [],
+      "target": "shell32.#824"
+    },
+    {
+      "ordinal": 825,
+      "names": [],
+      "target": "shell32.#825"
+    },
+    {
+      "ordinal": 826,
+      "names": [],
+      "target": "shell32.#826"
+    },
+    {
+      "ordinal": 827,
+      "names": [],
+      "target": "shell32.#827"
+    },
+    {
+      "ordinal": 828,
+      "names": [],
+      "target": "shell32.#828"
+    },
+    {
+      "ordinal": 829,
+      "names": [],
+      "target": "shell32.#829"
+    },
+    {
+      "ordinal": 830,
+      "names": [],
+      "target": "shell32.#830"
+    },
+    {
+      "ordinal": 831,
+      "names": [],
+      "target": "shell32.#831"
+    },
+    {
+      "ordinal": 832,
+      "names": [],
+      "target": "shell32.#832"
+    },
+    {
+      "ordinal": 833,
+      "names": [],
+      "target": "shell32.#833"
+    },
+    {
+      "ordinal": 834,
+      "names": [],
+      "target": "shell32.#834"
+    },
+    {
+      "ordinal": 835,
+      "names": [],
+      "target": "shell32.#835"
+    },
+    {
+      "ordinal": 836,
+      "names": [],
+      "target": "shell32.#836"
+    },
+    {
+      "ordinal": 837,
+      "names": [],
+      "target": "shell32.#837"
+    },
+    {
+      "ordinal": 838,
+      "names": [],
+      "target": "shell32.#838"
+    },
+    {
+      "ordinal": 839,
+      "names": [],
+      "target": "shell32.#839"
+    },
+    {
+      "ordinal": 840,
+      "names": [],
+      "target": "shell32.#840"
+    },
+    {
+      "ordinal": 841,
+      "names": [],
+      "target": "shell32.#841"
+    },
+    {
+      "ordinal": 842,
+      "names": [],
+      "target": "shell32.#842"
+    },
+    {
+      "ordinal": 843,
+      "names": [],
+      "target": "shell32.#843"
+    },
+    {
+      "ordinal": 844,
+      "names": [],
+      "target": "shell32.#844"
+    },
+    {
+      "ordinal": 845,
+      "names": [],
+      "target": "shell32.#845"
+    },
+    {
+      "ordinal": 846,
+      "names": [
+        "ILLoadFromStreamEx"
+      ],
+      "target": "shell32.ILLoadFromStreamEx"
+    },
+    {
+      "ordinal": 847,
+      "names": [],
+      "target": "shell32.#847"
+    },
+    {
+      "ordinal": 848,
+      "names": [],
+      "target": "shell32.#848"
+    },
+    {
+      "ordinal": 849,
+      "names": [],
+      "target": "shell32.#849"
+    },
+    {
+      "ordinal": 850,
+      "names": [],
+      "target": "shell32.#850"
+    },
+    {
+      "ordinal": 851,
+      "names": [],
+      "target": "shell32.#851"
+    },
+    {
+      "ordinal": 852,
+      "names": [],
+      "target": "shell32.#852"
+    },
+    {
+      "ordinal": 853,
+      "names": [],
+      "target": "shell32.#853"
+    },
+    {
+      "ordinal": 854,
+      "names": [],
+      "target": "shell32.#854"
+    },
+    {
+      "ordinal": 856,
+      "names": [],
+      "target": "shell32.#856"
+    },
+    {
+      "ordinal": 857,
+      "names": [],
+      "target": "shell32.#857"
+    },
+    {
+      "ordinal": 858,
+      "names": [],
+      "target": "shell32.#858"
+    },
+    {
+      "ordinal": 859,
+      "names": [],
+      "target": "shell32.#859"
+    },
+    {
+      "ordinal": 860,
+      "names": [],
+      "target": "shell32.#860"
+    },
+    {
+      "ordinal": 861,
+      "names": [],
+      "target": "shell32.#861"
+    },
+    {
+      "ordinal": 862,
+      "names": [],
+      "target": "shell32.#862"
+    },
+    {
+      "ordinal": 863,
+      "names": [],
+      "target": "shell32.#863"
+    },
+    {
+      "ordinal": 864,
+      "names": [],
+      "target": "shell32.#864"
+    },
+    {
+      "ordinal": 865,
+      "names": [],
+      "target": "shell32.#865"
+    },
+    {
+      "ordinal": 866,
+      "names": [],
+      "target": "shell32.#866"
+    },
+    {
+      "ordinal": 867,
+      "names": [],
+      "target": "shell32.#867"
+    },
+    {
+      "ordinal": 868,
+      "names": [],
+      "target": "shell32.#868"
+    },
+    {
+      "ordinal": 869,
+      "names": [],
+      "target": "shell32.#869"
+    },
+    {
+      "ordinal": 870,
+      "names": [],
+      "target": "shell32.#870"
+    },
+    {
+      "ordinal": 871,
+      "names": [],
+      "target": "shell32.#871"
+    },
+    {
+      "ordinal": 872,
+      "names": [],
+      "target": "shell32.#872"
+    },
+    {
+      "ordinal": 873,
+      "names": [],
+      "target": "shell32.#873"
+    },
+    {
+      "ordinal": 874,
+      "names": [],
+      "target": "shell32.#874"
+    },
+    {
+      "ordinal": 875,
+      "names": [],
+      "target": "shell32.#875"
+    },
+    {
+      "ordinal": 876,
+      "names": [],
+      "target": "shell32.#876"
+    },
+    {
+      "ordinal": 877,
+      "names": [],
+      "target": "shell32.#877"
+    },
+    {
+      "ordinal": 878,
+      "names": [],
+      "target": "shell32.#878"
+    },
+    {
+      "ordinal": 880,
+      "names": [],
+      "target": "shell32.#880"
+    },
+    {
+      "ordinal": 881,
+      "names": [],
+      "target": "shell32.#881"
+    },
+    {
+      "ordinal": 882,
+      "names": [],
+      "target": "shell32.#882"
+    },
+    {
+      "ordinal": 883,
+      "names": [],
+      "target": "shell32.#883"
+    },
+    {
+      "ordinal": 884,
+      "names": [],
+      "target": "shell32.#884"
+    },
+    {
+      "ordinal": 885,
+      "names": [],
+      "target": "shell32.#885"
+    },
+    {
+      "ordinal": 886,
+      "names": [],
+      "target": "shell32.#886"
+    },
+    {
+      "ordinal": 887,
+      "names": [],
+      "target": "shell32.#887"
+    },
+    {
+      "ordinal": 888,
+      "names": [],
+      "target": "shell32.#888"
+    },
+    {
+      "ordinal": 889,
+      "names": [],
+      "target": "shell32.#889"
+    },
+    {
+      "ordinal": 890,
+      "names": [],
+      "target": "shell32.#890"
+    },
+    {
+      "ordinal": 891,
+      "names": [],
+      "target": "shell32.#891"
+    },
+    {
+      "ordinal": 892,
+      "names": [],
+      "target": "shell32.#892"
+    },
+    {
+      "ordinal": 893,
+      "names": [],
+      "target": "shell32.#893"
+    },
+    {
+      "ordinal": 894,
+      "names": [],
+      "target": "shell32.#894"
+    },
+    {
+      "ordinal": 895,
+      "names": [],
+      "target": "shell32.#895"
+    },
+    {
+      "ordinal": 896,
+      "names": [],
+      "target": "shell32.#896"
+    },
+    {
+      "ordinal": 897,
+      "names": [],
+      "target": "shell32.#897"
+    },
+    {
+      "ordinal": 898,
+      "names": [],
+      "target": "shell32.#898"
+    },
+    {
+      "ordinal": 899,
+      "names": [],
+      "target": "shell32.#899"
+    },
+    {
+      "ordinal": 900,
+      "names": [],
+      "target": "shell32.#900"
+    },
+    {
+      "ordinal": 901,
+      "names": [],
+      "target": "shell32.#901"
+    },
+    {
+      "ordinal": 902,
+      "names": [],
+      "target": "shell32.#902"
+    },
+    {
+      "ordinal": 903,
+      "names": [],
+      "target": "shell32.#903"
+    },
+    {
+      "ordinal": 904,
+      "names": [],
+      "target": "shell32.#904"
+    },
+    {
+      "ordinal": 905,
+      "names": [],
+      "target": "shell32.#905"
+    },
+    {
+      "ordinal": 906,
+      "names": [],
+      "target": "shell32.#906"
+    },
+    {
+      "ordinal": 907,
+      "names": [],
+      "target": "shell32.#907"
+    },
+    {
+      "ordinal": 909,
+      "names": [],
+      "target": "shell32.#909"
+    },
+    {
+      "ordinal": 910,
+      "names": [],
+      "target": "shell32.#910"
+    },
+    {
+      "ordinal": 911,
+      "names": [],
+      "target": "shell32.#911"
+    },
+    {
+      "ordinal": 912,
+      "names": [],
+      "target": "shell32.#912"
+    },
+    {
+      "ordinal": 913,
+      "names": [],
+      "target": "shell32.#913"
+    },
+    {
+      "ordinal": 914,
+      "names": [],
+      "target": "shell32.#914"
+    },
+    {
+      "ordinal": 915,
+      "names": [],
+      "target": "shell32.#915"
+    },
+    {
+      "ordinal": 916,
+      "names": [],
+      "target": "shell32.#916"
+    },
+    {
+      "ordinal": 919,
+      "names": [
+        "GetSystemPersistedStorageItemList"
+      ],
+      "target": "shell32.GetSystemPersistedStorageItemList"
+    },
+    {
+      "ordinal": 920,
+      "names": [
+        "CreateStorageItemFromPath_PartialTrustCaller"
+      ],
+      "target": "shell32.CreateStorageItemFromPath_PartialTrustCaller"
+    },
+    {
+      "ordinal": 921,
+      "names": [
+        "CreateStorageItemFromShellItem_FullTrustCaller"
+      ],
+      "target": "shell32.CreateStorageItemFromShellItem_FullTrustCaller"
+    },
+    {
+      "ordinal": 922,
+      "names": [],
+      "target": "shell32.#922"
+    },
+    {
+      "ordinal": 923,
+      "names": [],
+      "target": "shell32.#923"
+    },
+    {
+      "ordinal": 924,
+      "names": [],
+      "target": "shell32.#924"
+    },
+    {
+      "ordinal": 925,
+      "names": [
+        "CreateStorageItemFromShellItem_FullTrustCaller_ForPackage"
+      ],
+      "target": "shell32.CreateStorageItemFromShellItem_FullTrustCaller_ForPackage"
+    },
+    {
+      "ordinal": 927,
+      "names": [],
+      "target": "shell32.#927"
+    },
+    {
+      "ordinal": 928,
+      "names": [],
+      "target": "shell32.#928"
+    },
+    {
+      "ordinal": 929,
+      "names": [
+        "CreateStorageItemFromShellItem_FullTrustCaller_ForPackage_WithProcessHandle"
+      ],
+      "target": "shell32.CreateStorageItemFromShellItem_FullTrustCaller_ForPackage_WithProcessHandle"
+    },
+    {
+      "ordinal": 930,
+      "names": [],
+      "target": "shell32.#930"
+    },
+    {
+      "ordinal": 931,
+      "names": [
+        "CreateStorageItemFromShellItem_FullTrustCaller_UseImplicitFlagsAndPackage"
+      ],
+      "target": "shell32.CreateStorageItemFromShellItem_FullTrustCaller_UseImplicitFlagsAndPackage"
+    },
+    {
+      "ordinal": 932,
+      "names": [],
+      "target": "shell32.#932"
+    },
+    {
+      "ordinal": 933,
+      "names": [],
+      "target": "shell32.#933"
+    },
+    {
+      "ordinal": 935,
+      "names": [
+        "CreateStorageItemFromPath_FullTrustCaller"
+      ],
+      "target": "shell32.CreateStorageItemFromPath_FullTrustCaller"
+    },
+    {
+      "ordinal": 936,
+      "names": [
+        "CreateStorageItemFromPath_FullTrustCaller_ForPackage"
+      ],
+      "target": "shell32.CreateStorageItemFromPath_FullTrustCaller_ForPackage"
+    },
+    {
+      "ordinal": 937,
+      "names": [
+        "CStorageItem_GetValidatedStorageItemObject"
+      ],
+      "target": "shell32.CStorageItem_GetValidatedStorageItemObject"
+    },
+    {
+      "ordinal": 938,
+      "names": [],
+      "target": "shell32.#938"
+    },
+    {
+      "ordinal": 939,
+      "names": [],
+      "target": "shell32.#939"
+    },
+    {
+      "ordinal": 940,
+      "names": [],
+      "target": "shell32.#940"
+    },
+    {
+      "ordinal": 941,
+      "names": [
+        "IsProcessAnExplorer"
+      ],
+      "target": "shell32.IsProcessAnExplorer"
+    },
+    {
+      "ordinal": 942,
+      "names": [
+        "IsDesktopExplorerProcess"
+      ],
+      "target": "shell32.IsDesktopExplorerProcess"
+    },
+    {
+      "ordinal": 943,
+      "names": [],
+      "target": "shell32.#943"
+    },
+    {
+      "ordinal": 944,
+      "names": [],
+      "target": "shell32.#944"
+    },
+    {
+      "ordinal": 945,
+      "names": [],
+      "target": "shell32.#945"
+    },
+    {
+      "ordinal": 946,
+      "names": [],
+      "target": "shell32.#946"
+    },
+    {
+      "ordinal": 970,
+      "names": [],
+      "target": "shell32.#970"
+    },
+    {
+      "ordinal": 971,
+      "names": [],
+      "target": "shell32.#971"
+    },
+    {
+      "ordinal": 972,
+      "names": [],
+      "target": "shell32.#972"
+    },
+    {
+      "ordinal": 2000,
+      "names": [],
+      "target": "shell32.#2000"
+    },
+    {
+      "ordinal": 2001,
+      "names": [],
+      "target": "shell32.#2001"
+    }
+  ]
+}

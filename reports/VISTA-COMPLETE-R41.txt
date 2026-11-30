@@ -1,0 +1,75 @@
+Clean complete Vista test release r41 - 2026-11-30
+================================================
+
+Purpose
+-------
+One clean combined package to test on Vista SP2. Stable r40 remains unchanged.
+No browser runtime, engine, launcher UI or behavior change is introduced.
+
+Assembled directly from the immutable user-confirmed r40 ZIP, not mutable
+working directories. All 760 runtime files and IENative.exe are byte-identical
+to that archive, including IE6, IE7 standard, IE7 Vista-UI, IE8 and IE9.
+Both IE7 options and r40's ZIP-download repair remain intact. The extra IE7
+choice remains disabled on real Vista, as in the stable launcher.
+
+Clean layout
+------------
+IENative.exe is the only top-level executable. The preserved wizard's helper
+lookup already supports build/Release, so its two diagnostic executables live
+there without recompiling/changing the launcher. Other test tools live under
+tools. Runtime and fixture directories retain their working relative paths.
+One fresh READ-ME-FIRST.txt replaces accumulated release history. Reports start
+with only preservation metadata and a note about keeping future failure logs.
+
+Start-local-tests.cmd starts loopback-only servers for IE7, IE6/8 and IE9 on
+18187, 18188 and 18189. The shared native server includes ordinary ZIP MIME
+handling. A small local overview page links to the version-specific fixtures.
+
+Run-Vista-checks.cmd creates a fresh report directory on every run, clears
+inherited experimental version overrides for its own children, and runs:
+  IE6: recalculation/refresh (30 refreshes)
+  IE7 standard: navigation, tabs, 30 refreshes, download cancellation
+  IE8: navigation, tabs, 30 refreshes, download cancellation
+  IE9: those four plus Save As, 4 MiB save, repeated saves and ordinary ZIP save
+Seventeen cases total. The script reports per-case exit codes and preserves
+all native test logs, screenshots and result JSON. IE9 saved bytes are verified.
+Manual glass/address-bar checks and IE6/7/8 foreground Save checks remain in
+the guide. The supporting tools never Open or execute downloaded test data.
+
+Validation
+----------
+Ran the actual combined batch script against a relocated copy of the staged
+release with its packaged native servers/tools. All 17 native result JSONs
+report success and every batch summary exit code is zero. Separately exercised
+the actual preserved wizard's five choices: IE6, IE7 standard, IE7 Vista-UI,
+IE8 and IE9; all pass with no attached debugger. This also validates relocation
+and the preserved launcher's support-tool layout.
+Evidence: vista-clean-r41-qa/combined-and-wizard/summary.json (22 successful rows),
+  combined-runner-console.txt and relocated-package/reports/vista-check-*/.
+The first host summary parser rejected harmless trailing spaces from CMD echo
+after all 17 native cases passed. Parsing was corrected and existing results
+were validated before running the five wizard checks; no browser defect arose.
+
+The final archive passes ZIP CRC validation. Packaging audits the shipped
+helper executables as x86, OS/subsystem <=6.0 and without dynamic VC/UCRT DLL
+dependencies. No source rebuild was substituted for the confirmed r40 binaries.
+Original Microsoft IE9 vendor header fields remain intact, including some 6.1
+fields. No Python/compiler/installer is required on the target system.
+
+This is development-host verification on Windows 10, not actual Vista execution.
+IE9's original Vista prerequisites may be needed. IE9 remains experimental.
+On Vista, test actual startup, glass/Back/address/search layout, navigation,
+tabs, downloads and refresh, retaining reports and any IE9 diagnostics on failure.
+The existing IE7 Vista-UI Windows 10 Protected Mode limitation remains.
+
+Artifact
+--------
+IENative-Vista-Complete-20261130-r41.zip
+Bytes: 98089281
+SHA256: 9fa2329776e1161a63ff5add8086ffb46e0b7392e2d5e88fdfabc46a2a2ff385
+Stable r40 SHA256 remains:
+  fe27d83bf68459e71634c2b276d9c185e695f72e0ac34cb761e863999d29e8aa
+
+Extract the entire ZIP into a fresh writable folder. Launch IENative.exe.
+Use Start-local-tests.cmd for manual local pages and Run-Vista-checks.cmd for
+the combined checks. Close the local server consoles after testing.

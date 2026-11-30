@@ -1,0 +1,114 @@
+IE9 ordinary ZIP download initiation repair - 2026-11-30
+======================================================
+
+User report and reproduction
+----------------------------
+The user reported no download bar after clicking Download on:
+  http://twn.moe/ienative/ienative.php
+The page links directly to ZIP archives with target="_top". The r4 response is
+application/zip, 55266945 bytes, without Content-Disposition. The earlier r39
+tests used forced attachments and generic binary data, missing this case.
+Those tests were insufficient to claim ordinary ZIP downloads worked.
+
+Four bounded local cases isolate the difference with r39's original runtime:
+  binary + attachment header: pass
+  valid ZIP + application/zip, no attachment header: FAIL, no download bar
+  same valid ZIP + attachment header: pass
+  binary + no attachment header: pass
+The browser stays alive on the original page; the failed case is not a crash.
+The original failed run's minidump, window snapshot and HTTP log are preserved.
+Evidence: ie9-functional/zip-initiation-r39/summary.json and zip-inline/.
+
+Cause and narrow repair
+-----------------------
+The private URLMON MIME path falls back from the ZIP MIME type to .zip's
+CompressedFolder association, then reads HKCR\CompressedFolder\Clsid. On this
+Windows 10 host it returns {E88DCCE0-B7B3-11D1-A9F0-00AA0060FA31}, the Explorer
+compressed-folder shell class. IE9 adopts that as an inline viewer rather than
+starting its original download UI, but the private IE9 host cannot display it.
+
+An isolated pass-through registry diagnostic records the exact lookup without
+changing registry data or the returned implementation. Matching Microsoft PDBs
+and standard DbgEng inspection were also used. Diagnostic trace experiments
+remain separate; no debugger, broad OLE experiment or registry logger is shipped.
+Evidence: runtime/ie9-private-zip-trace-40/ie9-registry-trace.txt;
+  ie9-functional/zip-registry-working-40/; ie9-downloads/ native symbol reports.
+
+Our existing app-local a9vapi32 helper now returns ERROR_FILE_NOT_FOUND for only
+that default CLSID value read, only when the caller is private u9lmon.dll, and
+only when RtlGetVersion reports real host major version >=10. URLMON falls
+through to the original IE9 download notification bar. No original browser,
+Trident/Chakra instruction, file payload, response header, file association,
+registry value, download preference or security policy is changed. Save/Open
+choices and original activation/security checks remain in the native code.
+Vista/Windows 7 follow the original unmodified lookup path. Non-URLMON callers
+still receive the original class value, verified against the system API.
+
+Verification
+------------
+With the final caller-scoped fix, all four local shapes save exact bytes using
+the original native Save As menu/picker in visible windows. They then navigate
+and refresh successfully. Ordinary ZIP cancellation also passes. No debugger
+is attached in the functional tests.
+Evidence: ie9-functional/zip-save-r40/summary.json (4/4), zip-fix-r40/summary.json.
+
+Actual reported site's r4 download, requested directly by IE9 from its original
+HTTP URL through a link in the controlled local page, saves successfully via
+the native Save As interface. The expected bytes come from the preserved local
+r4 archive, not a proxy response or rewritten server header. This verifies the
+actual remote response and Internet-zone download path while keeping test input
+and output bounded. The archive is never opened or executed.
+  URL: http://twn.moe/ienative/dist/IENative-Vista-Test-20261129-r4.zip
+  Bytes: 55266945
+  SHA256: 6dc264191c62f5eebd5ed93c4baf6b34cd98b527db7f4adae0c0bdd1479d4a2d
+Evidence: ie9-functional/twn-actual-zip-save-r40/summary.json and zip-inline/.
+The tested helper is byte-identical to the packaged r40 helper.
+
+Eight final exact-package native-server tests pass: Save As, 4 MiB save,
+successive saves across navigation, ordinary ZIP save without attachment header,
+slow cancellation, navigation/history, independent tabs and 30 refreshes.
+All save/cancel scenarios also navigate and refresh afterward. The six IE9 core
+modules remain exclusively private. The ZIP test compares every saved byte
+with a bundled inert ZIP containing a text file.
+Evidence: ie9-functional/downloads-exact-package-r40/summary.json (8/8).
+
+The callback diagnostic regression still passes: 64 KiB-thread non-AV exception
+propagation, helper pinning, all 20 owned faults delivered to SEH, eight unique
+minidumps, and non-URLMON ZIP class reads unchanged.
+Evidence: ie9-stability/zip-fix-r40-final-diagnostics/summary.json.
+
+Build and preservation
+----------------------
+v141/static x86 build succeeds; shipped helper/test tools retain OS/subsystem
+6.0 headers and Vista-era APIs. Diagnostic registry logging is opt-in only:
+generate_ie9_registry_trace.py, then IE_NATIVE_BUILD_REGISTRY_TRACE=ON. Normal
+builds leave it OFF. The diagnostic export-generation experiment that initially
+failed to load is not shipped; its evidence remains recorded. Detailed internal
+breakpoint experiments were also excluded from release binaries.
+
+The only runtime difference from preserved r37/r39 is our IE9 a9vapi32.dll.
+Original IE9 browser/engine files, IE6, IE8, both IE7 choices, launcher and all
+Vista/glass fixes are byte-identical. The new ZIP fixture and separate IE9
+download test/server are the remaining functional changes. IE8's existing
+test/server binaries are not replaced. Earlier artifacts/checkpoints remain.
+Evidence: dist/IENative-Wizard-IE9-Test-20261130-r40/reports/r40-preservation.json.
+r37, r39 and confirmed Vista r4 ZIP hashes were rechecked unchanged.
+
+Windows 10 build 19044 is the execution host. Actual Vista SP2 execution of
+r40 remains outstanding; IE9's original prerequisites may still be needed.
+This fixes the reproduced ZIP-start failure, not every possible future IE9
+download/site/crash. r39's diagnostic stack repair and earlier IE9 progress
+remain intact. The IE7 Vista-UI Protected Mode limitation is unchanged.
+
+Run
+---
+Extract r40 into a fresh writable folder. Close older IE9 windows and launch
+IE9 from the new IENative.exe, then retry the site's Download link.
+Run-IE9-download-checks.cmd runs the native local regression without Python.
+It starts a dedicated loopback server console on port 18099; close that console
+after the checks. The ordinary ZIP case uses the new IE9DownloadServer, while
+the existing normal IE8 server is preserved unchanged.
+
+Artifact: IENative-Wizard-IE9-Test-20261130-r40.zip
+Bytes: 98801957
+SHA256: fe27d83bf68459e71634c2b276d9c185e695f72e0ac34cb761e863999d29e8aa

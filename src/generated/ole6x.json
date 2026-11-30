@@ -1,0 +1,3377 @@
+{
+  "library": "ole6x",
+  "exports": [
+    {
+      "ordinal": 800,
+      "names": [],
+      "target": "ole32.#800"
+    },
+    {
+      "ordinal": 801,
+      "names": [],
+      "target": "ole32.#801"
+    },
+    {
+      "ordinal": 802,
+      "names": [
+        "OleGetPackageClipboardOwner"
+      ],
+      "target": "ole32.OleGetPackageClipboardOwner"
+    },
+    {
+      "ordinal": 803,
+      "names": [],
+      "target": "ole32.#803"
+    },
+    {
+      "ordinal": 804,
+      "names": [],
+      "target": "ole32.#804"
+    },
+    {
+      "ordinal": 805,
+      "names": [
+        "CLIPFORMAT_UserFreeExt"
+      ],
+      "target": "ole32.CLIPFORMAT_UserFreeExt"
+    },
+    {
+      "ordinal": 806,
+      "names": [
+        "CLIPFORMAT_UserMarshalExt"
+      ],
+      "target": "ole32.CLIPFORMAT_UserMarshalExt"
+    },
+    {
+      "ordinal": 807,
+      "names": [
+        "CLIPFORMAT_UserSizeExt"
+      ],
+      "target": "ole32.CLIPFORMAT_UserSizeExt"
+    },
+    {
+      "ordinal": 808,
+      "names": [
+        "CLIPFORMAT_UserUnmarshalExt"
+      ],
+      "target": "ole32.CLIPFORMAT_UserUnmarshalExt"
+    },
+    {
+      "ordinal": 809,
+      "names": [
+        "ClipboardProcessUninitialize"
+      ],
+      "target": "ole32.ClipboardProcessUninitialize"
+    },
+    {
+      "ordinal": 810,
+      "names": [
+        "HPALETTE_UserFreeExt"
+      ],
+      "target": "ole32.HPALETTE_UserFreeExt"
+    },
+    {
+      "ordinal": 811,
+      "names": [
+        "HPALETTE_UserMarshalExt"
+      ],
+      "target": "ole32.HPALETTE_UserMarshalExt"
+    },
+    {
+      "ordinal": 812,
+      "names": [
+        "HPALETTE_UserSizeExt"
+      ],
+      "target": "ole32.HPALETTE_UserSizeExt"
+    },
+    {
+      "ordinal": 813,
+      "names": [
+        "HPALETTE_UserUnmarshalExt"
+      ],
+      "target": "ole32.HPALETTE_UserUnmarshalExt"
+    },
+    {
+      "ordinal": 814,
+      "names": [
+        "HWND_UserFreeExt"
+      ],
+      "target": "ole32.HWND_UserFreeExt"
+    },
+    {
+      "ordinal": 815,
+      "names": [
+        "HWND_UserMarshalExt"
+      ],
+      "target": "ole32.HWND_UserMarshalExt"
+    },
+    {
+      "ordinal": 816,
+      "names": [
+        "HWND_UserSizeExt"
+      ],
+      "target": "ole32.HWND_UserSizeExt"
+    },
+    {
+      "ordinal": 817,
+      "names": [
+        "HWND_UserUnmarshalExt"
+      ],
+      "target": "ole32.HWND_UserUnmarshalExt"
+    },
+    {
+      "ordinal": 818,
+      "names": [
+        "MonikerLoadTypeLib"
+      ],
+      "target": "ole32.MonikerLoadTypeLib"
+    },
+    {
+      "ordinal": 819,
+      "names": [
+        "ReadStorageProperties"
+      ],
+      "target": "ole32.ReadStorageProperties"
+    },
+    {
+      "ordinal": 820,
+      "names": [],
+      "target": "ole32.#820"
+    },
+    {
+      "ordinal": 821,
+      "names": [],
+      "target": "ole32.#821"
+    },
+    {
+      "ordinal": 822,
+      "names": [],
+      "target": "ole32.#822"
+    },
+    {
+      "ordinal": 823,
+      "names": [],
+      "target": "ole32.#823"
+    },
+    {
+      "ordinal": 824,
+      "names": [
+        "STGMEDIUM_UserFreeExt"
+      ],
+      "target": "ole32.STGMEDIUM_UserFreeExt"
+    },
+    {
+      "ordinal": 825,
+      "names": [
+        "STGMEDIUM_UserMarshalExt"
+      ],
+      "target": "ole32.STGMEDIUM_UserMarshalExt"
+    },
+    {
+      "ordinal": 826,
+      "names": [
+        "STGMEDIUM_UserSizeExt"
+      ],
+      "target": "ole32.STGMEDIUM_UserSizeExt"
+    },
+    {
+      "ordinal": 827,
+      "names": [
+        "STGMEDIUM_UserUnmarshalExt"
+      ],
+      "target": "ole32.STGMEDIUM_UserUnmarshalExt"
+    },
+    {
+      "ordinal": 828,
+      "names": [
+        "SetOleautModule"
+      ],
+      "target": "ole32.SetOleautModule"
+    },
+    {
+      "ordinal": 829,
+      "names": [
+        "StdTypesGetClassObject"
+      ],
+      "target": "ole32.StdTypesGetClassObject"
+    },
+    {
+      "ordinal": 830,
+      "names": [
+        "StdTypesRegisterServer"
+      ],
+      "target": "ole32.StdTypesRegisterServer"
+    },
+    {
+      "ordinal": 831,
+      "names": [
+        "WriteStorageProperties"
+      ],
+      "target": "ole32.WriteStorageProperties"
+    },
+    {
+      "ordinal": 832,
+      "names": [
+        "BindMoniker"
+      ],
+      "target": "ole32.BindMoniker"
+    },
+    {
+      "ordinal": 833,
+      "names": [
+        "CLIPFORMAT_UserFree"
+      ],
+      "target": "ole32.CLIPFORMAT_UserFree"
+    },
+    {
+      "ordinal": 834,
+      "names": [
+        "CLIPFORMAT_UserMarshal"
+      ],
+      "target": "ole32.CLIPFORMAT_UserMarshal"
+    },
+    {
+      "ordinal": 835,
+      "names": [
+        "CLIPFORMAT_UserSize"
+      ],
+      "target": "ole32.CLIPFORMAT_UserSize"
+    },
+    {
+      "ordinal": 836,
+      "names": [
+        "CLIPFORMAT_UserUnmarshal"
+      ],
+      "target": "ole32.CLIPFORMAT_UserUnmarshal"
+    },
+    {
+      "ordinal": 837,
+      "names": [
+        "CLSIDFromOle1Class"
+      ],
+      "target": "ole32.CLSIDFromOle1Class"
+    },
+    {
+      "ordinal": 838,
+      "names": [
+        "CLSIDFromProgID"
+      ],
+      "target": "ole32.CLSIDFromProgID"
+    },
+    {
+      "ordinal": 839,
+      "names": [
+        "CLSIDFromProgIDEx"
+      ],
+      "target": "ole32.CLSIDFromProgIDEx"
+    },
+    {
+      "ordinal": 840,
+      "names": [
+        "CLSIDFromString"
+      ],
+      "target": "ole32.CLSIDFromString"
+    },
+    {
+      "ordinal": 841,
+      "names": [
+        "CStdAsyncStubBuffer2_Connect"
+      ],
+      "target": "ole32.CStdAsyncStubBuffer2_Connect"
+    },
+    {
+      "ordinal": 842,
+      "names": [
+        "CStdAsyncStubBuffer2_Disconnect"
+      ],
+      "target": "ole32.CStdAsyncStubBuffer2_Disconnect"
+    },
+    {
+      "ordinal": 843,
+      "names": [
+        "CStdAsyncStubBuffer2_Release"
+      ],
+      "target": "ole32.CStdAsyncStubBuffer2_Release"
+    },
+    {
+      "ordinal": 844,
+      "names": [
+        "CStdAsyncStubBuffer_AddRef"
+      ],
+      "target": "ole32.CStdAsyncStubBuffer_AddRef"
+    },
+    {
+      "ordinal": 845,
+      "names": [
+        "CStdAsyncStubBuffer_Connect"
+      ],
+      "target": "ole32.CStdAsyncStubBuffer_Connect"
+    },
+    {
+      "ordinal": 846,
+      "names": [
+        "CStdAsyncStubBuffer_Disconnect"
+      ],
+      "target": "ole32.CStdAsyncStubBuffer_Disconnect"
+    },
+    {
+      "ordinal": 847,
+      "names": [
+        "CStdAsyncStubBuffer_Invoke"
+      ],
+      "target": "ole32.CStdAsyncStubBuffer_Invoke"
+    },
+    {
+      "ordinal": 848,
+      "names": [
+        "CStdAsyncStubBuffer_QueryInterface"
+      ],
+      "target": "ole32.CStdAsyncStubBuffer_QueryInterface"
+    },
+    {
+      "ordinal": 849,
+      "names": [
+        "CStdAsyncStubBuffer_Release"
+      ],
+      "target": "ole32.CStdAsyncStubBuffer_Release"
+    },
+    {
+      "ordinal": 850,
+      "names": [
+        "CStdStubBuffer2_Connect"
+      ],
+      "target": "ole32.CStdStubBuffer2_Connect"
+    },
+    {
+      "ordinal": 851,
+      "names": [
+        "CStdStubBuffer2_CountRefs"
+      ],
+      "target": "ole32.CStdStubBuffer2_CountRefs"
+    },
+    {
+      "ordinal": 852,
+      "names": [
+        "CStdStubBuffer2_Disconnect"
+      ],
+      "target": "ole32.CStdStubBuffer2_Disconnect"
+    },
+    {
+      "ordinal": 853,
+      "names": [
+        "CStdStubBuffer2_QueryInterface"
+      ],
+      "target": "ole32.CStdStubBuffer2_QueryInterface"
+    },
+    {
+      "ordinal": 854,
+      "names": [
+        "CheckInitDde"
+      ],
+      "target": "ole32.CheckInitDde"
+    },
+    {
+      "ordinal": 855,
+      "names": [
+        "CleanROTForApartment"
+      ],
+      "target": "ole32.CleanROTForApartment"
+    },
+    {
+      "ordinal": 856,
+      "names": [
+        "ClearQITableEntry"
+      ],
+      "target": "ole32.ClearQITableEntry"
+    },
+    {
+      "ordinal": 857,
+      "names": [
+        "CoAddRefServerProcess"
+      ],
+      "target": "ole32.CoAddRefServerProcess"
+    },
+    {
+      "ordinal": 858,
+      "names": [
+        "CoAicGetTokenForCOM"
+      ],
+      "target": "ole32.CoAicGetTokenForCOM"
+    },
+    {
+      "ordinal": 859,
+      "names": [
+        "CoAllowSetForegroundWindow"
+      ],
+      "target": "ole32.CoAllowSetForegroundWindow"
+    },
+    {
+      "ordinal": 860,
+      "names": [
+        "CoAllowUnmarshalerCLSID"
+      ],
+      "target": "ole32.CoAllowUnmarshalerCLSID"
+    },
+    {
+      "ordinal": 861,
+      "names": [
+        "CoBuildVersion"
+      ],
+      "target": "ole32.CoBuildVersion"
+    },
+    {
+      "ordinal": 862,
+      "names": [
+        "CoCancelCall"
+      ],
+      "target": "ole32.CoCancelCall"
+    },
+    {
+      "ordinal": 863,
+      "names": [
+        "CoCheckElevationEnabled"
+      ],
+      "target": "ole32.CoCheckElevationEnabled"
+    },
+    {
+      "ordinal": 864,
+      "names": [
+        "CoCopyProxy"
+      ],
+      "target": "ole32.CoCopyProxy"
+    },
+    {
+      "ordinal": 865,
+      "names": [
+        "CoCreateFreeThreadedMarshaler"
+      ],
+      "target": "ole32.CoCreateFreeThreadedMarshaler"
+    },
+    {
+      "ordinal": 866,
+      "names": [
+        "CoCreateGuid"
+      ],
+      "target": "ole32.CoCreateGuid"
+    },
+    {
+      "ordinal": 867,
+      "names": [
+        "CoCreateInstance"
+      ],
+      "target": "_CompatCoCreateInstance@20"
+    },
+    {
+      "ordinal": 868,
+      "names": [
+        "CoCreateInstanceEx"
+      ],
+      "target": "ole32.CoCreateInstanceEx"
+    },
+    {
+      "ordinal": 869,
+      "names": [
+        "CoCreateInstanceFromApp"
+      ],
+      "target": "ole32.CoCreateInstanceFromApp"
+    },
+    {
+      "ordinal": 870,
+      "names": [
+        "CoCreateObjectInContext"
+      ],
+      "target": "ole32.CoCreateObjectInContext"
+    },
+    {
+      "ordinal": 871,
+      "names": [
+        "CoDeactivateObject"
+      ],
+      "target": "ole32.CoDeactivateObject"
+    },
+    {
+      "ordinal": 872,
+      "names": [
+        "CoDecodeProxy"
+      ],
+      "target": "ole32.CoDecodeProxy"
+    },
+    {
+      "ordinal": 873,
+      "names": [
+        "CoDecrementMTAUsage"
+      ],
+      "target": "ole32.CoDecrementMTAUsage"
+    },
+    {
+      "ordinal": 874,
+      "names": [
+        "CoDisableCallCancellation"
+      ],
+      "target": "ole32.CoDisableCallCancellation"
+    },
+    {
+      "ordinal": 875,
+      "names": [
+        "CoDisconnectContext"
+      ],
+      "target": "ole32.CoDisconnectContext"
+    },
+    {
+      "ordinal": 876,
+      "names": [
+        "CoDisconnectObject"
+      ],
+      "target": "ole32.CoDisconnectObject"
+    },
+    {
+      "ordinal": 877,
+      "names": [
+        "CoDosDateTimeToFileTime"
+      ],
+      "target": "ole32.CoDosDateTimeToFileTime"
+    },
+    {
+      "ordinal": 878,
+      "names": [
+        "CoEnableCallCancellation"
+      ],
+      "target": "ole32.CoEnableCallCancellation"
+    },
+    {
+      "ordinal": 879,
+      "names": [
+        "CoFileTimeNow"
+      ],
+      "target": "ole32.CoFileTimeNow"
+    },
+    {
+      "ordinal": 880,
+      "names": [
+        "CoFileTimeToDosDateTime"
+      ],
+      "target": "ole32.CoFileTimeToDosDateTime"
+    },
+    {
+      "ordinal": 881,
+      "names": [
+        "CoFreeAllLibraries"
+      ],
+      "target": "ole32.CoFreeAllLibraries"
+    },
+    {
+      "ordinal": 882,
+      "names": [
+        "CoFreeLibrary"
+      ],
+      "target": "ole32.CoFreeLibrary"
+    },
+    {
+      "ordinal": 883,
+      "names": [
+        "CoFreeUnusedLibraries"
+      ],
+      "target": "ole32.CoFreeUnusedLibraries"
+    },
+    {
+      "ordinal": 884,
+      "names": [
+        "CoFreeUnusedLibrariesEx"
+      ],
+      "target": "ole32.CoFreeUnusedLibrariesEx"
+    },
+    {
+      "ordinal": 885,
+      "names": [
+        "CoGetActivationState"
+      ],
+      "target": "ole32.CoGetActivationState"
+    },
+    {
+      "ordinal": 886,
+      "names": [
+        "CoGetApartmentID"
+      ],
+      "target": "ole32.CoGetApartmentID"
+    },
+    {
+      "ordinal": 887,
+      "names": [
+        "CoGetApartmentType"
+      ],
+      "target": "ole32.CoGetApartmentType"
+    },
+    {
+      "ordinal": 888,
+      "names": [
+        "CoGetCallContext"
+      ],
+      "target": "ole32.CoGetCallContext"
+    },
+    {
+      "ordinal": 889,
+      "names": [
+        "CoGetCallState"
+      ],
+      "target": "ole32.CoGetCallState"
+    },
+    {
+      "ordinal": 890,
+      "names": [
+        "CoGetCallerTID"
+      ],
+      "target": "ole32.CoGetCallerTID"
+    },
+    {
+      "ordinal": 891,
+      "names": [
+        "CoGetCancelObject"
+      ],
+      "target": "ole32.CoGetCancelObject"
+    },
+    {
+      "ordinal": 892,
+      "names": [
+        "CoGetClassObject"
+      ],
+      "target": "ole32.CoGetClassObject"
+    },
+    {
+      "ordinal": 893,
+      "names": [
+        "CoGetClassVersion"
+      ],
+      "target": "ole32.CoGetClassVersion"
+    },
+    {
+      "ordinal": 894,
+      "names": [
+        "CoGetComCatalog"
+      ],
+      "target": "ole32.CoGetComCatalog"
+    },
+    {
+      "ordinal": 895,
+      "names": [
+        "CoGetContextToken"
+      ],
+      "target": "ole32.CoGetContextToken"
+    },
+    {
+      "ordinal": 896,
+      "names": [
+        "CoGetCurrentLogicalThreadId"
+      ],
+      "target": "ole32.CoGetCurrentLogicalThreadId"
+    },
+    {
+      "ordinal": 897,
+      "names": [
+        "CoGetCurrentProcess"
+      ],
+      "target": "ole32.CoGetCurrentProcess"
+    },
+    {
+      "ordinal": 898,
+      "names": [
+        "CoGetDefaultContext"
+      ],
+      "target": "ole32.CoGetDefaultContext"
+    },
+    {
+      "ordinal": 899,
+      "names": [
+        "CoGetInstanceFromFile"
+      ],
+      "target": "ole32.CoGetInstanceFromFile"
+    },
+    {
+      "ordinal": 900,
+      "names": [
+        "CoGetInstanceFromIStorage"
+      ],
+      "target": "ole32.CoGetInstanceFromIStorage"
+    },
+    {
+      "ordinal": 901,
+      "names": [
+        "CoGetInterceptor"
+      ],
+      "target": "ole32.CoGetInterceptor"
+    },
+    {
+      "ordinal": 902,
+      "names": [
+        "CoGetInterceptorForOle32"
+      ],
+      "target": "ole32.CoGetInterceptorForOle32"
+    },
+    {
+      "ordinal": 903,
+      "names": [
+        "CoGetInterceptorFromTypeInfo"
+      ],
+      "target": "ole32.CoGetInterceptorFromTypeInfo"
+    },
+    {
+      "ordinal": 904,
+      "names": [
+        "CoGetInterfaceAndReleaseStream"
+      ],
+      "target": "ole32.CoGetInterfaceAndReleaseStream"
+    },
+    {
+      "ordinal": 905,
+      "names": [
+        "CoGetMalloc"
+      ],
+      "target": "ole32.CoGetMalloc"
+    },
+    {
+      "ordinal": 906,
+      "names": [
+        "CoGetMarshalSizeMax"
+      ],
+      "target": "ole32.CoGetMarshalSizeMax"
+    },
+    {
+      "ordinal": 907,
+      "names": [
+        "CoGetModuleType"
+      ],
+      "target": "ole32.CoGetModuleType"
+    },
+    {
+      "ordinal": 908,
+      "names": [
+        "CoGetObject"
+      ],
+      "target": "ole32.CoGetObject"
+    },
+    {
+      "ordinal": 909,
+      "names": [
+        "CoGetObjectContext"
+      ],
+      "target": "ole32.CoGetObjectContext"
+    },
+    {
+      "ordinal": 910,
+      "names": [
+        "CoGetPSClsid"
+      ],
+      "target": "ole32.CoGetPSClsid"
+    },
+    {
+      "ordinal": 911,
+      "names": [
+        "CoGetProcessIdentifier"
+      ],
+      "target": "ole32.CoGetProcessIdentifier"
+    },
+    {
+      "ordinal": 912,
+      "names": [
+        "CoGetStandardMarshal"
+      ],
+      "target": "ole32.CoGetStandardMarshal"
+    },
+    {
+      "ordinal": 913,
+      "names": [
+        "CoGetStdMarshalEx"
+      ],
+      "target": "ole32.CoGetStdMarshalEx"
+    },
+    {
+      "ordinal": 914,
+      "names": [
+        "CoGetSystemSecurityPermissions"
+      ],
+      "target": "ole32.CoGetSystemSecurityPermissions"
+    },
+    {
+      "ordinal": 915,
+      "names": [
+        "CoGetSystemWow64DirectoryW"
+      ],
+      "target": "ole32.CoGetSystemWow64DirectoryW"
+    },
+    {
+      "ordinal": 916,
+      "names": [
+        "CoGetTreatAsClass"
+      ],
+      "target": "ole32.CoGetTreatAsClass"
+    },
+    {
+      "ordinal": 917,
+      "names": [
+        "CoHandlePriorityEventsFromMessagePump"
+      ],
+      "target": "ole32.CoHandlePriorityEventsFromMessagePump"
+    },
+    {
+      "ordinal": 918,
+      "names": [
+        "CoImpersonateClient"
+      ],
+      "target": "ole32.CoImpersonateClient"
+    },
+    {
+      "ordinal": 919,
+      "names": [
+        "CoIncrementMTAUsage"
+      ],
+      "target": "ole32.CoIncrementMTAUsage"
+    },
+    {
+      "ordinal": 920,
+      "names": [
+        "CoInitialize"
+      ],
+      "target": "ole32.CoInitialize"
+    },
+    {
+      "ordinal": 921,
+      "names": [
+        "CoInitializeEx"
+      ],
+      "target": "ole32.CoInitializeEx"
+    },
+    {
+      "ordinal": 922,
+      "names": [
+        "CoInitializeSecurity"
+      ],
+      "target": "ole32.CoInitializeSecurity"
+    },
+    {
+      "ordinal": 923,
+      "names": [
+        "CoInitializeWOW"
+      ],
+      "target": "ole32.CoInitializeWOW"
+    },
+    {
+      "ordinal": 924,
+      "names": [
+        "CoInstall"
+      ],
+      "target": "ole32.CoInstall"
+    },
+    {
+      "ordinal": 925,
+      "names": [
+        "CoInvalidateRemoteMachineBindings"
+      ],
+      "target": "ole32.CoInvalidateRemoteMachineBindings"
+    },
+    {
+      "ordinal": 926,
+      "names": [
+        "CoIsHandlerConnected"
+      ],
+      "target": "ole32.CoIsHandlerConnected"
+    },
+    {
+      "ordinal": 927,
+      "names": [
+        "CoIsOle1Class"
+      ],
+      "target": "ole32.CoIsOle1Class"
+    },
+    {
+      "ordinal": 928,
+      "names": [
+        "CoLoadLibrary"
+      ],
+      "target": "ole32.CoLoadLibrary"
+    },
+    {
+      "ordinal": 929,
+      "names": [
+        "CoLockObjectExternal"
+      ],
+      "target": "ole32.CoLockObjectExternal"
+    },
+    {
+      "ordinal": 930,
+      "names": [
+        "CoMarshalHresult"
+      ],
+      "target": "ole32.CoMarshalHresult"
+    },
+    {
+      "ordinal": 931,
+      "names": [
+        "CoMarshalInterThreadInterfaceInStream"
+      ],
+      "target": "ole32.CoMarshalInterThreadInterfaceInStream"
+    },
+    {
+      "ordinal": 932,
+      "names": [
+        "CoMarshalInterface"
+      ],
+      "target": "ole32.CoMarshalInterface"
+    },
+    {
+      "ordinal": 933,
+      "names": [
+        "CoPopServiceDomain"
+      ],
+      "target": "ole32.CoPopServiceDomain"
+    },
+    {
+      "ordinal": 934,
+      "names": [
+        "CoPushServiceDomain"
+      ],
+      "target": "ole32.CoPushServiceDomain"
+    },
+    {
+      "ordinal": 935,
+      "names": [
+        "CoQueryAuthenticationServices"
+      ],
+      "target": "ole32.CoQueryAuthenticationServices"
+    },
+    {
+      "ordinal": 936,
+      "names": [
+        "CoQueryClientBlanket"
+      ],
+      "target": "ole32.CoQueryClientBlanket"
+    },
+    {
+      "ordinal": 937,
+      "names": [
+        "CoQueryProxyBlanket"
+      ],
+      "target": "ole32.CoQueryProxyBlanket"
+    },
+    {
+      "ordinal": 938,
+      "names": [
+        "CoQueryReleaseObject"
+      ],
+      "target": "ole32.CoQueryReleaseObject"
+    },
+    {
+      "ordinal": 939,
+      "names": [
+        "CoReactivateObject"
+      ],
+      "target": "ole32.CoReactivateObject"
+    },
+    {
+      "ordinal": 940,
+      "names": [
+        "CoRegisterActivationFilter"
+      ],
+      "target": "ole32.CoRegisterActivationFilter"
+    },
+    {
+      "ordinal": 941,
+      "names": [
+        "CoRegisterChannelHook"
+      ],
+      "target": "ole32.CoRegisterChannelHook"
+    },
+    {
+      "ordinal": 942,
+      "names": [
+        "CoRegisterClassObject"
+      ],
+      "target": "ole32.CoRegisterClassObject"
+    },
+    {
+      "ordinal": 943,
+      "names": [
+        "CoRegisterInitializeSpy"
+      ],
+      "target": "ole32.CoRegisterInitializeSpy"
+    },
+    {
+      "ordinal": 944,
+      "names": [
+        "CoRegisterMallocSpy"
+      ],
+      "target": "ole32.CoRegisterMallocSpy"
+    },
+    {
+      "ordinal": 945,
+      "names": [
+        "CoRegisterMessageFilter"
+      ],
+      "target": "ole32.CoRegisterMessageFilter"
+    },
+    {
+      "ordinal": 946,
+      "names": [
+        "CoRegisterPSClsid"
+      ],
+      "target": "ole32.CoRegisterPSClsid"
+    },
+    {
+      "ordinal": 947,
+      "names": [
+        "CoRegisterSurrogate"
+      ],
+      "target": "ole32.CoRegisterSurrogate"
+    },
+    {
+      "ordinal": 948,
+      "names": [
+        "CoRegisterSurrogateEx"
+      ],
+      "target": "ole32.CoRegisterSurrogateEx"
+    },
+    {
+      "ordinal": 949,
+      "names": [
+        "CoReleaseMarshalData"
+      ],
+      "target": "ole32.CoReleaseMarshalData"
+    },
+    {
+      "ordinal": 950,
+      "names": [
+        "CoReleaseServerProcess"
+      ],
+      "target": "ole32.CoReleaseServerProcess"
+    },
+    {
+      "ordinal": 951,
+      "names": [
+        "CoResumeClassObjects"
+      ],
+      "target": "ole32.CoResumeClassObjects"
+    },
+    {
+      "ordinal": 952,
+      "names": [
+        "CoRetireServer"
+      ],
+      "target": "ole32.CoRetireServer"
+    },
+    {
+      "ordinal": 953,
+      "names": [
+        "CoRevertToSelf"
+      ],
+      "target": "ole32.CoRevertToSelf"
+    },
+    {
+      "ordinal": 954,
+      "names": [
+        "CoRevokeClassObject"
+      ],
+      "target": "ole32.CoRevokeClassObject"
+    },
+    {
+      "ordinal": 955,
+      "names": [
+        "CoRevokeInitializeSpy"
+      ],
+      "target": "ole32.CoRevokeInitializeSpy"
+    },
+    {
+      "ordinal": 956,
+      "names": [
+        "CoRevokeMallocSpy"
+      ],
+      "target": "ole32.CoRevokeMallocSpy"
+    },
+    {
+      "ordinal": 957,
+      "names": [
+        "CoSetCancelObject"
+      ],
+      "target": "ole32.CoSetCancelObject"
+    },
+    {
+      "ordinal": 958,
+      "names": [
+        "CoSetMessageDispatcher"
+      ],
+      "target": "ole32.CoSetMessageDispatcher"
+    },
+    {
+      "ordinal": 959,
+      "names": [
+        "CoSetProxyBlanket"
+      ],
+      "target": "ole32.CoSetProxyBlanket"
+    },
+    {
+      "ordinal": 960,
+      "names": [
+        "CoSetState"
+      ],
+      "target": "ole32.CoSetState"
+    },
+    {
+      "ordinal": 961,
+      "names": [
+        "CoSuspendClassObjects"
+      ],
+      "target": "ole32.CoSuspendClassObjects"
+    },
+    {
+      "ordinal": 962,
+      "names": [
+        "CoSwitchCallContext"
+      ],
+      "target": "ole32.CoSwitchCallContext"
+    },
+    {
+      "ordinal": 963,
+      "names": [
+        "CoTaskMemAlloc"
+      ],
+      "target": "ole32.CoTaskMemAlloc"
+    },
+    {
+      "ordinal": 964,
+      "names": [
+        "CoTaskMemFree"
+      ],
+      "target": "ole32.CoTaskMemFree"
+    },
+    {
+      "ordinal": 965,
+      "names": [
+        "CoTaskMemRealloc"
+      ],
+      "target": "ole32.CoTaskMemRealloc"
+    },
+    {
+      "ordinal": 966,
+      "names": [
+        "CoTestCancel"
+      ],
+      "target": "ole32.CoTestCancel"
+    },
+    {
+      "ordinal": 967,
+      "names": [
+        "CoTreatAsClass"
+      ],
+      "target": "ole32.CoTreatAsClass"
+    },
+    {
+      "ordinal": 968,
+      "names": [
+        "CoUninitialize"
+      ],
+      "target": "ole32.CoUninitialize"
+    },
+    {
+      "ordinal": 969,
+      "names": [
+        "CoUnloadingWOW"
+      ],
+      "target": "ole32.CoUnloadingWOW"
+    },
+    {
+      "ordinal": 970,
+      "names": [
+        "CoUnmarshalHresult"
+      ],
+      "target": "ole32.CoUnmarshalHresult"
+    },
+    {
+      "ordinal": 971,
+      "names": [
+        "CoUnmarshalInterface"
+      ],
+      "target": "ole32.CoUnmarshalInterface"
+    },
+    {
+      "ordinal": 972,
+      "names": [
+        "CoVrfCheckThreadState"
+      ],
+      "target": "ole32.CoVrfCheckThreadState"
+    },
+    {
+      "ordinal": 973,
+      "names": [
+        "CoVrfGetThreadState"
+      ],
+      "target": "ole32.CoVrfGetThreadState"
+    },
+    {
+      "ordinal": 974,
+      "names": [
+        "CoVrfReleaseThreadState"
+      ],
+      "target": "ole32.CoVrfReleaseThreadState"
+    },
+    {
+      "ordinal": 975,
+      "names": [
+        "CoWaitForMultipleHandles"
+      ],
+      "target": "ole32.CoWaitForMultipleHandles"
+    },
+    {
+      "ordinal": 976,
+      "names": [
+        "CoWaitForMultipleObjects"
+      ],
+      "target": "ole32.CoWaitForMultipleObjects"
+    },
+    {
+      "ordinal": 977,
+      "names": [
+        "ComPs_NdrDllCanUnloadNow"
+      ],
+      "target": "ole32.ComPs_NdrDllCanUnloadNow"
+    },
+    {
+      "ordinal": 978,
+      "names": [
+        "ComPs_NdrDllGetClassObject"
+      ],
+      "target": "ole32.ComPs_NdrDllGetClassObject"
+    },
+    {
+      "ordinal": 979,
+      "names": [
+        "ComPs_NdrDllRegisterProxy"
+      ],
+      "target": "ole32.ComPs_NdrDllRegisterProxy"
+    },
+    {
+      "ordinal": 980,
+      "names": [
+        "ComPs_NdrDllUnregisterProxy"
+      ],
+      "target": "ole32.ComPs_NdrDllUnregisterProxy"
+    },
+    {
+      "ordinal": 981,
+      "names": [
+        "CreateAntiMoniker"
+      ],
+      "target": "ole32.CreateAntiMoniker"
+    },
+    {
+      "ordinal": 982,
+      "names": [
+        "CreateBindCtx"
+      ],
+      "target": "ole32.CreateBindCtx"
+    },
+    {
+      "ordinal": 983,
+      "names": [
+        "CreateClassMoniker"
+      ],
+      "target": "ole32.CreateClassMoniker"
+    },
+    {
+      "ordinal": 984,
+      "names": [
+        "CreateDataAdviseHolder"
+      ],
+      "target": "ole32.CreateDataAdviseHolder"
+    },
+    {
+      "ordinal": 985,
+      "names": [
+        "CreateDataCache"
+      ],
+      "target": "ole32.CreateDataCache"
+    },
+    {
+      "ordinal": 986,
+      "names": [
+        "CreateErrorInfo"
+      ],
+      "target": "ole32.CreateErrorInfo"
+    },
+    {
+      "ordinal": 987,
+      "names": [
+        "CreateFileMoniker"
+      ],
+      "target": "ole32.CreateFileMoniker"
+    },
+    {
+      "ordinal": 988,
+      "names": [
+        "CreateGenericComposite"
+      ],
+      "target": "ole32.CreateGenericComposite"
+    },
+    {
+      "ordinal": 989,
+      "names": [
+        "CreateILockBytesOnHGlobal"
+      ],
+      "target": "ole32.CreateILockBytesOnHGlobal"
+    },
+    {
+      "ordinal": 990,
+      "names": [
+        "CreateItemMoniker"
+      ],
+      "target": "ole32.CreateItemMoniker"
+    },
+    {
+      "ordinal": 991,
+      "names": [
+        "CreateObjrefMoniker"
+      ],
+      "target": "ole32.CreateObjrefMoniker"
+    },
+    {
+      "ordinal": 992,
+      "names": [
+        "CreateOleAdviseHolder"
+      ],
+      "target": "ole32.CreateOleAdviseHolder"
+    },
+    {
+      "ordinal": 993,
+      "names": [
+        "CreatePointerMoniker"
+      ],
+      "target": "ole32.CreatePointerMoniker"
+    },
+    {
+      "ordinal": 994,
+      "names": [
+        "CreateStdProgressIndicator"
+      ],
+      "target": "ole32.CreateStdProgressIndicator"
+    },
+    {
+      "ordinal": 995,
+      "names": [
+        "CreateStreamOnHGlobal"
+      ],
+      "target": "ole32.CreateStreamOnHGlobal"
+    },
+    {
+      "ordinal": 996,
+      "names": [
+        "DcomChannelSetHResult"
+      ],
+      "target": "ole32.DcomChannelSetHResult"
+    },
+    {
+      "ordinal": 997,
+      "names": [
+        "DdeBindToObject"
+      ],
+      "target": "ole32.DdeBindToObject"
+    },
+    {
+      "ordinal": 998,
+      "names": [
+        "DeletePatternAndExtensionTables"
+      ],
+      "target": "ole32.DeletePatternAndExtensionTables"
+    },
+    {
+      "ordinal": 999,
+      "names": [
+        "DestroyRunningObjectTable"
+      ],
+      "target": "ole32.DestroyRunningObjectTable"
+    },
+    {
+      "ordinal": 1000,
+      "names": [
+        "DllDebugObjectRPCHook"
+      ],
+      "target": "ole32.DllDebugObjectRPCHook"
+    },
+    {
+      "ordinal": 1001,
+      "names": [
+        "DllGetClassObject"
+      ],
+      "target": "ole32.DllGetClassObject"
+    },
+    {
+      "ordinal": 1002,
+      "names": [
+        "DllGetClassObjectWOW"
+      ],
+      "target": "ole32.DllGetClassObjectWOW"
+    },
+    {
+      "ordinal": 1003,
+      "names": [
+        "DllRegisterServer"
+      ],
+      "target": "ole32.DllRegisterServer"
+    },
+    {
+      "ordinal": 1004,
+      "names": [
+        "DoDragDrop"
+      ],
+      "target": "ole32.DoDragDrop"
+    },
+    {
+      "ordinal": 1005,
+      "names": [
+        "DragDropSetFDT"
+      ],
+      "target": "ole32.DragDropSetFDT"
+    },
+    {
+      "ordinal": 1006,
+      "names": [
+        "EnableHookObject"
+      ],
+      "target": "ole32.EnableHookObject"
+    },
+    {
+      "ordinal": 1007,
+      "names": [
+        "FindExt"
+      ],
+      "target": "ole32.FindExt"
+    },
+    {
+      "ordinal": 1008,
+      "names": [
+        "FmtIdToPropStgName"
+      ],
+      "target": "ole32.FmtIdToPropStgName"
+    },
+    {
+      "ordinal": 1009,
+      "names": [
+        "FreePropVariantArray"
+      ],
+      "target": "ole32.FreePropVariantArray"
+    },
+    {
+      "ordinal": 1010,
+      "names": [
+        "GetActiveObjectExt"
+      ],
+      "target": "ole32.GetActiveObjectExt"
+    },
+    {
+      "ordinal": 1011,
+      "names": [
+        "GetClassFile"
+      ],
+      "target": "ole32.GetClassFile"
+    },
+    {
+      "ordinal": 1012,
+      "names": [
+        "GetConvertStg"
+      ],
+      "target": "ole32.GetConvertStg"
+    },
+    {
+      "ordinal": 1013,
+      "names": [
+        "GetDocumentBitStg"
+      ],
+      "target": "ole32.GetDocumentBitStg"
+    },
+    {
+      "ordinal": 1014,
+      "names": [
+        "GetErrorInfo"
+      ],
+      "target": "ole32.GetErrorInfo"
+    },
+    {
+      "ordinal": 1015,
+      "names": [
+        "GetHGlobalFromILockBytes"
+      ],
+      "target": "ole32.GetHGlobalFromILockBytes"
+    },
+    {
+      "ordinal": 1016,
+      "names": [
+        "GetHGlobalFromStream"
+      ],
+      "target": "ole32.GetHGlobalFromStream"
+    },
+    {
+      "ordinal": 1017,
+      "names": [
+        "GetHookInterface"
+      ],
+      "target": "ole32.GetHookInterface"
+    },
+    {
+      "ordinal": 1018,
+      "names": [
+        "GetObjectFromRotByPath"
+      ],
+      "target": "ole32.GetObjectFromRotByPath"
+    },
+    {
+      "ordinal": 1019,
+      "names": [
+        "GetRunningObjectTable"
+      ],
+      "target": "ole32.GetRunningObjectTable"
+    },
+    {
+      "ordinal": 1020,
+      "names": [
+        "HACCEL_UserFree"
+      ],
+      "target": "ole32.HACCEL_UserFree"
+    },
+    {
+      "ordinal": 1021,
+      "names": [
+        "HACCEL_UserMarshal"
+      ],
+      "target": "ole32.HACCEL_UserMarshal"
+    },
+    {
+      "ordinal": 1022,
+      "names": [
+        "HACCEL_UserSize"
+      ],
+      "target": "ole32.HACCEL_UserSize"
+    },
+    {
+      "ordinal": 1023,
+      "names": [
+        "HACCEL_UserUnmarshal"
+      ],
+      "target": "ole32.HACCEL_UserUnmarshal"
+    },
+    {
+      "ordinal": 1024,
+      "names": [
+        "HBITMAP_UserFree"
+      ],
+      "target": "ole32.HBITMAP_UserFree"
+    },
+    {
+      "ordinal": 1025,
+      "names": [
+        "HBITMAP_UserMarshal"
+      ],
+      "target": "ole32.HBITMAP_UserMarshal"
+    },
+    {
+      "ordinal": 1026,
+      "names": [
+        "HBITMAP_UserSize"
+      ],
+      "target": "ole32.HBITMAP_UserSize"
+    },
+    {
+      "ordinal": 1027,
+      "names": [
+        "HBITMAP_UserUnmarshal"
+      ],
+      "target": "ole32.HBITMAP_UserUnmarshal"
+    },
+    {
+      "ordinal": 1028,
+      "names": [
+        "HBRUSH_UserFree"
+      ],
+      "target": "ole32.HBRUSH_UserFree"
+    },
+    {
+      "ordinal": 1029,
+      "names": [
+        "HBRUSH_UserMarshal"
+      ],
+      "target": "ole32.HBRUSH_UserMarshal"
+    },
+    {
+      "ordinal": 1030,
+      "names": [
+        "HBRUSH_UserSize"
+      ],
+      "target": "ole32.HBRUSH_UserSize"
+    },
+    {
+      "ordinal": 1031,
+      "names": [
+        "HBRUSH_UserUnmarshal"
+      ],
+      "target": "ole32.HBRUSH_UserUnmarshal"
+    },
+    {
+      "ordinal": 1032,
+      "names": [
+        "HDC_UserFree"
+      ],
+      "target": "ole32.HDC_UserFree"
+    },
+    {
+      "ordinal": 1033,
+      "names": [
+        "HDC_UserMarshal"
+      ],
+      "target": "ole32.HDC_UserMarshal"
+    },
+    {
+      "ordinal": 1034,
+      "names": [
+        "HDC_UserSize"
+      ],
+      "target": "ole32.HDC_UserSize"
+    },
+    {
+      "ordinal": 1035,
+      "names": [
+        "HDC_UserUnmarshal"
+      ],
+      "target": "ole32.HDC_UserUnmarshal"
+    },
+    {
+      "ordinal": 1036,
+      "names": [
+        "HENHMETAFILE_UserFree"
+      ],
+      "target": "ole32.HENHMETAFILE_UserFree"
+    },
+    {
+      "ordinal": 1037,
+      "names": [
+        "HENHMETAFILE_UserMarshal"
+      ],
+      "target": "ole32.HENHMETAFILE_UserMarshal"
+    },
+    {
+      "ordinal": 1038,
+      "names": [
+        "HENHMETAFILE_UserSize"
+      ],
+      "target": "ole32.HENHMETAFILE_UserSize"
+    },
+    {
+      "ordinal": 1039,
+      "names": [
+        "HENHMETAFILE_UserUnmarshal"
+      ],
+      "target": "ole32.HENHMETAFILE_UserUnmarshal"
+    },
+    {
+      "ordinal": 1040,
+      "names": [
+        "HGLOBAL_UserFree"
+      ],
+      "target": "ole32.HGLOBAL_UserFree"
+    },
+    {
+      "ordinal": 1041,
+      "names": [
+        "HGLOBAL_UserMarshal"
+      ],
+      "target": "ole32.HGLOBAL_UserMarshal"
+    },
+    {
+      "ordinal": 1042,
+      "names": [
+        "HGLOBAL_UserSize"
+      ],
+      "target": "ole32.HGLOBAL_UserSize"
+    },
+    {
+      "ordinal": 1043,
+      "names": [
+        "HGLOBAL_UserUnmarshal"
+      ],
+      "target": "ole32.HGLOBAL_UserUnmarshal"
+    },
+    {
+      "ordinal": 1044,
+      "names": [
+        "HICON_UserFree"
+      ],
+      "target": "ole32.HICON_UserFree"
+    },
+    {
+      "ordinal": 1045,
+      "names": [
+        "HICON_UserMarshal"
+      ],
+      "target": "ole32.HICON_UserMarshal"
+    },
+    {
+      "ordinal": 1046,
+      "names": [
+        "HICON_UserSize"
+      ],
+      "target": "ole32.HICON_UserSize"
+    },
+    {
+      "ordinal": 1047,
+      "names": [
+        "HICON_UserUnmarshal"
+      ],
+      "target": "ole32.HICON_UserUnmarshal"
+    },
+    {
+      "ordinal": 1048,
+      "names": [
+        "HMENU_UserFree"
+      ],
+      "target": "ole32.HMENU_UserFree"
+    },
+    {
+      "ordinal": 1049,
+      "names": [
+        "HMENU_UserMarshal"
+      ],
+      "target": "ole32.HMENU_UserMarshal"
+    },
+    {
+      "ordinal": 1050,
+      "names": [
+        "HMENU_UserSize"
+      ],
+      "target": "ole32.HMENU_UserSize"
+    },
+    {
+      "ordinal": 1051,
+      "names": [
+        "HMENU_UserUnmarshal"
+      ],
+      "target": "ole32.HMENU_UserUnmarshal"
+    },
+    {
+      "ordinal": 1052,
+      "names": [
+        "HMETAFILEPICT_UserFree"
+      ],
+      "target": "ole32.HMETAFILEPICT_UserFree"
+    },
+    {
+      "ordinal": 1053,
+      "names": [
+        "HMETAFILEPICT_UserMarshal"
+      ],
+      "target": "ole32.HMETAFILEPICT_UserMarshal"
+    },
+    {
+      "ordinal": 1054,
+      "names": [
+        "HMETAFILEPICT_UserSize"
+      ],
+      "target": "ole32.HMETAFILEPICT_UserSize"
+    },
+    {
+      "ordinal": 1055,
+      "names": [
+        "HMETAFILEPICT_UserUnmarshal"
+      ],
+      "target": "ole32.HMETAFILEPICT_UserUnmarshal"
+    },
+    {
+      "ordinal": 1056,
+      "names": [
+        "HMETAFILE_UserFree"
+      ],
+      "target": "ole32.HMETAFILE_UserFree"
+    },
+    {
+      "ordinal": 1057,
+      "names": [
+        "HMETAFILE_UserMarshal"
+      ],
+      "target": "ole32.HMETAFILE_UserMarshal"
+    },
+    {
+      "ordinal": 1058,
+      "names": [
+        "HMETAFILE_UserSize"
+      ],
+      "target": "ole32.HMETAFILE_UserSize"
+    },
+    {
+      "ordinal": 1059,
+      "names": [
+        "HMETAFILE_UserUnmarshal"
+      ],
+      "target": "ole32.HMETAFILE_UserUnmarshal"
+    },
+    {
+      "ordinal": 1060,
+      "names": [
+        "HMONITOR_UserFree"
+      ],
+      "target": "ole32.HMONITOR_UserFree"
+    },
+    {
+      "ordinal": 1061,
+      "names": [
+        "HMONITOR_UserMarshal"
+      ],
+      "target": "ole32.HMONITOR_UserMarshal"
+    },
+    {
+      "ordinal": 1062,
+      "names": [
+        "HMONITOR_UserSize"
+      ],
+      "target": "ole32.HMONITOR_UserSize"
+    },
+    {
+      "ordinal": 1063,
+      "names": [
+        "HMONITOR_UserUnmarshal"
+      ],
+      "target": "ole32.HMONITOR_UserUnmarshal"
+    },
+    {
+      "ordinal": 1064,
+      "names": [
+        "HPALETTE_UserFree"
+      ],
+      "target": "ole32.HPALETTE_UserFree"
+    },
+    {
+      "ordinal": 1065,
+      "names": [
+        "HPALETTE_UserMarshal"
+      ],
+      "target": "ole32.HPALETTE_UserMarshal"
+    },
+    {
+      "ordinal": 1066,
+      "names": [
+        "HPALETTE_UserSize"
+      ],
+      "target": "ole32.HPALETTE_UserSize"
+    },
+    {
+      "ordinal": 1067,
+      "names": [
+        "HPALETTE_UserUnmarshal"
+      ],
+      "target": "ole32.HPALETTE_UserUnmarshal"
+    },
+    {
+      "ordinal": 1068,
+      "names": [
+        "HRGN_UserFree"
+      ],
+      "target": "ole32.HRGN_UserFree"
+    },
+    {
+      "ordinal": 1069,
+      "names": [
+        "HRGN_UserMarshal"
+      ],
+      "target": "ole32.HRGN_UserMarshal"
+    },
+    {
+      "ordinal": 1070,
+      "names": [
+        "HRGN_UserSize"
+      ],
+      "target": "ole32.HRGN_UserSize"
+    },
+    {
+      "ordinal": 1071,
+      "names": [
+        "HRGN_UserUnmarshal"
+      ],
+      "target": "ole32.HRGN_UserUnmarshal"
+    },
+    {
+      "ordinal": 1072,
+      "names": [
+        "HWND_UserFree"
+      ],
+      "target": "ole32.HWND_UserFree"
+    },
+    {
+      "ordinal": 1073,
+      "names": [
+        "HWND_UserMarshal"
+      ],
+      "target": "ole32.HWND_UserMarshal"
+    },
+    {
+      "ordinal": 1074,
+      "names": [
+        "HWND_UserSize"
+      ],
+      "target": "ole32.HWND_UserSize"
+    },
+    {
+      "ordinal": 1075,
+      "names": [
+        "HWND_UserUnmarshal"
+      ],
+      "target": "ole32.HWND_UserUnmarshal"
+    },
+    {
+      "ordinal": 1076,
+      "names": [
+        "HkOleRegisterObject"
+      ],
+      "target": "ole32.HkOleRegisterObject"
+    },
+    {
+      "ordinal": 1077,
+      "names": [
+        "IIDFromString"
+      ],
+      "target": "ole32.IIDFromString"
+    },
+    {
+      "ordinal": 1078,
+      "names": [
+        "IsAccelerator"
+      ],
+      "target": "ole32.IsAccelerator"
+    },
+    {
+      "ordinal": 1079,
+      "names": [
+        "IsEqualGUID"
+      ],
+      "target": "ole32.IsEqualGUID"
+    },
+    {
+      "ordinal": 1080,
+      "names": [
+        "IsRoInitializeASTAAllowedInDesktop"
+      ],
+      "target": "ole32.IsRoInitializeASTAAllowedInDesktop"
+    },
+    {
+      "ordinal": 1081,
+      "names": [
+        "IsValidIid"
+      ],
+      "target": "ole32.IsValidIid"
+    },
+    {
+      "ordinal": 1082,
+      "names": [
+        "IsValidInterface"
+      ],
+      "target": "ole32.IsValidInterface"
+    },
+    {
+      "ordinal": 1083,
+      "names": [
+        "IsValidPtrIn"
+      ],
+      "target": "ole32.IsValidPtrIn"
+    },
+    {
+      "ordinal": 1084,
+      "names": [
+        "IsValidPtrOut"
+      ],
+      "target": "ole32.IsValidPtrOut"
+    },
+    {
+      "ordinal": 1085,
+      "names": [
+        "MkParseDisplayName"
+      ],
+      "target": "ole32.MkParseDisplayName"
+    },
+    {
+      "ordinal": 1086,
+      "names": [
+        "MonikerCommonPrefixWith"
+      ],
+      "target": "ole32.MonikerCommonPrefixWith"
+    },
+    {
+      "ordinal": 1087,
+      "names": [
+        "MonikerRelativePathTo"
+      ],
+      "target": "ole32.MonikerRelativePathTo"
+    },
+    {
+      "ordinal": 1088,
+      "names": [
+        "NdrOleInitializeExtension"
+      ],
+      "target": "ole32.NdrOleInitializeExtension"
+    },
+    {
+      "ordinal": 1089,
+      "names": [
+        "NdrProxyForwardingFunction10"
+      ],
+      "target": "ole32.NdrProxyForwardingFunction10"
+    },
+    {
+      "ordinal": 1090,
+      "names": [
+        "NdrProxyForwardingFunction11"
+      ],
+      "target": "ole32.NdrProxyForwardingFunction11"
+    },
+    {
+      "ordinal": 1091,
+      "names": [
+        "NdrProxyForwardingFunction12"
+      ],
+      "target": "ole32.NdrProxyForwardingFunction12"
+    },
+    {
+      "ordinal": 1092,
+      "names": [
+        "NdrProxyForwardingFunction13"
+      ],
+      "target": "ole32.NdrProxyForwardingFunction13"
+    },
+    {
+      "ordinal": 1093,
+      "names": [
+        "NdrProxyForwardingFunction14"
+      ],
+      "target": "ole32.NdrProxyForwardingFunction14"
+    },
+    {
+      "ordinal": 1094,
+      "names": [
+        "NdrProxyForwardingFunction15"
+      ],
+      "target": "ole32.NdrProxyForwardingFunction15"
+    },
+    {
+      "ordinal": 1095,
+      "names": [
+        "NdrProxyForwardingFunction16"
+      ],
+      "target": "ole32.NdrProxyForwardingFunction16"
+    },
+    {
+      "ordinal": 1096,
+      "names": [
+        "NdrProxyForwardingFunction17"
+      ],
+      "target": "ole32.NdrProxyForwardingFunction17"
+    },
+    {
+      "ordinal": 1097,
+      "names": [
+        "NdrProxyForwardingFunction18"
+      ],
+      "target": "ole32.NdrProxyForwardingFunction18"
+    },
+    {
+      "ordinal": 1098,
+      "names": [
+        "NdrProxyForwardingFunction19"
+      ],
+      "target": "ole32.NdrProxyForwardingFunction19"
+    },
+    {
+      "ordinal": 1099,
+      "names": [
+        "NdrProxyForwardingFunction20"
+      ],
+      "target": "ole32.NdrProxyForwardingFunction20"
+    },
+    {
+      "ordinal": 1100,
+      "names": [
+        "NdrProxyForwardingFunction21"
+      ],
+      "target": "ole32.NdrProxyForwardingFunction21"
+    },
+    {
+      "ordinal": 1101,
+      "names": [
+        "NdrProxyForwardingFunction22"
+      ],
+      "target": "ole32.NdrProxyForwardingFunction22"
+    },
+    {
+      "ordinal": 1102,
+      "names": [
+        "NdrProxyForwardingFunction23"
+      ],
+      "target": "ole32.NdrProxyForwardingFunction23"
+    },
+    {
+      "ordinal": 1103,
+      "names": [
+        "NdrProxyForwardingFunction24"
+      ],
+      "target": "ole32.NdrProxyForwardingFunction24"
+    },
+    {
+      "ordinal": 1104,
+      "names": [
+        "NdrProxyForwardingFunction25"
+      ],
+      "target": "ole32.NdrProxyForwardingFunction25"
+    },
+    {
+      "ordinal": 1105,
+      "names": [
+        "NdrProxyForwardingFunction26"
+      ],
+      "target": "ole32.NdrProxyForwardingFunction26"
+    },
+    {
+      "ordinal": 1106,
+      "names": [
+        "NdrProxyForwardingFunction27"
+      ],
+      "target": "ole32.NdrProxyForwardingFunction27"
+    },
+    {
+      "ordinal": 1107,
+      "names": [
+        "NdrProxyForwardingFunction28"
+      ],
+      "target": "ole32.NdrProxyForwardingFunction28"
+    },
+    {
+      "ordinal": 1108,
+      "names": [
+        "NdrProxyForwardingFunction29"
+      ],
+      "target": "ole32.NdrProxyForwardingFunction29"
+    },
+    {
+      "ordinal": 1109,
+      "names": [
+        "NdrProxyForwardingFunction30"
+      ],
+      "target": "ole32.NdrProxyForwardingFunction30"
+    },
+    {
+      "ordinal": 1110,
+      "names": [
+        "NdrProxyForwardingFunction31"
+      ],
+      "target": "ole32.NdrProxyForwardingFunction31"
+    },
+    {
+      "ordinal": 1111,
+      "names": [
+        "NdrProxyForwardingFunction32"
+      ],
+      "target": "ole32.NdrProxyForwardingFunction32"
+    },
+    {
+      "ordinal": 1112,
+      "names": [
+        "NdrProxyForwardingFunction3"
+      ],
+      "target": "ole32.NdrProxyForwardingFunction3"
+    },
+    {
+      "ordinal": 1113,
+      "names": [
+        "NdrProxyForwardingFunction4"
+      ],
+      "target": "ole32.NdrProxyForwardingFunction4"
+    },
+    {
+      "ordinal": 1114,
+      "names": [
+        "NdrProxyForwardingFunction5"
+      ],
+      "target": "ole32.NdrProxyForwardingFunction5"
+    },
+    {
+      "ordinal": 1115,
+      "names": [
+        "NdrProxyForwardingFunction6"
+      ],
+      "target": "ole32.NdrProxyForwardingFunction6"
+    },
+    {
+      "ordinal": 1116,
+      "names": [
+        "NdrProxyForwardingFunction7"
+      ],
+      "target": "ole32.NdrProxyForwardingFunction7"
+    },
+    {
+      "ordinal": 1117,
+      "names": [
+        "NdrProxyForwardingFunction8"
+      ],
+      "target": "ole32.NdrProxyForwardingFunction8"
+    },
+    {
+      "ordinal": 1118,
+      "names": [
+        "NdrProxyForwardingFunction9"
+      ],
+      "target": "ole32.NdrProxyForwardingFunction9"
+    },
+    {
+      "ordinal": 1119,
+      "names": [
+        "ObjectStublessClient10"
+      ],
+      "target": "ole32.ObjectStublessClient10"
+    },
+    {
+      "ordinal": 1120,
+      "names": [
+        "ObjectStublessClient11"
+      ],
+      "target": "ole32.ObjectStublessClient11"
+    },
+    {
+      "ordinal": 1121,
+      "names": [
+        "ObjectStublessClient12"
+      ],
+      "target": "ole32.ObjectStublessClient12"
+    },
+    {
+      "ordinal": 1122,
+      "names": [
+        "ObjectStublessClient13"
+      ],
+      "target": "ole32.ObjectStublessClient13"
+    },
+    {
+      "ordinal": 1123,
+      "names": [
+        "ObjectStublessClient14"
+      ],
+      "target": "ole32.ObjectStublessClient14"
+    },
+    {
+      "ordinal": 1124,
+      "names": [
+        "ObjectStublessClient15"
+      ],
+      "target": "ole32.ObjectStublessClient15"
+    },
+    {
+      "ordinal": 1125,
+      "names": [
+        "ObjectStublessClient16"
+      ],
+      "target": "ole32.ObjectStublessClient16"
+    },
+    {
+      "ordinal": 1126,
+      "names": [
+        "ObjectStublessClient17"
+      ],
+      "target": "ole32.ObjectStublessClient17"
+    },
+    {
+      "ordinal": 1127,
+      "names": [
+        "ObjectStublessClient18"
+      ],
+      "target": "ole32.ObjectStublessClient18"
+    },
+    {
+      "ordinal": 1128,
+      "names": [
+        "ObjectStublessClient19"
+      ],
+      "target": "ole32.ObjectStublessClient19"
+    },
+    {
+      "ordinal": 1129,
+      "names": [
+        "ObjectStublessClient20"
+      ],
+      "target": "ole32.ObjectStublessClient20"
+    },
+    {
+      "ordinal": 1130,
+      "names": [
+        "ObjectStublessClient21"
+      ],
+      "target": "ole32.ObjectStublessClient21"
+    },
+    {
+      "ordinal": 1131,
+      "names": [
+        "ObjectStublessClient22"
+      ],
+      "target": "ole32.ObjectStublessClient22"
+    },
+    {
+      "ordinal": 1132,
+      "names": [
+        "ObjectStublessClient23"
+      ],
+      "target": "ole32.ObjectStublessClient23"
+    },
+    {
+      "ordinal": 1133,
+      "names": [
+        "ObjectStublessClient24"
+      ],
+      "target": "ole32.ObjectStublessClient24"
+    },
+    {
+      "ordinal": 1134,
+      "names": [
+        "ObjectStublessClient25"
+      ],
+      "target": "ole32.ObjectStublessClient25"
+    },
+    {
+      "ordinal": 1135,
+      "names": [
+        "ObjectStublessClient26"
+      ],
+      "target": "ole32.ObjectStublessClient26"
+    },
+    {
+      "ordinal": 1136,
+      "names": [
+        "ObjectStublessClient27"
+      ],
+      "target": "ole32.ObjectStublessClient27"
+    },
+    {
+      "ordinal": 1137,
+      "names": [
+        "ObjectStublessClient28"
+      ],
+      "target": "ole32.ObjectStublessClient28"
+    },
+    {
+      "ordinal": 1138,
+      "names": [
+        "ObjectStublessClient29"
+      ],
+      "target": "ole32.ObjectStublessClient29"
+    },
+    {
+      "ordinal": 1139,
+      "names": [
+        "ObjectStublessClient30"
+      ],
+      "target": "ole32.ObjectStublessClient30"
+    },
+    {
+      "ordinal": 1140,
+      "names": [
+        "ObjectStublessClient31"
+      ],
+      "target": "ole32.ObjectStublessClient31"
+    },
+    {
+      "ordinal": 1141,
+      "names": [
+        "ObjectStublessClient32"
+      ],
+      "target": "ole32.ObjectStublessClient32"
+    },
+    {
+      "ordinal": 1142,
+      "names": [
+        "ObjectStublessClient3"
+      ],
+      "target": "ole32.ObjectStublessClient3"
+    },
+    {
+      "ordinal": 1143,
+      "names": [
+        "ObjectStublessClient4"
+      ],
+      "target": "ole32.ObjectStublessClient4"
+    },
+    {
+      "ordinal": 1144,
+      "names": [
+        "ObjectStublessClient5"
+      ],
+      "target": "ole32.ObjectStublessClient5"
+    },
+    {
+      "ordinal": 1145,
+      "names": [
+        "ObjectStublessClient6"
+      ],
+      "target": "ole32.ObjectStublessClient6"
+    },
+    {
+      "ordinal": 1146,
+      "names": [
+        "ObjectStublessClient7"
+      ],
+      "target": "ole32.ObjectStublessClient7"
+    },
+    {
+      "ordinal": 1147,
+      "names": [
+        "ObjectStublessClient8"
+      ],
+      "target": "ole32.ObjectStublessClient8"
+    },
+    {
+      "ordinal": 1148,
+      "names": [
+        "ObjectStublessClient9"
+      ],
+      "target": "ole32.ObjectStublessClient9"
+    },
+    {
+      "ordinal": 1149,
+      "names": [
+        "Ole32DllGetClassObject"
+      ],
+      "target": "ole32.Ole32DllGetClassObject"
+    },
+    {
+      "ordinal": 1150,
+      "names": [
+        "OleBuildVersion"
+      ],
+      "target": "ole32.OleBuildVersion"
+    },
+    {
+      "ordinal": 1151,
+      "names": [
+        "OleConvertIStorageToOLESTREAM"
+      ],
+      "target": "ole32.OleConvertIStorageToOLESTREAM"
+    },
+    {
+      "ordinal": 1152,
+      "names": [
+        "OleConvertIStorageToOLESTREAMEx"
+      ],
+      "target": "ole32.OleConvertIStorageToOLESTREAMEx"
+    },
+    {
+      "ordinal": 1153,
+      "names": [
+        "OleConvertOLESTREAMToIStorage"
+      ],
+      "target": "ole32.OleConvertOLESTREAMToIStorage"
+    },
+    {
+      "ordinal": 1154,
+      "names": [
+        "OleConvertOLESTREAMToIStorageEx"
+      ],
+      "target": "ole32.OleConvertOLESTREAMToIStorageEx"
+    },
+    {
+      "ordinal": 1155,
+      "names": [
+        "OleCreate"
+      ],
+      "target": "ole32.OleCreate"
+    },
+    {
+      "ordinal": 1156,
+      "names": [
+        "OleCreateDefaultHandler"
+      ],
+      "target": "ole32.OleCreateDefaultHandler"
+    },
+    {
+      "ordinal": 1157,
+      "names": [
+        "OleCreateEmbeddingHelper"
+      ],
+      "target": "ole32.OleCreateEmbeddingHelper"
+    },
+    {
+      "ordinal": 1158,
+      "names": [
+        "OleCreateEx"
+      ],
+      "target": "ole32.OleCreateEx"
+    },
+    {
+      "ordinal": 1159,
+      "names": [
+        "OleCreateFontIndirectExt"
+      ],
+      "target": "ole32.OleCreateFontIndirectExt"
+    },
+    {
+      "ordinal": 1160,
+      "names": [
+        "OleCreateFromData"
+      ],
+      "target": "ole32.OleCreateFromData"
+    },
+    {
+      "ordinal": 1161,
+      "names": [
+        "OleCreateFromDataEx"
+      ],
+      "target": "ole32.OleCreateFromDataEx"
+    },
+    {
+      "ordinal": 1162,
+      "names": [
+        "OleCreateFromFile"
+      ],
+      "target": "ole32.OleCreateFromFile"
+    },
+    {
+      "ordinal": 1163,
+      "names": [
+        "OleCreateFromFileEx"
+      ],
+      "target": "ole32.OleCreateFromFileEx"
+    },
+    {
+      "ordinal": 1164,
+      "names": [
+        "OleCreateLink"
+      ],
+      "target": "ole32.OleCreateLink"
+    },
+    {
+      "ordinal": 1165,
+      "names": [
+        "OleCreateLinkEx"
+      ],
+      "target": "ole32.OleCreateLinkEx"
+    },
+    {
+      "ordinal": 1166,
+      "names": [
+        "OleCreateLinkFromData"
+      ],
+      "target": "ole32.OleCreateLinkFromData"
+    },
+    {
+      "ordinal": 1167,
+      "names": [
+        "OleCreateLinkFromDataEx"
+      ],
+      "target": "ole32.OleCreateLinkFromDataEx"
+    },
+    {
+      "ordinal": 1168,
+      "names": [
+        "OleCreateLinkToFile"
+      ],
+      "target": "ole32.OleCreateLinkToFile"
+    },
+    {
+      "ordinal": 1169,
+      "names": [
+        "OleCreateLinkToFileEx"
+      ],
+      "target": "ole32.OleCreateLinkToFileEx"
+    },
+    {
+      "ordinal": 1170,
+      "names": [
+        "OleCreateMenuDescriptor"
+      ],
+      "target": "ole32.OleCreateMenuDescriptor"
+    },
+    {
+      "ordinal": 1171,
+      "names": [
+        "OleCreatePictureIndirectExt"
+      ],
+      "target": "ole32.OleCreatePictureIndirectExt"
+    },
+    {
+      "ordinal": 1172,
+      "names": [
+        "OleCreatePropertyFrameIndirectExt"
+      ],
+      "target": "ole32.OleCreatePropertyFrameIndirectExt"
+    },
+    {
+      "ordinal": 1173,
+      "names": [
+        "OleCreateStaticFromData"
+      ],
+      "target": "ole32.OleCreateStaticFromData"
+    },
+    {
+      "ordinal": 1174,
+      "names": [
+        "OleDestroyMenuDescriptor"
+      ],
+      "target": "ole32.OleDestroyMenuDescriptor"
+    },
+    {
+      "ordinal": 1175,
+      "names": [
+        "OleDoAutoConvert"
+      ],
+      "target": "ole32.OleDoAutoConvert"
+    },
+    {
+      "ordinal": 1176,
+      "names": [
+        "OleDraw"
+      ],
+      "target": "ole32.OleDraw"
+    },
+    {
+      "ordinal": 1177,
+      "names": [
+        "OleDuplicateData"
+      ],
+      "target": "ole32.OleDuplicateData"
+    },
+    {
+      "ordinal": 1178,
+      "names": [
+        "OleFlushClipboard"
+      ],
+      "target": "ole32.OleFlushClipboard"
+    },
+    {
+      "ordinal": 1179,
+      "names": [
+        "OleGetAutoConvert"
+      ],
+      "target": "ole32.OleGetAutoConvert"
+    },
+    {
+      "ordinal": 1180,
+      "names": [
+        "OleGetClipboard"
+      ],
+      "target": "ole32.OleGetClipboard"
+    },
+    {
+      "ordinal": 1181,
+      "names": [
+        "OleGetClipboardWithEnterpriseInfo"
+      ],
+      "target": "ole32.OleGetClipboardWithEnterpriseInfo"
+    },
+    {
+      "ordinal": 1182,
+      "names": [
+        "OleGetIconOfClass"
+      ],
+      "target": "ole32.OleGetIconOfClass"
+    },
+    {
+      "ordinal": 1183,
+      "names": [
+        "OleGetIconOfFile"
+      ],
+      "target": "ole32.OleGetIconOfFile"
+    },
+    {
+      "ordinal": 1184,
+      "names": [
+        "OleIconToCursorExt"
+      ],
+      "target": "ole32.OleIconToCursorExt"
+    },
+    {
+      "ordinal": 1185,
+      "names": [
+        "OleInitialize"
+      ],
+      "target": "ole32.OleInitialize"
+    },
+    {
+      "ordinal": 1186,
+      "names": [
+        "OleInitializeWOW"
+      ],
+      "target": "ole32.OleInitializeWOW"
+    },
+    {
+      "ordinal": 1187,
+      "names": [
+        "OleIsCurrentClipboard"
+      ],
+      "target": "ole32.OleIsCurrentClipboard"
+    },
+    {
+      "ordinal": 1188,
+      "names": [
+        "OleIsRunning"
+      ],
+      "target": "ole32.OleIsRunning"
+    },
+    {
+      "ordinal": 1189,
+      "names": [
+        "OleLoad"
+      ],
+      "target": "ole32.OleLoad"
+    },
+    {
+      "ordinal": 1190,
+      "names": [
+        "OleLoadFromStream"
+      ],
+      "target": "ole32.OleLoadFromStream"
+    },
+    {
+      "ordinal": 1191,
+      "names": [
+        "OleLoadPictureExt"
+      ],
+      "target": "ole32.OleLoadPictureExt"
+    },
+    {
+      "ordinal": 1192,
+      "names": [
+        "OleLoadPictureFileExt"
+      ],
+      "target": "ole32.OleLoadPictureFileExt"
+    },
+    {
+      "ordinal": 1193,
+      "names": [
+        "OleLoadPicturePathExt"
+      ],
+      "target": "ole32.OleLoadPicturePathExt"
+    },
+    {
+      "ordinal": 1194,
+      "names": [
+        "OleLockRunning"
+      ],
+      "target": "ole32.OleLockRunning"
+    },
+    {
+      "ordinal": 1195,
+      "names": [
+        "OleMetafilePictFromIconAndLabel"
+      ],
+      "target": "ole32.OleMetafilePictFromIconAndLabel"
+    },
+    {
+      "ordinal": 1196,
+      "names": [
+        "OleNoteObjectVisible"
+      ],
+      "target": "ole32.OleNoteObjectVisible"
+    },
+    {
+      "ordinal": 1197,
+      "names": [
+        "OleQueryCreateFromData"
+      ],
+      "target": "ole32.OleQueryCreateFromData"
+    },
+    {
+      "ordinal": 1198,
+      "names": [
+        "OleQueryLinkFromData"
+      ],
+      "target": "ole32.OleQueryLinkFromData"
+    },
+    {
+      "ordinal": 1199,
+      "names": [
+        "OleRegEnumFormatEtc"
+      ],
+      "target": "ole32.OleRegEnumFormatEtc"
+    },
+    {
+      "ordinal": 1200,
+      "names": [
+        "OleRegEnumVerbs"
+      ],
+      "target": "ole32.OleRegEnumVerbs"
+    },
+    {
+      "ordinal": 1201,
+      "names": [
+        "OleRegGetMiscStatus"
+      ],
+      "target": "ole32.OleRegGetMiscStatus"
+    },
+    {
+      "ordinal": 1202,
+      "names": [
+        "OleRegGetUserType"
+      ],
+      "target": "ole32.OleRegGetUserType"
+    },
+    {
+      "ordinal": 1203,
+      "names": [
+        "OleReleaseEnumVerbCache"
+      ],
+      "target": "ole32.OleReleaseEnumVerbCache"
+    },
+    {
+      "ordinal": 1204,
+      "names": [
+        "OleRun"
+      ],
+      "target": "ole32.OleRun"
+    },
+    {
+      "ordinal": 1205,
+      "names": [
+        "OleSave"
+      ],
+      "target": "ole32.OleSave"
+    },
+    {
+      "ordinal": 1206,
+      "names": [
+        "OleSavePictureFileExt"
+      ],
+      "target": "ole32.OleSavePictureFileExt"
+    },
+    {
+      "ordinal": 1207,
+      "names": [
+        "OleSaveToStream"
+      ],
+      "target": "ole32.OleSaveToStream"
+    },
+    {
+      "ordinal": 1208,
+      "names": [
+        "OleSetAutoConvert"
+      ],
+      "target": "ole32.OleSetAutoConvert"
+    },
+    {
+      "ordinal": 1209,
+      "names": [
+        "OleSetClipboard"
+      ],
+      "target": "ole32.OleSetClipboard"
+    },
+    {
+      "ordinal": 1210,
+      "names": [
+        "OleSetContainedObject"
+      ],
+      "target": "ole32.OleSetContainedObject"
+    },
+    {
+      "ordinal": 1211,
+      "names": [
+        "OleSetMenuDescriptor"
+      ],
+      "target": "ole32.OleSetMenuDescriptor"
+    },
+    {
+      "ordinal": 1212,
+      "names": [
+        "OleTranslateAccelerator"
+      ],
+      "target": "ole32.OleTranslateAccelerator"
+    },
+    {
+      "ordinal": 1213,
+      "names": [
+        "OleTranslateColorExt"
+      ],
+      "target": "ole32.OleTranslateColorExt"
+    },
+    {
+      "ordinal": 1214,
+      "names": [
+        "OleUninitialize"
+      ],
+      "target": "ole32.OleUninitialize"
+    },
+    {
+      "ordinal": 1215,
+      "names": [
+        "OpenOrCreateStream"
+      ],
+      "target": "ole32.OpenOrCreateStream"
+    },
+    {
+      "ordinal": 1216,
+      "names": [
+        "ProgIDFromCLSID"
+      ],
+      "target": "ole32.ProgIDFromCLSID"
+    },
+    {
+      "ordinal": 1217,
+      "names": [
+        "PropStgNameToFmtId"
+      ],
+      "target": "ole32.PropStgNameToFmtId"
+    },
+    {
+      "ordinal": 1218,
+      "names": [
+        "PropSysAllocString"
+      ],
+      "target": "ole32.PropSysAllocString"
+    },
+    {
+      "ordinal": 1219,
+      "names": [
+        "PropSysFreeString"
+      ],
+      "target": "ole32.PropSysFreeString"
+    },
+    {
+      "ordinal": 1220,
+      "names": [
+        "PropVariantChangeType"
+      ],
+      "target": "ole32.PropVariantChangeType"
+    },
+    {
+      "ordinal": 1221,
+      "names": [
+        "PropVariantClear"
+      ],
+      "target": "ole32.PropVariantClear"
+    },
+    {
+      "ordinal": 1222,
+      "names": [
+        "PropVariantCopy"
+      ],
+      "target": "ole32.PropVariantCopy"
+    },
+    {
+      "ordinal": 1223,
+      "names": [
+        "ReadClassStg"
+      ],
+      "target": "ole32.ReadClassStg"
+    },
+    {
+      "ordinal": 1224,
+      "names": [
+        "ReadClassStm"
+      ],
+      "target": "ole32.ReadClassStm"
+    },
+    {
+      "ordinal": 1225,
+      "names": [
+        "ReadFmtUserTypeStg"
+      ],
+      "target": "ole32.ReadFmtUserTypeStg"
+    },
+    {
+      "ordinal": 1226,
+      "names": [
+        "ReadOleStg"
+      ],
+      "target": "ole32.ReadOleStg"
+    },
+    {
+      "ordinal": 1227,
+      "names": [
+        "ReadStringStream"
+      ],
+      "target": "ole32.ReadStringStream"
+    },
+    {
+      "ordinal": 1228,
+      "names": [
+        "RegisterActiveObjectExt"
+      ],
+      "target": "ole32.RegisterActiveObjectExt"
+    },
+    {
+      "ordinal": 1229,
+      "names": [
+        "RegisterDragDrop"
+      ],
+      "target": "ole32.RegisterDragDrop"
+    },
+    {
+      "ordinal": 1230,
+      "names": [
+        "ReleaseStgMedium"
+      ],
+      "target": "ole32.ReleaseStgMedium"
+    },
+    {
+      "ordinal": 1231,
+      "names": [
+        "RevokeActiveObjectExt"
+      ],
+      "target": "ole32.RevokeActiveObjectExt"
+    },
+    {
+      "ordinal": 1232,
+      "names": [
+        "RevokeDragDrop"
+      ],
+      "target": "ole32.RevokeDragDrop"
+    },
+    {
+      "ordinal": 1233,
+      "names": [
+        "RoGetAgileReference"
+      ],
+      "target": "ole32.RoGetAgileReference"
+    },
+    {
+      "ordinal": 1234,
+      "names": [
+        "SNB_UserFree"
+      ],
+      "target": "ole32.SNB_UserFree"
+    },
+    {
+      "ordinal": 1235,
+      "names": [
+        "SNB_UserMarshal"
+      ],
+      "target": "ole32.SNB_UserMarshal"
+    },
+    {
+      "ordinal": 1236,
+      "names": [
+        "SNB_UserSize"
+      ],
+      "target": "ole32.SNB_UserSize"
+    },
+    {
+      "ordinal": 1237,
+      "names": [
+        "SNB_UserUnmarshal"
+      ],
+      "target": "ole32.SNB_UserUnmarshal"
+    },
+    {
+      "ordinal": 1238,
+      "names": [
+        "STGMEDIUM_UserFree"
+      ],
+      "target": "ole32.STGMEDIUM_UserFree"
+    },
+    {
+      "ordinal": 1239,
+      "names": [
+        "STGMEDIUM_UserMarshal"
+      ],
+      "target": "ole32.STGMEDIUM_UserMarshal"
+    },
+    {
+      "ordinal": 1240,
+      "names": [
+        "STGMEDIUM_UserSize"
+      ],
+      "target": "ole32.STGMEDIUM_UserSize"
+    },
+    {
+      "ordinal": 1241,
+      "names": [
+        "STGMEDIUM_UserUnmarshal"
+      ],
+      "target": "ole32.STGMEDIUM_UserUnmarshal"
+    },
+    {
+      "ordinal": 1242,
+      "names": [
+        "SetConvertStg"
+      ],
+      "target": "ole32.SetConvertStg"
+    },
+    {
+      "ordinal": 1243,
+      "names": [
+        "SetDocumentBitStg"
+      ],
+      "target": "ole32.SetDocumentBitStg"
+    },
+    {
+      "ordinal": 1244,
+      "names": [
+        "SetErrorInfo"
+      ],
+      "target": "ole32.SetErrorInfo"
+    },
+    {
+      "ordinal": 1245,
+      "names": [
+        "SetWOWThunkGlobalPtr"
+      ],
+      "target": "ole32.SetWOWThunkGlobalPtr"
+    },
+    {
+      "ordinal": 1246,
+      "names": [
+        "StgConvertPropertyToVariant"
+      ],
+      "target": "ole32.StgConvertPropertyToVariant"
+    },
+    {
+      "ordinal": 1247,
+      "names": [
+        "StgConvertVariantToProperty"
+      ],
+      "target": "ole32.StgConvertVariantToProperty"
+    },
+    {
+      "ordinal": 1248,
+      "names": [
+        "StgCreateDocfile"
+      ],
+      "target": "ole32.StgCreateDocfile"
+    },
+    {
+      "ordinal": 1249,
+      "names": [
+        "StgCreateDocfileOnILockBytes"
+      ],
+      "target": "ole32.StgCreateDocfileOnILockBytes"
+    },
+    {
+      "ordinal": 1250,
+      "names": [
+        "StgCreatePropSetStg"
+      ],
+      "target": "ole32.StgCreatePropSetStg"
+    },
+    {
+      "ordinal": 1251,
+      "names": [
+        "StgCreatePropStg"
+      ],
+      "target": "ole32.StgCreatePropStg"
+    },
+    {
+      "ordinal": 1252,
+      "names": [
+        "StgCreateStorageEx"
+      ],
+      "target": "ole32.StgCreateStorageEx"
+    },
+    {
+      "ordinal": 1253,
+      "names": [
+        "StgGetIFillLockBytesOnFile"
+      ],
+      "target": "ole32.StgGetIFillLockBytesOnFile"
+    },
+    {
+      "ordinal": 1254,
+      "names": [
+        "StgGetIFillLockBytesOnILockBytes"
+      ],
+      "target": "ole32.StgGetIFillLockBytesOnILockBytes"
+    },
+    {
+      "ordinal": 1255,
+      "names": [
+        "StgIsStorageFile"
+      ],
+      "target": "ole32.StgIsStorageFile"
+    },
+    {
+      "ordinal": 1256,
+      "names": [
+        "StgIsStorageILockBytes"
+      ],
+      "target": "ole32.StgIsStorageILockBytes"
+    },
+    {
+      "ordinal": 1257,
+      "names": [
+        "StgOpenAsyncDocfileOnIFillLockBytes"
+      ],
+      "target": "ole32.StgOpenAsyncDocfileOnIFillLockBytes"
+    },
+    {
+      "ordinal": 1258,
+      "names": [
+        "StgOpenPropStg"
+      ],
+      "target": "ole32.StgOpenPropStg"
+    },
+    {
+      "ordinal": 1259,
+      "names": [
+        "StgOpenStorage"
+      ],
+      "target": "ole32.StgOpenStorage"
+    },
+    {
+      "ordinal": 1260,
+      "names": [
+        "StgOpenStorageEx"
+      ],
+      "target": "ole32.StgOpenStorageEx"
+    },
+    {
+      "ordinal": 1261,
+      "names": [
+        "StgOpenStorageOnHandle"
+      ],
+      "target": "ole32.StgOpenStorageOnHandle"
+    },
+    {
+      "ordinal": 1262,
+      "names": [
+        "StgOpenStorageOnILockBytes"
+      ],
+      "target": "ole32.StgOpenStorageOnILockBytes"
+    },
+    {
+      "ordinal": 1263,
+      "names": [
+        "StgPropertyLengthAsVariant"
+      ],
+      "target": "ole32.StgPropertyLengthAsVariant"
+    },
+    {
+      "ordinal": 1264,
+      "names": [
+        "StgSetTimes"
+      ],
+      "target": "ole32.StgSetTimes"
+    },
+    {
+      "ordinal": 1265,
+      "names": [
+        "StoreQITableEntry"
+      ],
+      "target": "ole32.StoreQITableEntry"
+    },
+    {
+      "ordinal": 1266,
+      "names": [
+        "StringFromCLSID"
+      ],
+      "target": "ole32.StringFromCLSID"
+    },
+    {
+      "ordinal": 1267,
+      "names": [
+        "StringFromGUID2"
+      ],
+      "target": "ole32.StringFromGUID2"
+    },
+    {
+      "ordinal": 1268,
+      "names": [
+        "StringFromIID"
+      ],
+      "target": "ole32.StringFromIID"
+    },
+    {
+      "ordinal": 1269,
+      "names": [
+        "UpdateDCOMSettings"
+      ],
+      "target": "ole32.UpdateDCOMSettings"
+    },
+    {
+      "ordinal": 1270,
+      "names": [
+        "UpdateProcessTracing"
+      ],
+      "target": "ole32.UpdateProcessTracing"
+    },
+    {
+      "ordinal": 1271,
+      "names": [
+        "UtConvertDvtd16toDvtd32"
+      ],
+      "target": "ole32.UtConvertDvtd16toDvtd32"
+    },
+    {
+      "ordinal": 1272,
+      "names": [
+        "UtConvertDvtd32toDvtd16"
+      ],
+      "target": "ole32.UtConvertDvtd32toDvtd16"
+    },
+    {
+      "ordinal": 1273,
+      "names": [
+        "UtGetDvtd16Info"
+      ],
+      "target": "ole32.UtGetDvtd16Info"
+    },
+    {
+      "ordinal": 1274,
+      "names": [
+        "UtGetDvtd32Info"
+      ],
+      "target": "ole32.UtGetDvtd32Info"
+    },
+    {
+      "ordinal": 1275,
+      "names": [
+        "WdtpInterfacePointer_UserFree"
+      ],
+      "target": "ole32.WdtpInterfacePointer_UserFree"
+    },
+    {
+      "ordinal": 1276,
+      "names": [
+        "WdtpInterfacePointer_UserMarshal"
+      ],
+      "target": "ole32.WdtpInterfacePointer_UserMarshal"
+    },
+    {
+      "ordinal": 1277,
+      "names": [
+        "WdtpInterfacePointer_UserSize"
+      ],
+      "target": "ole32.WdtpInterfacePointer_UserSize"
+    },
+    {
+      "ordinal": 1278,
+      "names": [
+        "WdtpInterfacePointer_UserUnmarshal"
+      ],
+      "target": "ole32.WdtpInterfacePointer_UserUnmarshal"
+    },
+    {
+      "ordinal": 1279,
+      "names": [
+        "WriteClassStg"
+      ],
+      "target": "ole32.WriteClassStg"
+    },
+    {
+      "ordinal": 1280,
+      "names": [
+        "WriteClassStm"
+      ],
+      "target": "ole32.WriteClassStm"
+    },
+    {
+      "ordinal": 1281,
+      "names": [
+        "WriteFmtUserTypeStg"
+      ],
+      "target": "ole32.WriteFmtUserTypeStg"
+    },
+    {
+      "ordinal": 1282,
+      "names": [
+        "WriteOleStg"
+      ],
+      "target": "ole32.WriteOleStg"
+    },
+    {
+      "ordinal": 1283,
+      "names": [
+        "WriteStringStream"
+      ],
+      "target": "ole32.WriteStringStream"
+    }
+  ]
+}
