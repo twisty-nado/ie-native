@@ -1,0 +1,14 @@
+#include <windows.h>
+1 RT_MANIFEST "launcher.manifest"
+201 ICON "../assets/ie.ico"
+501 DIALOGEX 0,0,245,104
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "IE Native updates"
+FONT 9,"Segoe UI"
+BEGIN
+ LTEXT "Check GitHub for a newer IE Native installer.",-1,12,10,222,20
+ CONTROL "Check automatically once a day",502,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,12,34,220,12
+ CONTROL "Include test prereleases",503,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,12,52,220,12
+ DEFPUSHBUTTON "Check now",IDOK,91,80,68,16
+ PUSHBUTTON "Cancel",IDCANCEL,165,80,68,16
+END

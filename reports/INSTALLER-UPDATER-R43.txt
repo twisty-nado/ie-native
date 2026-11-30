@@ -1,0 +1,109 @@
+Stable r40 publication and r43 installer/updater - 2026-11-30
+==========================================================
+
+Release channels
+----------------
+r40 is now the public stable/latest GitHub release, with the original ZIP and
+checksum. Its annotated r40 tag points to commit 8443112b3cb2f5747b384ef72f3cb746d631d761,
+imported from the verified preserved r40 source checkpoint. It does not point
+to the newer r42 source. r42 remains a prerelease; neither archive was changed.
+r43 is a separate installer/updater test prerelease, not a stable promotion.
+
+Installer and supplied icon
+---------------------------
+The exact user-provided IconGroup7.ico is preserved as assets/ie.ico and used
+for the launcher, its header/taskbar icon, updater, installer and shortcuts.
+No browser UI or engine code is replaced. All 760 browser runtime files in
+r43 match the preserved r40/r42 baseline, including both IE7 options.
+
+Inno Setup 6.2.2 is pinned because it is the last Vista-capable version. Setup
+requires Vista SP2, installs per-user without elevation into LocalAppData under
+Programs\IENative, and puts each build under versions\rNN. Start menu and
+optional desktop shortcuts point at the new version. When an existing version
+is present, its folder stays intact and a previous-version shortcut is offered.
+Existing portable folders and browser processes are not overwritten or killed.
+Uninstall removes installed assets, not unrelated previous folders/user reports.
+The test installer has a separate test AppId; it is not a published asset.
+
+Updater behavior
+----------------
+The standalone x86 updater is launched hidden by the wizard. It never runs
+inside IE6/7/8/9 or modifies their original networking/rendering engines.
+Automatic checks default on, at most once per 24 hours; the launcher footer's
+Check for updates opens options to disable automatic checks or opt into preview
+releases. Stable is the default channel. Drafts and older/equal revisions are
+not installed. Failed background checks are quiet and logged; manual checks
+show an error. Preferences/logs are in LocalAppData\IENative\Updates.
+
+Both download and installation need confirmation. The update client accepts
+only the fixed public repository's canonical Setup-rNN.exe and matching SHA256
+asset names, bounds sizes/timeouts, and rejects missing/duplicate/malformed
+assets. SHA-256 must match the checksum file and GitHub digest when supplied.
+Installers are never executed on a failed integrity check. Release data is
+parsed as JSON/data, not commands. Arguments are quoted for CreateProcess.
+
+Network transport is statically linked x86 curl 8.23.0 with mbedTLS 3.6.8,
+targeting Windows 6.0, plus a pinned Mozilla CA bundle. It does not depend on
+Vista Schannel's available TLS protocols or old root store. Certificate and
+hostname checks stay enabled; only HTTPS is allowed initially and on redirects.
+No insecure fallback or browser/security setting change is used. curlrc files
+are disabled for update requests. Updates need no GitHub sign-in credentials.
+
+After explicit install approval, only the updater's verified owning launcher
+window is closed. The per-user installer preserves prior version folders;
+running browser windows are not terminated. Installed custom paths are retained.
+Portable update requests use the normal installed application location and
+leave the portable folder alone. Only newer compatible installers are selected;
+r43 does not downgrade itself to stable r40. Future releases must attach
+IENative-Setup-rNN.exe and IENative-Setup-rNN.exe.sha256 and set the release's
+stable/prerelease flag correctly.
+
+Build and dependency references
+------------------------------
+installer/dependencies.json records download URLs and SHA256 hashes. The CA
+bundle is checked into installer/cacert.pem for reproducibility. Third-party
+license texts accompany the transport. tools/prepare_updater.py builds the TLS
+client with v141/static CRT and extracts the compiler without installing it
+on the development host. tools/build_installer.ps1 builds and packages r43.
+The setup and helpers are x86; helper/transport PE OS/subsystem fields are 6.0
+and they do not import dynamic VC/UCRT runtimes. Original vendor IE9 headers
+remain unchanged. The next build still needs actual Vista runtime validation.
+
+Primary references:
+  https://jrsoftware.org/inno-setup/downloads/old
+  https://curl.se/dev/dependencies.html
+  https://github.com/Mbed-TLS/mbedtls/releases/tag/mbedtls-3.6.8
+
+Validation
+----------
+Seventeen host checks pass: per-user install, every installed payload file
+matches the manifest, side-by-side rollback metadata/previous files preserved,
+launcher Back/header alpha checks, update selection/integrity tests, live GitHub
+check without downgrade, disabled/daily automatic-check limits, untrusted TLS
+certificate rejection, trusted TLS 1.2 local fixture, HTTPS-to-HTTP redirect
+rejection, all five wizard choices and test uninstall preserving the previous
+folder. Tests use a dedicated AppId/root and no icons or normal-user install
+registration. All native browser tests use their existing bounded harness.
+Evidence: installer-r43-qa/summary.json (17/17).
+
+The final rebuilt installer also passes a six-case smoke run after improving
+the custom installed-path lookup; source self-tests still pass. All 810 payload
+files match the manifest, all 760 browser files remain unchanged, and the icon
+matches the user's original bytes. TLS 1.2 was also verified directly against
+GitHub with the bundled transport. Source/check-only updater tests never run
+an installer. The full real future-update apply flow and actual Vista behavior
+remain for user validation; no claim is made that Vista IE9 blank pages are fixed.
+Evidence: installer-r43-final-smoke/summary.json (6/6), update-transport-live.json.
+
+Final artifacts
+---------------
+IENative-Setup-r43.exe
+  Bytes: 65688651
+  SHA256: 7e062cfe7c50756e5c18feab43e1be4b28d3543ec84f571b13b5a284abfa5907
+IENative-Vista-Complete-20261130-r43.zip
+  Bytes: 99641145
+  SHA256: bcdf119a02d203c7995961918347a521f589203d27106157bdec716a9525c63f
+r40 stable remains:
+  fe27d83bf68459e71634c2b276d9c185e695f72e0ac34cb761e863999d29e8aa
+r42 prerelease remains:
+  d20bf353cae433c611fec3cff50fc0414b78c18bdfa840aaa9a33f148e4080df

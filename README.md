@@ -6,7 +6,9 @@ The IE6 refresh crash was reproduced from saved dumps and fixed by mapping its o
 
 ## Run
 
-Download the [r42 Vista test prerelease](https://github.com/twisty-nado/ie-native/releases/tag/r42) from GitHub Releases. **r40 remains the stable checkpoint**; r42 adds the launcher Back-paint repair and Vista IE9 diagnostics, and is not a stable promotion.
+Download [stable r40](https://github.com/twisty-nado/ie-native/releases/tag/r40), or test the [r43 installer/updater prerelease](https://github.com/twisty-nado/ie-native/releases/tag/r43). **r40 remains the stable checkpoint**; [r42](https://github.com/twisty-nado/ie-native/releases/tag/r42) remains a separate Vista diagnostic prerelease.
+
+r43 adds a per-user installer and uses the supplied IE icon. Automatic update checks run at most daily; **Check for updates** also lets you disable them or opt into prereleases. Stable releases are the default, downgrades are rejected, and download/install each require confirmation. Updates use HTTPS with a bundled Vista-targeted TLS client, verify the installer's SHA-256, and keep previous installed version folders for rollback. All browser runtime files remain unchanged. Actual Vista installer/updater validation is still needed; IE9's Vista blank-document issue is not claimed fixed. See [installer/update findings](reports/INSTALLER-UPDATER-R43.txt).
 
 Use the extracted portable package's `IENative.exe`, choose Internet Explorer 6, 7, 8 or experimental 9, then **Run Internet Explorer** for that version. The original browser runs in its own window until you close it. The launcher's lifetime does not limit the browser's lifetime.
 
@@ -51,6 +53,8 @@ The minimum build target is **Windows Vista SP2, x86**. Our helpers use the Vist
 Automated functional verification runs on Windows 10 Pro x64 build 19044. The user has also confirmed working r2 glass and address-bar layout on Vista. Comprehensive Vista functional coverage and Windows 7, 8.1 and 11 runtime validation remain outstanding. Build/preparation scripts run on a modern Windows development host, not on Vista.
 
 ## Reproduce the build
+
+For the r43 installer, run `powershell -File tools/build_installer.ps1` on the development host with Python 3.12+, CMake, and Visual Studio 2019's v141 x86 toolset. This prepares pinned curl/mbedTLS dependencies, the CA bundle and Inno Setup 6.2.2, builds the launcher/updater, retrieves and verifies the preserved r42 runtime package if needed, then produces the setup EXE and portable ZIP under `dist/`. The existing browser preparation steps below remain available for engine work. End users need none of these development tools.
 
 This Git repository contains source, generated export/COM metadata, preparation scripts, test pages and curated development notes. Compiled browser runtimes, downloaded dependencies, release ZIPs and raw diagnostics stay outside Git. Historical links to `dist/` and detailed run evidence refer to artifacts in the development workspace. Published downloadable builds are attached to [GitHub Releases](https://github.com/twisty-nado/ie-native/releases). Stable r40 and later Vista test build hashes are recorded in the included reports.
 

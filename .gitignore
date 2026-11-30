@@ -21,6 +21,7 @@
 !/reports/REFRESH-FIX.txt
 !/reports/STABLE-CHECKPOINT-R40.txt
 !/reports/VISTA-BACK-IE9-R42.txt
+!/reports/INSTALLER-UPDATER-R43.txt
 !/reports/VISTA-COMPLETE-R41.txt
 !/reports/VISTA-SAVE-FIX.txt
 !/reports/WIN10-GLASS-IE9-FOLLOWUP.txt
@@ -39,4 +40,5 @@ __pycache__/
 .env.*
 *.pfx
 *.pem
+!/installer/cacert.pem
 *.key

@@ -1,0 +1,38 @@
+[
+  {
+    "component": "curl",
+    "url": "https://github.com/curl/curl/releases/download/curl-8_23_0/curl-8.23.0.tar.xz",
+    "sha256": "8dadd7d2536a314f982ad05a651b713f426bf7d02cc2c76cffb9796f2218e6c5",
+    "file": "curl-8.23.0.tar.xz"
+  },
+  {
+    "component": "mbedtls",
+    "url": "https://github.com/Mbed-TLS/mbedtls/releases/download/mbedtls-3.6.8/mbedtls-3.6.8.tar.bz2",
+    "sha256": "bc54b818e87f49c0b3281dd85d24adaede0e63b4e822e3fbd49c005a38b9595b",
+    "file": "mbedtls-3.6.8.tar.bz2"
+  },
+  {
+    "component": "inno",
+    "url": "https://github.com/jrsoftware/issrc/releases/download/is-6_2_2/innosetup-6.2.2.exe",
+    "sha256": "8117d10d00a2ad33a1390978ea3872861c330e087914410a6377b22c4c5b8563",
+    "file": "innosetup-6.2.2.exe"
+  },
+  {
+    "component": "extract",
+    "url": "https://constexpr.org/innoextract/files/innoextract-1.9-windows.zip",
+    "sha256": "6989342c9b026a00a72a38f23b62a8e6a22cc5de69805cf47d68ac2fec993065",
+    "file": "innoextract-1.9-windows.zip"
+  },
+  {
+    "component": "ca",
+    "url": "https://curl.se/ca/cacert.pem",
+    "sha256": "427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285",
+    "file": "cacert.pem"
+  },
+  {
+    "component": "json",
+    "url": "https://raw.githubusercontent.com/nlohmann/json/v3.12.0/single_include/nlohmann/json.hpp",
+    "sha256": "aaf127c04cb31c406e5b04a63f1ae89369fccde6d8fa7cdda1ed4f32dfc5de63",
+    "file": "json.hpp"
+  }
+]

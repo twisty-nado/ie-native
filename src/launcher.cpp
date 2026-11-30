@@ -9,6 +9,7 @@
 #include <string>
 #include <vector>
 #include <fstream>
+#include "build_version.h"
 #ifndef WM_DPICHANGED
 #define WM_DPICHANGED 0x02E0
 #endif
@@ -16,6 +17,7 @@
 namespace {
 HINSTANCE instance;
 HWND mainWindow, backButton, heading, intro, primary, secondary, tertiary, ie9Button, ie7VistaButton, statusText, footerText, closeButton;
+HWND updateButton;
 HFONT normalFont, headingFont;
 HICON browserIcon;
 UINT dpi = 96;
@@ -40,7 +42,7 @@ void Fonts() {
  NONCLIENTMETRICSW m{sizeof(m)}; SystemParametersInfoW(SPI_GETNONCLIENTMETRICS, sizeof(m), &m, 0);
  m.lfMessageFont.lfHeight = -S(13); normalFont = CreateFontIndirectW(&m.lfMessageFont);
  m.lfMessageFont.lfHeight = -S(17); headingFont = CreateFontIndirectW(&m.lfMessageFont);
- for(HWND h : {backButton, intro, primary, secondary, tertiary, ie9Button, ie7VistaButton, statusText, footerText, closeButton}) SendMessageW(h, WM_SETFONT, (WPARAM)normalFont, TRUE);
+ for(HWND h : {backButton, intro, primary, secondary, tertiary, ie9Button, ie7VistaButton, statusText, footerText, closeButton,updateButton}) SendMessageW(h, WM_SETFONT, (WPARAM)normalFont, TRUE);
  SendMessageW(heading, WM_SETFONT, (WPARAM)headingFont, TRUE);
 }
 void Layout() {
@@ -57,6 +59,7 @@ void Layout() {
  if(page==1&&browserVersion==7){place(primary,S(50),S(132),w-S(88),S(58));place(ie7VistaButton,S(50),S(198),w-S(88),S(58));place(secondary,S(50),S(264),w-S(88),S(58));place(statusText,S(56),S(338),w-S(94),S(42));}
  ShowWindow(footerText,SW_HIDE);
  place(closeButton,w-S(82),h-S(32),S(70),S(23));
+ place(updateButton,S(12),h-S(32),S(132),S(23));
  BOOL composed=FALSE;glassEnabled=SUCCEEDED(DwmIsCompositionEnabled(&composed))&&composed;
  MARGINS margins{0,0,glassEnabled?S(32):0,0}; DwmExtendFrameIntoClientArea(mainWindow,&margins);
  InvalidateRect(mainWindow,nullptr,TRUE);
@@ -188,6 +191,13 @@ void Probe(bool trace) {
  if((INT_PTR)result<=32) MessageBoxW(mainWindow,L"IEProbe.exe could not be started. Build the diagnostic tool first.",L"IE Native",MB_OK|MB_ICONERROR);
  else SetWindowTextW(statusText,trace?L"Startup trace launched. Results will be saved under reports.":L"Background verification launched. Results will be saved under reports.");
 }
+void Updates(bool background){
+ auto exe=File(L"tools\\IEUpdater.exe");if(!Exists(exe)){if(!background)MessageBoxW(mainWindow,L"Keep the complete installed build together to check for updates.",L"IE Native",MB_OK|MB_ICONINFORMATION);return;}
+ std::wstring command=L"\""+exe+L"\" "+(background?L"--background ":L"")+L"--parent-pid="+std::to_wstring(GetCurrentProcessId());
+ STARTUPINFOW startup{sizeof(startup)};startup.dwFlags=STARTF_USESHOWWINDOW;startup.wShowWindow=SW_HIDE;PROCESS_INFORMATION process{};
+ if(CreateProcessW(exe.c_str(),&command[0],nullptr,nullptr,FALSE,CREATE_NO_WINDOW,nullptr,root.c_str(),&startup,&process)){CloseHandle(process.hThread);CloseHandle(process.hProcess);}
+ else if(!background)MessageBoxW(mainWindow,L"The updater could not be started.",L"IE Native",MB_OK|MB_ICONERROR);
+}
 LRESULT CALLBACK WndProc(HWND hwnd,UINT msg,WPARAM wp,LPARAM lp) {
  switch(msg) {
  case WM_CREATE: {
@@ -199,8 +209,10 @@ LRESULT CALLBACK WndProc(HWND hwnd,UINT msg,WPARAM wp,LPARAM lp) {
   tertiary=Control(L"BUTTON",L"",BS_COMMANDLINK|WS_TABSTOP,104);
   statusText=Control(L"STATIC",L"",SS_LEFT,0); footerText=Control(L"STATIC",L"",SS_LEFT,0);
   closeButton=Control(L"BUTTON",L"Close",BS_PUSHBUTTON|WS_TABSTOP,IDCANCEL);
+  updateButton=Control(L"BUTTON",L"Check for updates",BS_PUSHBUTTON|WS_TABSTOP,107);
   SHSTOCKICONINFO icon{sizeof(icon)};
-  if(SUCCEEDED(SHGetStockIconInfo(SIID_WORLD,SHGSI_ICON|SHGSI_SMALLICON,&icon))) browserIcon=icon.hIcon;
+  browserIcon=(HICON)LoadImageW(instance,MAKEINTRESOURCEW(201),IMAGE_ICON,S(16),S(16),0);
+  if(!browserIcon&&SUCCEEDED(SHGetStockIconInfo(SIID_WORLD,SHGSI_ICON|SHGSI_SMALLICON,&icon))) browserIcon=icon.hIcon;
   // Keep the standard caption buttons, but suppress caption text and icon.
   SetWindowLongPtrW(hwnd,GWL_EXSTYLE,GetWindowLongPtrW(hwnd,GWL_EXSTYLE)|WS_EX_DLGMODALFRAME);
   SetWindowTextW(hwnd,L"");
@@ -214,6 +226,7 @@ LRESULT CALLBACK WndProc(HWND hwnd,UINT msg,WPARAM wp,LPARAM lp) {
   case 104: if(page==0){browserVersion=8;Page(1);}else Open(File(L"reports"));break;
   case 105: if(page==0&&IsWindowEnabled(ie9Button)){browserVersion=9;Page(1);}break;
   case 106: if(page==1&&browserVersion==7&&IsWindowEnabled(ie7VistaButton))RunBrowser(true);break;
+  case 107: Updates(false);break;
   case IDCANCEL: DestroyWindow(hwnd); break;
   } return 0;
  case WM_SIZE: Layout(); return 0;
@@ -264,7 +277,7 @@ int WINAPI wWinMain(HINSTANCE h,HINSTANCE,LPWSTR,int show) {
   if(Exists(parent+L"\\runtime")) root=parent;
  }
  INITCOMMONCONTROLSEX cc{sizeof(cc),ICC_STANDARD_CLASSES};InitCommonControlsEx(&cc);
- WNDCLASSW wc{};wc.lpfnWndProc=WndProc;wc.hInstance=h;wc.lpszClassName=L"IENativeWizard";wc.hCursor=LoadCursorW(nullptr,IDC_ARROW);RegisterClassW(&wc);
+ WNDCLASSW wc{};wc.lpfnWndProc=WndProc;wc.hInstance=h;wc.lpszClassName=L"IENativeWizard";wc.hCursor=LoadCursorW(nullptr,IDC_ARROW);wc.hIcon=LoadIconW(h,MAKEINTRESOURCEW(201));RegisterClassW(&wc);
  HDC dc=GetDC(nullptr);dpi=GetDeviceCaps(dc,LOGPIXELSX);ReleaseDC(nullptr,dc);
  RECT bounds{0,0,S(580),S(440)}; DWORD style=WS_OVERLAPPED|WS_CAPTION|WS_SYSMENU;AdjustWindowRectEx(&bounds,style,FALSE,WS_EX_DLGMODALFRAME);
  HWND window=CreateWindowExW(WS_EX_DLGMODALFRAME,wc.lpszClassName,L"",style,CW_USEDEFAULT,CW_USEDEFAULT,bounds.right-bounds.left,bounds.bottom-bounds.top,nullptr,nullptr,h,nullptr);
@@ -304,5 +317,6 @@ int WINAPI wWinMain(HINSTANCE h,HINSTANCE,LPWSTR,int show) {
   DestroyWindow(window);BufferedPaintUnInit();return fixed&&noCaption&&white&&renderedWhite&&headerAlpha&&backAlpha?0:2;
  }
  ShowWindow(window,show);UpdateWindow(window);
+ wchar_t noAuto[2]{};if(!GetEnvironmentVariableW(L"IE_NATIVE_UPDATER_NO_AUTO",noAuto,_countof(noAuto)))Updates(true);
  MSG msg;while(GetMessageW(&msg,nullptr,0,0)>0) {if(!IsDialogMessageW(window,&msg)){TranslateMessage(&msg);DispatchMessageW(&msg);}}return (int)msg.wParam;
 }
