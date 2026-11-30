@@ -95,6 +95,14 @@ an installer. The full real future-update apply flow and actual Vista behavior
 remain for user validation; no claim is made that Vista IE9 blank pages are fixed.
 Evidence: installer-r43-final-smoke/summary.json (6/6), update-transport-live.json.
 
+Post-publication, the final packaged updater was run in explicit download-only
+test mode with current revision 42 and preview selection enabled. It selected
+the real public r43 release, downloaded its setup through the bundled TLS
+transport, verified size/checksum/GitHub digest, and returned VERIFIED_INSTALLER
+without executing it. The downloaded file independently matches the published
+installer SHA256 below. Evidence: updater-r43-public-download/console.txt.
+GitHub still reports r40 as latest stable and r42/r43 as prereleases.
+
 Final artifacts
 ---------------
 IENative-Setup-r43.exe
