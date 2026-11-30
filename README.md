@@ -6,6 +6,8 @@ The IE6 refresh crash was reproduced from saved dumps and fixed by mapping its o
 
 ## Run
 
+Download the [r42 Vista test prerelease](https://github.com/twisty-nado/ie-native/releases/tag/r42) from GitHub Releases. **r40 remains the stable checkpoint**; r42 adds the launcher Back-paint repair and Vista IE9 diagnostics, and is not a stable promotion.
+
 Use the extracted portable package's `IENative.exe`, choose Internet Explorer 6, 7, 8 or experimental 9, then **Run Internet Explorer** for that version. The original browser runs in its own window until you close it. The launcher's lifetime does not limit the browser's lifetime.
 
 The separate **Debug options** page contains normal-launch background verification, debugger startup tracing and saved reports. Background tests use a private desktop and never switch to it or inject input.
@@ -50,7 +52,7 @@ Automated functional verification runs on Windows 10 Pro x64 build 19044. The us
 
 ## Reproduce the build
 
-This Git repository contains source, generated export/COM metadata, preparation scripts, test pages and curated development notes. Compiled browser runtimes, downloaded dependencies, release ZIPs and raw diagnostics stay outside Git. Links to `dist/` and detailed run evidence refer to artifacts in the development workspace; they are not GitHub release downloads. Stable r40 and later Vista test build hashes are recorded in the included reports.
+This Git repository contains source, generated export/COM metadata, preparation scripts, test pages and curated development notes. Compiled browser runtimes, downloaded dependencies, release ZIPs and raw diagnostics stay outside Git. Historical links to `dist/` and detailed run evidence refer to artifacts in the development workspace. Published downloadable builds are attached to [GitHub Releases](https://github.com/twisty-nado/ie-native/releases). Stable r40 and later Vista test build hashes are recorded in the included reports.
 
 Requirements: Visual Studio 2019 with the **v141** C++ toolset, CMake, Windows SDK including mt.exe, Python, 7-Zip, curl and Windows PowerShell 5.1 or newer.
 
