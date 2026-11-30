@@ -1,0 +1,2 @@
+# Keep the pinned CA bundle byte-identical on Windows checkouts.
+installer/cacert.pem -text
