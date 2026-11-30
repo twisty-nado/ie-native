@@ -1,0 +1,26 @@
+<!doctype html>
+<html><head><meta http-equiv="X-UA-Compatible" content="IE=9"><title>IE9 local document lifecycle test</title></head>
+<body><h1>IE9 document lifecycle</h1><p>LOCAL_PAGE_MARKER_9_8112</p><p id="result">Running local frame and DOM lifecycle checks.</p><div id="frames"></div>
+<script>
+var completed=0,limit=250;
+function next(){
+ var frame=document.createElement('iframe');
+ frame.onload=function(){
+  var child=frame.contentWindow,doc=frame.contentWindow.document;
+  var node=doc.createElement('div');node.innerHTML='<span>local text</span><input value="local control">';doc.body.appendChild(node);
+  var range=doc.createRange();range.selectNodeContents(node);
+  var style=child.getComputedStyle(node,null);
+  node.style.color='rgb(0, 89, 158)';node.innerHTML='<p>Replaced local document content</p>';
+  document.getElementById('frames').removeChild(frame);
+  // Retained DOM wrappers after ordinary frame removal must remain safe.
+  try { var text=node.textContent;var length=range.toString().length;var color=style.color; } catch(expectedDetachError) {}
+  frame.onload=null;frame=null;node=null;range=null;style=null;doc=null;child=null;
+  completed++;
+  if(completed<limit)setTimeout(next,5);
+  else document.getElementById('result').innerText='SCRIPT_MARKER_'+'PASSED: '+(6*7)+' LIFECYCLE_CYCLES='+completed+' DOCUMENT_MODE='+document.documentMode;
+ };
+ frame.src='/ie9-child.html?cycle='+completed;
+ document.getElementById('frames').appendChild(frame);
+}
+if(document.documentMode===9)next();else document.getElementById('result').innerText='Wrong document mode';
+</script></body></html>

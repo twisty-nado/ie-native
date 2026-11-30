@@ -1,0 +1,24 @@
+<!doctype html>
+<html><head><meta http-equiv="X-UA-Compatible" content="IE=9">
+<title>IE9 Native - Local rendering test</title>
+<style>body {font:14px Tahoma;margin:40px;color:#18324b;background:#f4f7fa} .panel {background:white;padding:24px;border:1px solid #bacbd8;width:640px} h1 {color:#00599e} .pass {color:#257431}</style>
+</head><body><div class="panel"><h1>Internet Explorer 9</h1>
+<p>Original browser interface, Trident and Chakra engines.</p>
+<p>LOCAL_PAGE_MARKER_9_8112</p><p id="script">SCRIPT_PENDING</p>
+<canvas id="canvas" width="160" height="60"></canvas>
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="60"><rect width="160" height="60" fill="#00599e"/><text x="12" y="35" fill="white">Native IE9 SVG</text></svg>
+<p id="features"></p><p id="agent"></p>
+<script>
+try {
+ var context=document.getElementById('canvas').getContext('2d');
+ context.fillStyle='#257431';context.fillRect(0,0,160,60);
+ var pixel=context.getImageData(1,1,1,1).data;
+ var json=JSON.parse(JSON.stringify({value:42})).value===42;
+ var es5=Object.keys({a:1}).length===1&&[2,3].map(function(x){return x*2;})[1]===6;
+ var svg=document.createElementNS('http://www.w3.org/2000/svg','svg').namespaceURI==='http://www.w3.org/2000/svg';
+ var passed=document.documentMode===9&&pixel[0]===37&&pixel[1]===116&&pixel[2]===49&&json&&es5&&svg;
+ document.getElementById('features').innerText='DOCUMENT_MODE='+document.documentMode+' CANVAS='+!!context+' SVG='+svg+' JSON='+json+' ES5='+es5;
+ document.getElementById('script').innerText=passed?'SCRIPT_MARKER_'+'PASSED: '+(6*7):'IE9_FEATURES_FAILED';
+} catch(error) {document.getElementById('script').innerText='IE9_FEATURES_FAILED: '+error.message;}
+document.getElementById('agent').innerText=navigator.userAgent;
+</script></div></body></html>

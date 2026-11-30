@@ -1,0 +1,21 @@
+Stable checkpoint r40 - 2026-11-30
+=================================
+User confirmation: "downloads work now"; requested r40 as the stable checkpoint.
+This confirms the reported download-start failure is resolved on the user's
+tested setup. It does not establish Vista runtime validation for IE9.
+
+Preserve this package unchanged:
+  dist/IENative-Wizard-IE9-Test-20261130-r40.zip
+  Bytes: 98801957
+  SHA256: fe27d83bf68459e71634c2b276d9c185e695f72e0ac34cb761e863999d29e8aa
+
+Source/evidence checkpoint:
+  ../ie-native-ie9-zip-download-r40-checkpoint-20261130
+Earlier r37 and confirmed Vista r4 checkpoints also remain preserved.
+
+Recommended next work: validate existing IE9 on Vista SP2 using local
+navigation/history, multiple tabs, native download Save/Save As/Cancel,
+refresh and window-close checks. Investigate concrete failures with standard
+crash diagnostics. Preserve original interfaces/engines, both IE7 options and
+working IE6/8. Start IE10 as a separate experiment after that validation;
+never replace the stable r40 runtime while exploring IE10.

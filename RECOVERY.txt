@@ -1,0 +1,183 @@
+IE NATIVE DEVELOPMENT RECOVERY — 29 November 2026
+================================================
+
+CURRENT STATE
+
+IE6 and IE7 remain working native browser implementations. Their original
+Microsoft executable, browser UI, MSHTML and scripting engines are retained;
+this is an app-local Win32 compatibility project, not a replacement renderer.
+Fresh compilation and bounded local tests pass on Windows 10 x64 19044.
+Windows Vista SP2 x86 remains the minimum intended OS. No Vista runtime test
+has been performed. Passing PE-header checks is not Vista certification.
+
+Git/history check
+-----------------
+Neither this directory nor its ancestor path is a Git working tree. Both git
+status and git log report "not a git repository". No project AGENTS.md was
+found. There is no available commit history or index against which to identify
+uncommitted changes. File timestamps, backup variants and reports provide
+evidence of experiments, not a trustworthy commit chronology. No Git history
+was invented, no repository initialized and no existing implementation reverted.
+
+Architecture
+------------
+* src/launcher.cpp + launcher.rc + launcher.manifest: native Win32 command-link
+  launcher. Ordinary CreateProcess starts the original browser independently
+  of launcher lifetime. Diagnostics are on a separate page. Current source
+  enables IE6, IE7 AND IE8; README's IE8-disabled description is stale.
+* runtime/ie6, ie7, ie8: extracted originals. downloads/ contains historical
+  packages/extracted resources. Preparation scripts validate pinned hashes and
+  Microsoft signatures, extract data, and do not execute old installers.
+* runtime/ieN-private: prepared executable/DLL copies with equal-length DLL-name
+  rewrites covering imports, delay imports and dynamic-load strings. Manifests
+  embedded with mt.exe select private COM classes and interface proxies without
+  global registration. Patch reports record offsets and hashes. Avoid broad
+  .local redirection and preserve the original extraction directories.
+* src/compat.cpp: shared implementation compiled into multiple forwarding DLLs.
+  tools/generate_shims.py reads original/system PE export metadata;
+  src/generated/*.json describes names/ordinals and overrides;
+  tools/patch_exports.py writes the built DLL export tables after linking.
+  IE6 uses i6shimx/i6lwapi, i6winet, ole6x, u6er32 and i6shell. Wrappers adapt
+  specific shell/association behavior, exclude host BHOs, decline the known
+  default-browser dialog and obtain original toolbar bitmaps from shellgfx.dll
+  loaded as data. Original browser controls and rendering remain in use.
+* IE7 adds private ieframe/urlmon/wininet/iertutil/ieproxy and JScript 5.7;
+  k7rnel32 returns XP version information to the historical payload;
+  u7theme supplies narrow modern-host theme/layout accommodations. Original
+  address/search controls are subclassed; the original application icon is
+  extracted as data. IE7 COM manifest generation includes proxy mappings.
+* IE8 experiments extend the same architecture with k8rnel32/u8theme/i8shim,
+  a8vapi32 (TabProcGrowth reads) and i8view (private document-view adapter).
+  tools/ie7_manifest.py and stage_ie7.py accept version 8 arguments, but the
+  normal build.ps1 staging path only stages IE6 and IE7.
+* src/normaltest.cpp + snapshot.h + ui_checks.h + refresh_checks.h: bounded
+  non-debugger harness; private, never-activated desktop; owned child job;
+  native window/document inspection, original-module paths, PrintWindow images,
+  optional UI and refresh checks. Child job termination is test cleanup.
+* src/probe.cpp and trace.h: optional debugger investigation path retained
+  from earlier development. It is not required for normal browser launch.
+* src/crash_capture.cpp: app-local DbgHelp MiniDumpWriteDump via a vectored
+  exception handler installed for IE6 from the CreateWindowEx wrappers. Records
+  the first observed access violation and continues exception dispatch; it does
+  not suppress the fault. Dumps live beside the browser in diagnostics/.
+  src/crash_capture_test.cpp raises a synthetic, caught exception to verify
+  capture. A first-chance dump alone does not establish a fatal crash.
+* tests/: loopback HTML/JavaScript markers, iframe/DOM/image refresh fixtures
+  and favicon variants. IEIconProbe is built; src/favicon.cpp is an unattached
+  experiment and is not referenced by CMake or the compatibility implementation.
+* CMakeLists.txt: C++17/RC, x86 via generator selection, static CRT,
+  _WIN32_WINNT/WINVER=0x0600. The v141 build is cached under build-vista;
+  ordinary outputs are build/Release. tools/build.ps1 also regenerates metadata
+  and stages live private runtimes, so it was deliberately not invoked during
+  recovery. Its generation/staging steps can replace existing files.
+
+Incomplete changes and evidence
+-------------------------------
+1. IE6 refresh stability is unresolved. Historical
+   reports/ie6-refresh-frames-crash-before.txt records an access violation exit
+   (0xc0000005) on refresh 39. Two saved runtime/ie6-private/diagnostics dumps
+   both contain 0xc0000005 at private mshtml.dll+0x22a5e1. The decoded metadata
+   is in reports/recovery-existing-dumps-20261129.json. The current 50-refresh
+   iframe test passes once; that cannot close an intermittent lifetime fault.
+   Do not claim a root cause or patch original engine code based on this alone.
+2. Image-isolation experiments remain in reports/, private runtime variants,
+   and src/ie6-private.before-image-fix.manifest. The two current source
+   manifests have identical SHA-256 hashes, despite the backup filename.
+   Reports that used --allow-loading or omitted marker assertions establish
+   weaker success than the strict local-page test. Preserve variants as evidence.
+3. IE8 readiness is inconsistent: existing ie8-background-verification and
+   ie8-normal-private-view report success, while ie8-launcher-verification has
+   UI_CHECKS_PASSED=0. Current launcher advertises IE8 as ready. IE8 was not
+   promoted, disabled, rebuilt into its live runtime, or newly certified here.
+   Reconcile launcher claims and reproducible IE8 staging in a subsequent change.
+4. src/favicon.cpp is not built or initialized. Preserve it as unfinished work;
+   do not silently integrate a separate WinHTTP/WIC favicon path while recovering
+   native browser behavior.
+5. README and findings describe earlier milestones. Historical FINDINGS sections
+   include superseded debugger-only and missing-graphics states. README omits
+   newer IE8, refresh and crash-capture work. This recovery note describes the
+   inspected state; older prose was retained without rewriting evidence.
+6. Vista loading/runtime remains untested. tools/audit_vista.py records imports
+   but enforces only architecture/header versions; its toolset/host strings are
+   fixed text. Modern-host-generated forwarders and all imported API availability
+   still need actual Vista validation. Windows 7/8.1/11 are likewise untested.
+   Windhawk and mods appear in loaded-module lists on this host; a stock-host
+   comparison, extended stability, dialogs/downloads/ActiveX and broader browsing
+   are still outstanding. Functional tests here used only local test pages.
+
+Build check
+-----------
+Fresh independent configure/build, exit code 0, no compiler warning/error lines
+observed in the saved build log. MSVC 19.16.27054.0, VS 2019 Win32 v141,
+Windows SDK 10.0.26100.0, Release. SDK host selection text is not the target
+OS guarantee. All 18 resulting EXE/DLLs have x86 and OS/subsystem <=6.0 headers.
+The launcher source manifest includes Vista; actual Vista import resolution and
+runtime behavior are not proved by those fields.
+
+Commands from the project directory (PowerShell):
+  cmake -S . -B build-recovery-20261129 -G "Visual Studio 16 2019" -A Win32 -T v141 "-DCMAKE_RUNTIME_OUTPUT_DIRECTORY_RELEASE=$PWD/build-recovery-20261129/bin"
+  cmake --build build-recovery-20261129 --config Release
+
+Logs: reports/recovery-configure-20261129.log and
+      reports/recovery-build-20261129.log
+Outputs: build-recovery-20261129/bin
+This verifies current source plus existing generated export JSON. It does not
+claim a fresh download/preparation or full tools/build.ps1 staging reproduction.
+
+Functional and crash checks
+---------------------------
+tools/recovery_check.py copied the existing IE6/7 private runtimes to separate
+ie6-private-recovery-20261129 and ie7-private-recovery-20261129 directories and
+replaced only the copies' compatibility DLLs with this fresh build. Original
+manifests and original browser engines remained intact. The rebuilt normal
+harness ran without a debugger against a temporary 127.0.0.1 server on a free
+ephemeral port. The server and bounded browser jobs were cleaned up.
+
+PASS IE6: visible original frame, complete document, HTML and JavaScript markers.
+PASS IE7: visible original frame, complete document, HTML and JavaScript markers.
+PASS IE6: 50 toolbar refreshes of refresh-frames.html, process alive and final
+          document complete. No local-marker assertion applies to this fixture.
+PASS crash capture: synthetic caught access violation produced a minidump beside
+          the isolated test executable. This dump is not a real browser crash.
+PASS IE7 native UI: original address/search band layout at widths 900 and 1400,
+          focused/unfocused address paint, search input, original icon pixels
+          and taskbar properties. about:blank was used, so page markers are false
+          by design. This is not a live Explorer-taskbar screenshot.
+
+Evidence: reports/recovery-20261129/summary.json (headers/imports/hashes and
+          four automated checks); ie7-native-ui.txt and its result/images;
+          ie6-local.txt and ie7-local.txt with module lists/document snapshots;
+          ie6-frame-refresh-50.txt with every refresh result.
+The recovery_check.py command refuses to overwrite its dated report/runtime
+destinations. For a future run, choose new destinations in a reviewed copy.
+Use the normal harness and local fixtures for functional testing. For recurring
+crashes preserve minidumps, matching binaries/PDBs and module versions, then use
+standard offline WinDbg/CDB dump analysis with matching symbols. No global crash
+settings, DLL replacements, COM registration or system configuration was changed.
+
+Recovery checkpoint
+-------------------
+Before any build/test writes, a complete snapshot was copied and each file's
+SHA-256 checked against the source:
+  C:\Users\twisty\Documents\ChatGPT\stuff\ie-native-recovery-20261129\snapshot
+  C:\Users\twisty\Documents\ChatGPT\stuff\ie-native-recovery-20261129\manifest.json
+2535 files; 1,168,600,066 bytes. This includes original/modified binaries,
+downloads, all reports, minidumps, sources, generated tables and build caches.
+The checkpoint preserves the interrupted state, including known defects; it is
+not a declaration that all versions are stable. No Git commit exists to cite.
+
+After validation, reports/recovery-20261129/preservation-check.json confirmed
+zero missing files and zero changed hashes across all 2535 original files.
+Only new recovery files/directories were added. Do not copy a checkpoint over
+an active project. Restore into a NEW empty directory, verify against the
+manifest, and compare before selecting any files to bring forward. CMake cache
+paths are absolute; configure a new build directory after relocation.
+
+This note, new recovery utility, logs and verification evidence are also copied
+into the checkpoint's recovery-record/ with a separate record-manifest.json;
+the original snapshot/manifest are retained unchanged.
+
+Recommended next development step: establish a source-control baseline, then
+reproduce the IE6 refresh fault with local fixtures and analyze the existing
+fault location using matching dumps/symbols before making a narrow fix. Keep
+IE6/7 regression checks and the Vista minimum target throughout that work.
